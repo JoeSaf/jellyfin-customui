@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PluginConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <EnabledItemTypes>
+    <int>28</int>
+    <int>13</int>
+    <int>35</int>
+    <int>5</int>
+    <int>10</int>
+  </EnabledItemTypes>
+  <BlurDescription>false</BlurDescription>
+  <BlurThumbnail>false</BlurThumbnail>
+</PluginConfiguration>

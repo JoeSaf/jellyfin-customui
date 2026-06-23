@@ -1,0 +1,29 @@
+[2026-06-22 17:58:25] [INFO] Jellyfin Enhanced v11.12.0.0 initialized. Plugin logs will be written to: /config/log/JellyfinEnhanced_2026-06-22.log
+[2026-06-22 17:58:33] [INFO] [Clear Translation Cache] Translation cache clear signal set at 2026-06-22T17:58:33.8930000+00:00. All clients will clear their translation cache on next page load.
+[2026-06-22 17:58:33] [INFO] Jellyfin Enhanced Startup Task run successfully.
+[2026-06-22 17:58:34] [INFO] Successfully registered Jellyfin Enhanced Script Injection with File Transformation Plugin.
+[2026-06-22 17:58:34] [INFO] Registered asset replacement for pattern '.*icon-transparent.*\.png$' with ID c207f6d2-67a7-4a63-9c50-7f7e2c6f2b0a.
+[2026-06-22 17:58:34] [INFO] Registered asset replacement for pattern '.*banner-light.*\.png$' with ID 6f4b2e4b-6273-4a2d-b1ea-42c0d8f90c01.
+[2026-06-22 17:58:34] [INFO] Registered asset replacement for pattern '.*banner-dark.*\.png$' with ID a1aa3c3d-5e9f-4b45-bda0-43be64dae124.
+[2026-06-22 17:58:34] [INFO] Registered asset replacement for pattern '.*favicon.*\.ico$' with ID d5b8f4c2-9a1e-4f7b-8c3d-7e2a5b9c1d4f.
+[2026-06-22 17:58:34] [INFO] Registered asset replacement for pattern '.*touchicon\.f5bbb798cb2c65908633\.png$' with ID a8f3b2b3-7c9d-4c0f-9f2a-1c2d3e4f5a67.
+[2026-06-22 17:58:34] [INFO] Registered Jellyfin Enhanced Custom Branding with File Transformation Plugin.
+[2026-06-22 17:58:34] [INFO] [Auto-Season-Request] Auto-request monitoring is disabled in configuration - not subscribing to playback events
+[2026-06-22 17:58:34] [INFO] [Auto-Movie-Request] Auto-Movie-Request monitoring is disabled in configuration - not subscribing to playback events
+[2026-06-22 17:58:34] [INFO] [Watchlist] Watchlist monitoring is disabled in configuration - not subscribing to library events
+[2026-06-22 17:58:34] [INFO] [SeerrScan] Subscribed to library ItemAdded events
+[2026-06-22 17:58:34] [INFO] [TagCache] No cache file found, starting empty
+[2026-06-22 17:58:34] [INFO] [TagCacheMonitor] Subscribed to ItemAdded, ItemUpdated, and ItemRemoved events
+[2026-06-22 17:58:34] [INFO] [TagCache] No cache on disk, building initial cache...
+[2026-06-22 17:58:34] [INFO] [TagCache] Starting full cache build...
+[2026-06-22 17:58:34] [INFO] [TagCache] Found 149 taggable items
+[2026-06-22 17:58:34] [INFO] [TagCache] Full cache build complete: 149 entries in 0.4s
+[2026-06-22 17:58:34] [INFO] [TagCache] Saved 149 entries to disk
+[2026-06-22 17:58:34] [INFO] Jellyfin Enhanced Startup Task completed successfully.
+[2026-06-22 18:58:30] [INFO] [Jellyseerr User Import] Auto-import is disabled in plugin configuration.
+[2026-06-22 20:22:44] [INFO] Seeded default hidden-content.json for new user senjo (bd284e0a30b3483cb24d84ffeee0e89a) from plugin configuration.
+[2026-06-22 20:22:44] [INFO] Saved default settings.json for new user senjo (bd284e0a30b3483cb24d84ffeee0e89a) from plugin configuration.
+[2026-06-22 20:30:38] [INFO] [TagCache] Saved 307 entries to disk
+[2026-06-22 20:30:38] [INFO] [Watchlist] Unsubscribing from library events
+[2026-06-22 20:30:38] [INFO] [Auto-Movie-Request] Unsubscribing from playback events
+[2026-06-22 20:30:38] [INFO] [Auto-Season-Request] Unsubscribing from playback events

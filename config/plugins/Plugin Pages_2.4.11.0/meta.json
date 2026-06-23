@@ -1,0 +1,15 @@
+{
+  "category": "General",
+  "changelog": "\u2728 New Features\r\n\r\n- Added support for 10.11.11",
+  "description": "Adds support for plugins to define their own user settings pages, rather than just admin sided.",
+  "guid": "5b6550fa-a014-4f4c-8a2c-59a43680ac6d",
+  "name": "Plugin Pages",
+  "owner": "IAmParadox27",
+  "targetAbi": "10.11.11.0",
+  "timestamp": "2026-05-25T19:38:21.0000000Z",
+  "version": "2.4.11.0",
+  "status": "Active",
+  "autoUpdate": true,
+  "imagePath": "/config/plugins/Plugin Pages_2.4.11.0/logo.png",
+  "assemblies": []
+}

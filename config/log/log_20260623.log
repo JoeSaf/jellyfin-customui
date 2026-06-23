@@ -1,0 +1,418 @@
+[2026-06-23 07:01:52.857 +00:00] [INF] [1] Emby.Server.Implementations.AppBase.BaseConfigurationManager: Setting cache path: "/cache"
+[2026-06-23 07:01:53.142 +00:00] [INF] [9] Jellyfin.Server.ServerSetupApp.SetupServer: Kestrel is listening on "0.0.0.0"
+[2026-06-23 07:01:53.175 +00:00] [INF] [9] Main: Jellyfin version: "10.11.11"
+[2026-06-23 07:01:53.178 +00:00] [INF] [9] Main: Environment Variables: ["[JELLYFIN_DATA_DIR, /config]", "[JELLYFIN_CACHE_DIR, /cache]", "[JELLYFIN_CONFIG_DIR, /config/config]", "[JELLYFIN_FFMPEG, /usr/lib/jellyfin-ffmpeg/ffmpeg]", "[JELLYFIN_WEB_DIR, /jellyfin/jellyfin-web]", "[JELLYFIN_LOG_DIR, /config/log]"]
+[2026-06-23 07:01:53.181 +00:00] [INF] [9] Main: Arguments: ["/jellyfin/jellyfin.dll"]
+[2026-06-23 07:01:53.181 +00:00] [INF] [9] Main: Operating system: "Debian GNU/Linux 13 (trixie)"
+[2026-06-23 07:01:53.181 +00:00] [INF] [9] Main: Architecture: X64
+[2026-06-23 07:01:53.182 +00:00] [INF] [9] Main: 64-Bit Process: True
+[2026-06-23 07:01:53.182 +00:00] [INF] [9] Main: User Interactive: True
+[2026-06-23 07:01:53.182 +00:00] [INF] [9] Main: Processor count: 16
+[2026-06-23 07:01:53.182 +00:00] [INF] [9] Main: Program data path: "/config"
+[2026-06-23 07:01:53.182 +00:00] [INF] [9] Main: Log directory path: "/config/log"
+[2026-06-23 07:01:53.182 +00:00] [INF] [9] Main: Config directory path: "/config/config"
+[2026-06-23 07:01:53.182 +00:00] [INF] [9] Main: Cache path: "/cache"
+[2026-06-23 07:01:53.182 +00:00] [INF] [9] Main: Temp directory path: "/tmp/jellyfin"
+[2026-06-23 07:01:53.182 +00:00] [INF] [9] Main: Web resources path: "/jellyfin/jellyfin-web"
+[2026-06-23 07:01:53.182 +00:00] [INF] [9] Main: Application directory: "/jellyfin/"
+[2026-06-23 07:01:53.200 +00:00] [INF] [9] Jellyfin.Server.Startup: Storage path `"/config/data"` (Fixed) successfully checked with "632.7GiB" free which is over the minimum of "2GiB".
+[2026-06-23 07:01:53.201 +00:00] [INF] [9] Jellyfin.Server.Startup: Storage path `"/cache"` (Fixed) successfully checked with "632.7GiB" free which is over the minimum of "2GiB".
+[2026-06-23 07:01:53.201 +00:00] [INF] [9] Jellyfin.Server.Startup: Storage path `"/config"` (Fixed) successfully checked with "632.7GiB" free which is over the minimum of "2GiB".
+[2026-06-23 07:01:53.206 +00:00] [INF] [9] Emby.Server.Implementations.AppBase.BaseConfigurationManager: Setting cache path: "/cache"
+[2026-06-23 07:01:53.297 +00:00] [INF] [9] Jellyfin.Database.Providers.Sqlite.SqliteDatabaseProvider: SQLite connection string: "Data Source=/config/data/jellyfin.db;Cache=Default;Default Timeout=30;Pooling=True"
+[2026-06-23 07:01:53.305 +00:00] [INF] [9] Jellyfin.Database.Providers.Sqlite.SqliteDatabaseProvider: SQLITE connection pragma command set to: 
+"PRAGMA locking_mode=NORMAL;
+PRAGMA journal_size_limit=134217728;
+PRAGMA synchronous=1;
+PRAGMA temp_store=2;
+"
+[2026-06-23 07:01:53.306 +00:00] [INF] [9] Jellyfin.Database.Implementations.Locking.NoLockBehavior: The database locking mode has been set to: NoLock.
+[2026-06-23 07:01:53.351 +00:00] [INF] [9] Jellyfin.Server.Migrations.JellyfinMigrationService: Initialise Migration service.
+[2026-06-23 07:01:54.744 +00:00] [INF] [9] Jellyfin.Server.Migrations.JellyfinMigrationService: There are 0 migrations for stage PreInitialisation.
+[2026-06-23 07:01:54.760 +00:00] [INF] [9] Emby.Server.Implementations.AppBase.BaseConfigurationManager: Setting cache path: "/cache"
+[2026-06-23 07:01:54.844 +00:00] [INF] [9] Emby.Server.Implementations.ApplicationHost: Loading assemblies
+[2026-06-23 07:01:54.862 +00:00] [INF] [9] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "ChapterCreator, Version=0.5.4.0, Culture=neutral, PublicKeyToken=null" from "/config/plugins/Chapter Creator_0.5.4.0/ChapterCreator.dll"
+[2026-06-23 07:01:54.864 +00:00] [INF] [9] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "Jellyfin.Plugin.CinemaMode, Version=0.6.0.0, Culture=neutral, PublicKeyToken=null" from "/config/plugins/Cinema Mode_0.6.0.0/Jellyfin.Plugin.CinemaMode.dll"
+[2026-06-23 07:01:54.868 +00:00] [INF] [9] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "Jellyfin.Plugin.CollectionSections, Version=2.3.10.0, Culture=neutral, PublicKeyToken=null" from "/config/plugins/Collection Sections_2.3.10.0/Jellyfin.Plugin.CollectionSections.dll"
+[2026-06-23 07:01:54.870 +00:00] [INF] [9] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "MetaBrainz.Common.Json, Version=6.0.0.0, Culture=neutral, PublicKeyToken=be12cbb629c03021" from "/config/plugins/Cover Art Archive_9.0.0.0/MetaBrainz.Common.Json.dll"
+[2026-06-23 07:01:54.871 +00:00] [INF] [9] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "Jellyfin.Plugin.CoverArtArchive, Version=9.0.0.0, Culture=neutral, PublicKeyToken=null" from "/config/plugins/Cover Art Archive_9.0.0.0/Jellyfin.Plugin.CoverArtArchive.dll"
+[2026-06-23 07:01:54.872 +00:00] [INF] [9] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "MetaBrainz.MusicBrainz.CoverArt, Version=6.0.0.0, Culture=neutral, PublicKeyToken=be12cbb629c03021" from "/config/plugins/Cover Art Archive_9.0.0.0/MetaBrainz.MusicBrainz.CoverArt.dll"
+[2026-06-23 07:01:54.873 +00:00] [INF] [9] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "Jellyfin.Plugin.CustomTabs, Version=0.2.10.0, Culture=neutral, PublicKeyToken=null" from "/config/plugins/Custom Tabs_0.2.10.0/Jellyfin.Plugin.CustomTabs.dll"
+[2026-06-23 07:01:54.877 +00:00] [INF] [9] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "Jellyfin.Plugin.FileTransformation, Version=2.5.11.0, Culture=neutral, PublicKeyToken=null" from "/config/plugins/File Transformation_2.5.11.0/Jellyfin.Plugin.FileTransformation.dll"
+[2026-06-23 07:01:54.879 +00:00] [INF] [9] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "Jellyfin.Plugin.GetAvatar, Version=1.6.4.0, Culture=neutral, PublicKeyToken=null" from "/config/plugins/GetAvatar_1.6.4.0/Jellyfin.Plugin.GetAvatar.dll"
+[2026-06-23 07:01:54.888 +00:00] [INF] [9] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "Jellyfin.Plugin.HomeScreenSections, Version=2.5.11.0, Culture=neutral, PublicKeyToken=null" from "/config/plugins/Home Screen Sections_2.5.11.0/Jellyfin.Plugin.HomeScreenSections.dll"
+[2026-06-23 07:01:54.890 +00:00] [INF] [9] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "Namo.Plugin.InPlayerEpisodePreview, Version=1.6.1.2, Culture=neutral, PublicKeyToken=null" from "/config/plugins/InPlayerEpisodePreview_1.6.1.2/Namo.Plugin.InPlayerEpisodePreview.dll"
+[2026-06-23 07:01:54.899 +00:00] [INF] [9] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "IntroSkipper, Version=1.10.11.21, Culture=neutral, PublicKeyToken=null" from "/config/plugins/Intro Skipper_1.10.11.21/IntroSkipper.dll"
+[2026-06-23 07:01:54.912 +00:00] [INF] [9] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "Jellyfin.Plugin.JellyfinEnhanced, Version=11.12.0.0, Culture=neutral, PublicKeyToken=null" from "/config/plugins/Jellyfin Enhanced_11.12.0.0/Jellyfin.Plugin.JellyfinEnhanced.dll"
+[2026-06-23 07:01:54.913 +00:00] [INF] [9] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "Jellyfin.Plugin.JellyTweaks, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null" from "/config/plugins/Jellyfin Tweaks_3.1.0.0/Jellyfin.Plugin.JellyTweaks.dll"
+[2026-06-23 07:01:54.915 +00:00] [INF] [9] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "Jellyfin.Plugin.MediaBar, Version=2.4.12.0, Culture=neutral, PublicKeyToken=null" from "/config/plugins/Media Bar_2.4.12.0/Jellyfin.Plugin.MediaBar.dll"
+[2026-06-23 07:01:54.916 +00:00] [INF] [9] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "Jellyfin.Plugin.PluginPages, Version=2.4.11.0, Culture=neutral, PublicKeyToken=null" from "/config/plugins/Plugin Pages_2.4.11.0/Jellyfin.Plugin.PluginPages.dll"
+[2026-06-23 07:01:54.920 +00:00] [INF] [9] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "SkipMe.Db.Plugin, Version=0.1.16.0, Culture=neutral, PublicKeyToken=null" from "/config/plugins/SkipMe.db_0.1.16.0/SkipMe.Db.Plugin.dll"
+[2026-06-23 07:01:54.961 +00:00] [INF] [9] Jellyfin.Networking.Manager.NetworkManager: Defined LAN subnets: ["127.0.0.1/8", "10.0.0.0/8", "172.16.0.0/12", "192.168.0.0/16"]
+[2026-06-23 07:01:54.961 +00:00] [INF] [9] Jellyfin.Networking.Manager.NetworkManager: Defined LAN exclusions: []
+[2026-06-23 07:01:54.962 +00:00] [INF] [9] Jellyfin.Networking.Manager.NetworkManager: Used LAN subnets: ["127.0.0.1/8", "10.0.0.0/8", "172.16.0.0/12", "192.168.0.0/16"]
+[2026-06-23 07:01:54.963 +00:00] [INF] [9] Jellyfin.Networking.Manager.NetworkManager: Filtered interface addresses: ["127.0.0.1", "172.21.0.2"]
+[2026-06-23 07:01:54.964 +00:00] [INF] [9] Jellyfin.Networking.Manager.NetworkManager: Bind Addresses ["0.0.0.0"]
+[2026-06-23 07:01:54.964 +00:00] [INF] [9] Jellyfin.Networking.Manager.NetworkManager: Remote IP filter is "Allowlist"
+[2026-06-23 07:01:54.964 +00:00] [INF] [9] Jellyfin.Networking.Manager.NetworkManager: Filtered subnets: []
+[2026-06-23 07:01:54.998 +00:00] [INF] [9] Jellyfin.Plugin.FileTransformation.PluginServiceRegistrator: [FileTransformation] RegisterServices called. Initializing module...
+[2026-06-23 07:01:55.009 +00:00] [INF] [9] Jellyfin.Plugin.FileTransformation.ModuleInitializer: Loading embedded dll: Jellyfin.Plugin.FileTransformation.0Harmony.dll
+[2026-06-23 07:01:55.014 +00:00] [INF] [9] Jellyfin.Plugin.FileTransformation.ModuleInitializer: Writing dll to: /tmp/jellyfin/tmpkGYFsB.tmp.dll to extract AssemblyName details, will be removed after loading
+[2026-06-23 07:01:55.029 +00:00] [INF] [9] Jellyfin.Plugin.FileTransformation.ModuleInitializer: Deleting: /tmp/jellyfin/tmpkGYFsB.tmp.dll
+[2026-06-23 07:01:55.032 +00:00] [INF] [9] Jellyfin.Plugin.FileTransformation.ModuleInitializer: Loaded assembly: 0Harmony, Version=2.4.0.0, Culture=neutral, PublicKeyToken=null
+[2026-06-23 07:01:55.449 +00:00] [INF] [9] Jellyfin.Plugin.FileTransformation.PluginServiceRegistrator: [FileTransformation] ModuleInitializer complete. Setting up delegates...
+[2026-06-23 07:01:55.449 +00:00] [INF] [9] Jellyfin.Plugin.FileTransformation.PluginServiceRegistrator: [FileTransformation] Delegates set. Registering DI services...
+[2026-06-23 07:01:55.449 +00:00] [INF] [9] Jellyfin.Plugin.FileTransformation.PluginServiceRegistrator: [FileTransformation] DI services registered successfully.
+[2026-06-23 07:01:55.599 +00:00] [INF] [9] Jellyfin.Database.Providers.Sqlite.SqliteDatabaseProvider: SQLite connection string: "Data Source=/config/data/jellyfin.db;Cache=Default;Default Timeout=30;Pooling=True"
+[2026-06-23 07:01:55.599 +00:00] [INF] [9] Jellyfin.Database.Providers.Sqlite.SqliteDatabaseProvider: SQLITE connection pragma command set to: 
+"PRAGMA locking_mode=NORMAL;
+PRAGMA journal_size_limit=134217728;
+PRAGMA synchronous=1;
+PRAGMA temp_store=2;
+"
+[2026-06-23 07:01:55.599 +00:00] [INF] [9] Jellyfin.Database.Implementations.Locking.NoLockBehavior: The database locking mode has been set to: NoLock.
+[2026-06-23 07:01:55.606 +00:00] [INF] [9] Main: Prepare system for possible migrations
+[2026-06-23 07:01:55.645 +00:00] [INF] [9] Jellyfin.Server.Migrations.JellyfinMigrationService: There are 0 migrations for stage CoreInitialisation.
+[2026-06-23 07:01:55.898 +00:00] [INF] [9] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "Chapter Creator" "0.5.4.0"
+[2026-06-23 07:01:55.900 +00:00] [INF] [9] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "Cinema Mode" "0.6.0.0"
+[2026-06-23 07:01:55.902 +00:00] [INF] [9] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "Collection Sections" "2.3.10.0"
+[2026-06-23 07:01:55.903 +00:00] [INF] [9] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "Cover Art Archive" "9.0.0.0"
+[2026-06-23 07:01:55.904 +00:00] [INF] [9] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "Custom Tabs" "0.2.10.0"
+[2026-06-23 07:01:55.926 +00:00] [INF] [9] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "File Transformation" "2.5.11.0"
+[2026-06-23 07:01:55.927 +00:00] [INF] [9] Jellyfin.Plugin.GetAvatar.Plugin: GetAvatar Plugin initialized
+[2026-06-23 07:01:55.928 +00:00] [INF] [9] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "GetAvatar" "1.6.4.0"
+[2026-06-23 07:01:56.464 +00:00] [INF] [9] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "Home Screen Sections" "2.5.11.0"
+[2026-06-23 07:01:56.466 +00:00] [INF] [9] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "InPlayerEpisodePreview" "1.6.1.2"
+[2026-06-23 07:01:56.914 +00:00] [INF] [9] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "Intro Skipper" "1.10.11.21"
+[2026-06-23 07:01:56.932 +00:00] [INF] [9] Jellyfin.Plugin.JellyfinEnhanced: "Jellyfin Enhanced v11.12.0.0 initialized. Plugin logs will be written to: /config/log/JellyfinEnhanced_2026-06-23.log"
+[2026-06-23 07:01:57.141 +00:00] [INF] [9] Jellyfin.Plugin.JellyfinEnhanced: "Normalized shortcut list: dropped 19 duplicate(s), 0 malformed entry/entries, added 0 missing default(s)"
+[2026-06-23 07:01:57.143 +00:00] [INF] [9] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "Jellyfin Enhanced" "11.12.0.0"
+[2026-06-23 07:01:57.145 +00:00] [INF] [9] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "Jellyfin Tweaks" "3.1.0.0"
+[2026-06-23 07:01:57.146 +00:00] [INF] [9] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "Media Bar" "2.4.12.0"
+[2026-06-23 07:01:57.152 +00:00] [INF] [9] Jellyfin.Plugin.PluginPages.PluginPagesPlugin: Loading plugin pages from /config/plugins/configurations/Jellyfin.Plugin.PluginPages
+[2026-06-23 07:01:57.152 +00:00] [INF] [9] Jellyfin.Plugin.PluginPages.PluginPagesPlugin: Found config.json in /config/plugins/configurations/Jellyfin.Plugin.PluginPages
+[2026-06-23 07:01:57.202 +00:00] [INF] [9] Jellyfin.Plugin.PluginPages.PluginPagesPlugin: Registering page: Jellyfin.Plugin.HomeScreenSections Modular Home /ModularHomeViews/settings
+[2026-06-23 07:01:57.205 +00:00] [INF] [9] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "Plugin Pages" "2.4.11.0"
+[2026-06-23 07:01:57.206 +00:00] [INF] [9] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "SkipMe.db" "0.1.16.0"
+[2026-06-23 07:01:57.207 +00:00] [INF] [9] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "TMDb" "10.11.11.0"
+[2026-06-23 07:01:57.207 +00:00] [INF] [9] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "Studio Images" "10.11.11.0"
+[2026-06-23 07:01:57.207 +00:00] [INF] [9] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "OMDb" "10.11.11.0"
+[2026-06-23 07:01:57.229 +00:00] [INF] [9] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "MusicBrainz" "10.11.11.0"
+[2026-06-23 07:01:57.229 +00:00] [INF] [9] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "AudioDB" "10.11.11.0"
+[2026-06-23 07:01:57.293 +00:00] [INF] [9] Jellyfin.Server.Migrations.JellyfinMigrationService: There are 0 migrations for stage AppInitialisation.
+[2026-06-23 07:01:57.315 +00:00] [INF] [13] Jellyfin.Plugin.GetAvatar.Services.AvatarService: AvatarService constructor called. Plugin.Instance is "initialized"
+[2026-06-23 07:01:57.315 +00:00] [INF] [13] Jellyfin.Plugin.GetAvatar.Services.AvatarService: Avatar directory path: "/config/plugins/configurations/GetAvatar/avatars"
+[2026-06-23 07:01:57.315 +00:00] [INF] [13] Jellyfin.Plugin.GetAvatar.Services.AvatarService: Avatar directory already exists: "/config/plugins/configurations/GetAvatar/avatars"
+[2026-06-23 07:01:57.351 +00:00] [INF] [13] Main: Kestrel is listening on "0.0.0.0"
+[2026-06-23 07:01:57.363 +00:00] [INF] [13] Jellyfin.Plugin.GetAvatar.AvatarValidationService: GetAvatar validation service starting...
+[2026-06-23 07:02:02.396 +00:00] [INF] [13] Jellyfin.Plugin.GetAvatar.Services.AvatarService: No user avatars to validate
+[2026-06-23 07:02:02.396 +00:00] [INF] [13] Jellyfin.Plugin.GetAvatar.AvatarValidationService: Avatar validation completed. All avatars are valid.
+[2026-06-23 07:02:02.585 +00:00] [INF] [13] Jellyfin.Plugin.GetAvatar.Services.AvatarService: Cleaned up 0 orphaned profile images
+[2026-06-23 07:02:02.786 +00:00] [INF] [13] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for 'main.jellyfin.bundle.js' with ID 'c83d86bb-a1e0-4c35-a113-e2101cf4ee6b'
+[2026-06-23 07:02:03.853 +00:00] [WRN] [13] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware: The WebRootPath was not found: "/wwwroot". Static files may be unavailable.
+[2026-06-23 07:02:03.903 +00:00] [INF] [13] Emby.Server.Implementations.ApplicationHost: Running startup tasks
+[2026-06-23 07:02:03.907 +00:00] [INF] [9] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2026-06-23 07:02:03.943 +00:00] [INF] [13] Emby.Server.Implementations.ScheduledTasks.TaskManager: Daily trigger for "HSS Daily Translation Cache" set to fire at 2026-06-24 03:00:00.000 +00:00, which is 19:57:56.0563598 from now.
+[2026-06-23 07:02:03.945 +00:00] [INF] [13] Emby.Server.Implementations.ScheduledTasks.TaskManager: Daily trigger for "Home Sections Image Cache Cleanup" set to fire at 2026-06-24 03:00:00.000 +00:00, which is 19:57:56.0543798 from now.
+[2026-06-23 07:02:03.948 +00:00] [INF] [13] Emby.Server.Implementations.ScheduledTasks.TaskManager: Daily trigger for "Detect and Analyze Media Segments" set to fire at 2026-06-24 00:00:00.000 +00:00, which is 16:57:56.0516728 from now.
+[2026-06-23 07:02:03.950 +00:00] [INF] [13] Emby.Server.Implementations.ScheduledTasks.TaskManager: Daily trigger for "Build Tag Cache" set to fire at 2026-06-24 03:00:00.000 +00:00, which is 19:57:56.0498905 from now.
+[2026-06-23 07:02:03.951 +00:00] [INF] [13] Emby.Server.Implementations.ScheduledTasks.TaskManager: Daily trigger for "Sync Watchlist from Jellyfin to Seerr" set to fire at 2026-06-24 03:30:00.000 +00:00, which is 20:27:56.0489424 from now.
+[2026-06-23 07:02:03.954 +00:00] [INF] [13] Emby.Server.Implementations.ScheduledTasks.TaskManager: Daily trigger for "Sync Watchlist from Seerr to Jellyfin" set to fire at 2026-06-24 03:00:00.000 +00:00, which is 19:57:56.0456482 from now.
+[2026-06-23 07:02:03.955 +00:00] [INF] [13] Emby.Server.Implementations.ScheduledTasks.TaskManager: Daily trigger for "Jellyfin Tweaks Startup" set to fire at 2026-06-23 12:00:00.000 +00:00, which is 04:57:56.0443183 from now.
+[2026-06-23 07:02:03.964 +00:00] [INF] [13] Emby.Server.Implementations.ScheduledTasks.TaskManager: Daily trigger for "Generate Trickplay Images" set to fire at 2026-06-24 03:00:00.000 +00:00, which is 19:57:56.0355409 from now.
+[2026-06-23 07:02:03.967 +00:00] [INF] [13] Emby.Server.Implementations.ScheduledTasks.TaskManager: Daily trigger for "Extract Chapter Images" set to fire at 2026-06-24 02:00:00.000 +00:00, which is 18:57:56.0325797 from now.
+[2026-06-23 07:02:04.001 +00:00] [INF] [13] MediaBrowser.MediaEncoding.Encoder.MediaEncoder: Found ffmpeg version "7.1.4"
+[2026-06-23 07:02:04.056 +00:00] [INF] [13] MediaBrowser.MediaEncoding.Encoder.MediaEncoder: Available "decoders": ["libdav1d", "av1", "av1_cuvid", "av1_qsv", "h264", "h264_qsv", "h264_cuvid", "hevc", "hevc_qsv", "hevc_cuvid", "mpeg2video", "mpeg2_qsv", "mpeg2_cuvid", "mpeg4", "mpeg4_cuvid", "msmpeg4", "vc1_qsv", "vc1_cuvid", "vp8", "libvpx", "vp8_cuvid", "vp8_qsv", "vp9", "libvpx-vp9", "vp9_cuvid", "vp9_qsv", "aac", "ac3", "ac4", "dca", "flac", "mp3", "truehd"]
+[2026-06-23 07:02:04.094 +00:00] [INF] [13] MediaBrowser.MediaEncoding.Encoder.MediaEncoder: Available "encoders": ["libsvtav1", "av1_nvenc", "av1_qsv", "av1_amf", "av1_vaapi", "libx264", "h264_amf", "h264_nvenc", "h264_qsv", "h264_v4l2m2m", "h264_vaapi", "libx265", "hevc_amf", "hevc_nvenc", "hevc_qsv", "hevc_vaapi", "mjpeg_qsv", "mjpeg_vaapi", "aac", "libfdk_aac", "ac3", "alac", "dca", "flac", "libmp3lame", "libopus", "truehd", "libvorbis", "srt"]
+[2026-06-23 07:02:04.120 +00:00] [INF] [13] MediaBrowser.MediaEncoding.Encoder.MediaEncoder: Available filters: ["bwdif_cuda", "bwdif_opencl", "deinterlace_qsv", "deinterlace_vaapi", "flip_vulkan", "hwupload_cuda", "hwupload_vaapi", "libplacebo", "overlay_opencl", "overlay_qsv", "overlay_vaapi", "overlay_vulkan", "overlay_cuda", "procamp_vaapi", "scale_cuda", "scale_opencl", "scale_qsv", "scale_vaapi", "scale_vulkan", "tonemapx", "tonemap_cuda", "tonemap_opencl", "tonemap_vaapi", "transpose_cuda", "transpose_opencl", "transpose_vaapi", "transpose_vulkan", "vpp_qsv", "yadif_cuda", "yadif_opencl", "zscale", "alphasrc"]
+[2026-06-23 07:02:04.464 +00:00] [INF] [13] MediaBrowser.MediaEncoding.Encoder.MediaEncoder: Available hwaccel types: ["cuda", "vaapi", "qsv", "drm", "opencl", "vulkan"]
+[2026-06-23 07:02:06.254 +00:00] [INF] [13] MediaBrowser.MediaEncoding.Encoder.MediaEncoder: FFmpeg: "/usr/lib/jellyfin-ffmpeg/ffmpeg"
+[2026-06-23 07:02:06.255 +00:00] [INF] [13] Emby.Server.Implementations.ApplicationHost: ServerId: "de9d59cb023941918e05b8254995d015"
+[2026-06-23 07:02:06.255 +00:00] [INF] [13] Emby.Server.Implementations.ApplicationHost: Core startup complete
+[2026-06-23 07:02:06.255 +00:00] [INF] [13] Main: Startup complete 0:00:13.7654272
+[2026-06-23 07:02:06.950 +00:00] [INF] [7] Jellyfin.Plugin.CollectionSections.Services.StartupService: CollectionSections Startup. Starting cache process for playlists and collections for quicker data retrievable on request.
+[2026-06-23 07:02:06.953 +00:00] [INF] [10] Jellyfin.Plugin.CustomTabs.CustomTabsPlugin: CustomTabs Startup. Registering file transformations.
+[2026-06-23 07:02:06.954 +00:00] [INF] [23] Jellyfin.Plugin.JellyfinEnhanced: "[Clear Translation Cache] Translation cache clear signal set at 2026-06-23T07:02:06.9520000+00:00. All clients will clear their translation cache on next page load."
+[2026-06-23 07:02:06.954 +00:00] [INF] [24] Jellyfin.Plugin.JellyfinEnhanced: "Jellyfin Enhanced Startup Task run successfully."
+[2026-06-23 07:02:06.955 +00:00] [INF] [23] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Refresh Translation Cache" Completed after 0 minute(s) and 0 seconds
+[2026-06-23 07:02:06.956 +00:00] [INF] [13] Namo.Plugin.InPlayerEpisodePreview.InPlayerEpisodePreviewPlugin: Register InPlayerEpisodePreview for FileTransformation plugin.
+[2026-06-23 07:02:06.956 +00:00] [INF] [10] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for 'index.html' with ID 'dcaafb64-88de-4efa-b77b-ae0616291cbb'
+[2026-06-23 07:02:06.956 +00:00] [INF] [13] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for 'index.html' with ID '73833d5f-0bcb-45dc-ab8b-7ce668f4345d'
+[2026-06-23 07:02:06.956 +00:00] [INF] [10] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for 'home-html\..*\.chunk\.js' with ID '403e6374-7433-4137-b24f-2be01a14a90f'
+[2026-06-23 07:02:06.957 +00:00] [INF] [13] Emby.Server.Implementations.ScheduledTasks.TaskManager: "InPlayerEpisodePreview Startup" Completed after 0 minute(s) and 0 seconds
+[2026-06-23 07:02:06.957 +00:00] [INF] [10] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Custom Tabs Startup" Completed after 0 minute(s) and 0 seconds
+[2026-06-23 07:02:07.015 +00:00] [INF] [24] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for 'index.html' with ID 'f69e946a-4b3c-4e9a-8f0a-8d7c1b2c4d9b'
+[2026-06-23 07:02:07.015 +00:00] [INF] [24] Jellyfin.Plugin.JellyfinEnhanced: "Successfully registered Jellyfin Enhanced Script Injection with File Transformation Plugin."
+[2026-06-23 07:02:07.017 +00:00] [INF] [7] Jellyfin.Plugin.CollectionSections.Services.StartupService: Caching data for user senjo
+[2026-06-23 07:02:07.020 +00:00] [INF] [15] Jellyfin.Plugin.MediaBar.MediaBarPlugin: MediaBar Startup. Registering file transformations.
+[2026-06-23 07:02:07.022 +00:00] [INF] [24] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for '.*icon-transparent.*\.png$' with ID 'c207f6d2-67a7-4a63-9c50-7f7e2c6f2b0a'
+[2026-06-23 07:02:07.022 +00:00] [INF] [15] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for 'index.html' with ID '0dfac9d7-d898-4944-900b-1c1837707279'
+[2026-06-23 07:02:07.022 +00:00] [INF] [24] Jellyfin.Plugin.JellyfinEnhanced: "Registered asset replacement for pattern '.*icon-transparent.*\.png$' with ID c207f6d2-67a7-4a63-9c50-7f7e2c6f2b0a."
+[2026-06-23 07:02:07.022 +00:00] [INF] [15] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for 'avatars/list.txt' with ID '8d374d6b-3c5b-464a-a2a2-96e92fa81345'
+[2026-06-23 07:02:07.022 +00:00] [INF] [15] Emby.Server.Implementations.ScheduledTasks.TaskManager: "MediaBar Startup" Completed after 0 minute(s) and 0 seconds
+[2026-06-23 07:02:07.022 +00:00] [INF] [28] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Clean Transcode Directory" Completed after 0 minute(s) and 0 seconds
+[2026-06-23 07:02:07.023 +00:00] [INF] [24] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for '.*banner-light.*\.png$' with ID '6f4b2e4b-6273-4a2d-b1ea-42c0d8f90c01'
+[2026-06-23 07:02:07.044 +00:00] [INF] [24] Jellyfin.Plugin.JellyfinEnhanced: "Registered asset replacement for pattern '.*banner-light.*\.png$' with ID 6f4b2e4b-6273-4a2d-b1ea-42c0d8f90c01."
+[2026-06-23 07:02:07.044 +00:00] [INF] [24] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for '.*banner-dark.*\.png$' with ID 'a1aa3c3d-5e9f-4b45-bda0-43be64dae124'
+[2026-06-23 07:02:07.044 +00:00] [INF] [24] Jellyfin.Plugin.JellyfinEnhanced: "Registered asset replacement for pattern '.*banner-dark.*\.png$' with ID a1aa3c3d-5e9f-4b45-bda0-43be64dae124."
+[2026-06-23 07:02:07.044 +00:00] [INF] [24] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for '.*favicon.*\.ico$' with ID 'd5b8f4c2-9a1e-4f7b-8c3d-7e2a5b9c1d4f'
+[2026-06-23 07:02:07.044 +00:00] [INF] [24] Jellyfin.Plugin.JellyfinEnhanced: "Registered asset replacement for pattern '.*favicon.*\.ico$' with ID d5b8f4c2-9a1e-4f7b-8c3d-7e2a5b9c1d4f."
+[2026-06-23 07:02:07.044 +00:00] [INF] [24] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for '.*touchicon\.f5bbb798cb2c65908633\.png$' with ID 'a8f3b2b3-7c9d-4c0f-9f2a-1c2d3e4f5a67'
+[2026-06-23 07:02:07.044 +00:00] [INF] [24] Jellyfin.Plugin.JellyfinEnhanced: "Registered asset replacement for pattern '.*touchicon\.f5bbb798cb2c65908633\.png$' with ID a8f3b2b3-7c9d-4c0f-9f2a-1c2d3e4f5a67."
+[2026-06-23 07:02:07.044 +00:00] [INF] [25] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for 'index.html' with ID 'dfee3828-01df-49df-85b1-5c2b75e5ea1a'
+[2026-06-23 07:02:07.044 +00:00] [INF] [24] Jellyfin.Plugin.JellyfinEnhanced: "Registered Jellyfin Enhanced Custom Branding with File Transformation Plugin."
+[2026-06-23 07:02:07.045 +00:00] [INF] [25] Jellyfin.Plugin.JellyTweaks.Services.StartupService: Successfully registered Jellyfin Tweaks script injection with the File Transformation plugin.
+[2026-06-23 07:02:07.045 +00:00] [INF] [24] Jellyfin.Plugin.JellyfinEnhanced: "[Auto-Season-Request] Auto-request monitoring is disabled in configuration - not subscribing to playback events"
+[2026-06-23 07:02:07.046 +00:00] [INF] [24] Jellyfin.Plugin.JellyfinEnhanced: "[Auto-Movie-Request] Auto-Movie-Request monitoring is disabled in configuration - not subscribing to playback events"
+[2026-06-23 07:02:07.046 +00:00] [INF] [24] Jellyfin.Plugin.JellyfinEnhanced: "[Watchlist] Watchlist monitoring is disabled in configuration - not subscribing to library events"
+[2026-06-23 07:02:07.047 +00:00] [INF] [24] Jellyfin.Plugin.JellyfinEnhanced: "[SeerrScan] Subscribed to library ItemAdded events"
+[2026-06-23 07:02:07.047 +00:00] [INF] [25] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Jellyfin Tweaks Startup" Completed after 0 minute(s) and 0 seconds
+[2026-06-23 07:02:07.048 +00:00] [INF] [26] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for 'index.html' with ID '9340b171-0ae4-4d13-9970-9c4c4feba227'
+[2026-06-23 07:02:07.048 +00:00] [INF] [26] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for 'userpluginsettings.html' with ID 'a837996a-2f73-4ad2-9467-e0410222d36f'
+[2026-06-23 07:02:07.048 +00:00] [INF] [26] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for 'user-plugin.undefined.chunk.js' with ID '345a80b2-2ac2-42f5-834c-809947778a64'
+[2026-06-23 07:02:07.048 +00:00] [INF] [26] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for 'user-plugin-index-html.undefined.chunk.js' with ID '47a40f72-1af9-47b9-a2eb-e073317be4b0'
+[2026-06-23 07:02:07.048 +00:00] [INF] [26] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for 'main.jellyfin.bundle.js' with ID '898bd8c0-70fa-4f63-a4e8-bf16de51dfe4'
+[2026-06-23 07:02:07.048 +00:00] [INF] [26] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for 'main.jellyfin.bundle.js' with ID '6e4bced9-d332-4b95-93f3-b82f088f56ab'
+[2026-06-23 07:02:07.048 +00:00] [INF] [26] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for 'runtime.bundle.js' with ID 'a3530fb2-6d2f-4894-8ca7-691c4e98d1ed'
+[2026-06-23 07:02:07.048 +00:00] [INF] [26] Emby.Server.Implementations.ScheduledTasks.TaskManager: "PluginPages Startup" Completed after 0 minute(s) and 0 seconds
+[2026-06-23 07:02:07.146 +00:00] [INF] [24] Jellyfin.Plugin.JellyfinEnhanced: "[TagCache] Loaded 307 entries from disk (v1)"
+[2026-06-23 07:02:07.147 +00:00] [INF] [24] Jellyfin.Plugin.JellyfinEnhanced: "[TagCacheMonitor] Subscribed to ItemAdded, ItemUpdated, and ItemRemoved events"
+[2026-06-23 07:02:07.147 +00:00] [INF] [24] Jellyfin.Plugin.JellyfinEnhanced: "Jellyfin Enhanced Startup Task completed successfully."
+[2026-06-23 07:02:07.149 +00:00] [INF] [24] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Jellyfin Enhanced Startup" Completed after 0 minute(s) and 0 seconds
+[2026-06-23 07:02:07.181 +00:00] [INF] [9] Jellyfin.Plugin.HomeScreenSections.HomeScreenSectionsPlugin: Found loadSections in `56213.a6cde3c8ba80d7030952.chunk.js` registering transformation for it with ID 'ba026bfe-eba5-42d8-aa0f-e3b0ee31f566'
+[2026-06-23 07:02:07.217 +00:00] [INF] [22] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Clean up collections and playlists" Completed after 0 minute(s) and 0 seconds
+[2026-06-23 07:02:07.308 +00:00] [INF] [7] Jellyfin.Plugin.CollectionSections.Services.StartupService: Caching data for user senjo finished
+[2026-06-23 07:02:07.308 +00:00] [INF] [7] Jellyfin.Plugin.CollectionSections.Services.StartupService: Caching finished
+[2026-06-23 07:02:07.339 +00:00] [INF] [7] Emby.Server.Implementations.ScheduledTasks.TaskManager: "CollectionSections Startup" Completed after 0 minute(s) and 0 seconds
+[2026-06-23 07:02:07.412 +00:00] [INF] [9] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for 'index.html' with ID 'e531b5a0-5493-42b0-b632-619e2d06db5c'
+[2026-06-23 07:02:07.413 +00:00] [INF] [9] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for '56213\.[^.]+\.chunk\.js' with ID 'ba026bfe-eba5-42d8-aa0f-e3b0ee31f566'
+[2026-06-23 07:02:07.413 +00:00] [INF] [9] Emby.Server.Implementations.ScheduledTasks.TaskManager: "HomeScreenSections Startup" Completed after 0 minute(s) and 0 seconds
+[2026-06-23 07:02:18.297 +00:00] [INF] [26] Emby.Server.Implementations.ScheduledTasks.TaskManager: "HSS Daily Translation Cache" Completed after 0 minute(s) and 11 seconds
+[2026-06-23 07:02:20.438 +00:00] [INF] [9] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Update Plugins" Completed after 0 minute(s) and 13 seconds
+[2026-06-23 07:02:22.672 +00:00] [INF] [25] Emby.Server.Implementations.HttpServer.WebSocketManager: WS "172.21.0.1" request
+[2026-06-23 07:03:19.221 +00:00] [WRN] [23] Emby.Server.Implementations.HttpServer.WebSocketConnection: WS "172.21.0.1" error receiving data: "The remote party closed the WebSocket connection without completing the close handshake."
+[2026-06-23 07:03:19.243 +00:00] [INF] [23] Emby.Server.Implementations.HttpServer.WebSocketManager: WS "172.21.0.1" closed
+[2026-06-23 07:03:59.797 +00:00] [INF] [31] Emby.Server.Implementations.HttpServer.WebSocketManager: WS "172.21.0.1" request
+[2026-06-23 07:05:51.788 +00:00] [WRN] [3] Emby.Server.Implementations.HttpServer.WebSocketConnection: WS "172.21.0.1" error receiving data: "The remote party closed the WebSocket connection without completing the close handshake."
+[2026-06-23 07:05:51.791 +00:00] [INF] [3] Emby.Server.Implementations.HttpServer.WebSocketManager: WS "172.21.0.1" closed
+[2026-06-23 07:07:04.059 +00:00] [INF] [21] Emby.Server.Implementations.HttpServer.WebSocketManager: WS "172.21.0.1" request
+[2026-06-23 08:09:10.555 +00:00] [INF] [134] Emby.Server.Implementations.Session.SessionManager: Sending shutdown notifications
+[2026-06-23 08:09:10.562 +00:00] [INF] [131] Emby.Server.Implementations.HttpServer.WebSocketManager: WS "172.21.0.1" closed
+[2026-06-23 08:09:10.574 +00:00] [INF] [131] Jellyfin.Plugin.GetAvatar.AvatarValidationService: GetAvatar validation service stopping...
+[2026-06-23 08:09:10.574 +00:00] [INF] [131] Main: Running query planner optimizations in the database... This might take a while
+[2026-06-23 08:09:10.598 +00:00] [INF] [136] Jellyfin.Plugin.JellyfinEnhanced: "[Watchlist] Unsubscribing from library events"
+[2026-06-23 08:09:10.598 +00:00] [INF] [136] Jellyfin.Plugin.JellyfinEnhanced: "[Auto-Movie-Request] Unsubscribing from playback events"
+[2026-06-23 08:09:10.599 +00:00] [INF] [136] Jellyfin.Plugin.JellyfinEnhanced: "[Auto-Season-Request] Unsubscribing from playback events"
+[2026-06-23 08:09:10.607 +00:00] [INF] [136] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2026-06-23 08:09:10.613 +00:00] [INF] [131] Emby.Server.Implementations.ApplicationHost: Disposing "CoreAppHost"
+[2026-06-23 08:09:10.613 +00:00] [INF] [131] Emby.Server.Implementations.ApplicationHost: Disposing "MusicBrainzArtistProvider"
+[2026-06-23 08:09:10.613 +00:00] [INF] [131] Emby.Server.Implementations.ApplicationHost: Disposing "MusicBrainzAlbumProvider"
+[2026-06-23 08:09:10.614 +00:00] [INF] [131] Emby.Server.Implementations.ApplicationHost: Disposing "CoverArtArchiveImageProvider"
+[2026-06-23 08:09:10.614 +00:00] [INF] [131] Emby.Server.Implementations.ApplicationHost: Disposing "PluginManager"
+[2026-06-23 08:18:27.328 +00:00] [INF] [1] Emby.Server.Implementations.AppBase.BaseConfigurationManager: Setting cache path: "/cache"
+[2026-06-23 08:18:27.524 +00:00] [INF] [10] Jellyfin.Server.ServerSetupApp.SetupServer: Kestrel is listening on "0.0.0.0"
+[2026-06-23 08:18:27.564 +00:00] [INF] [10] Main: Jellyfin version: "10.11.11"
+[2026-06-23 08:18:27.568 +00:00] [INF] [10] Main: Environment Variables: ["[JELLYFIN_DATA_DIR, /config]", "[JELLYFIN_CONFIG_DIR, /config/config]", "[JELLYFIN_LOG_DIR, /config/log]", "[JELLYFIN_FFMPEG, /usr/lib/jellyfin-ffmpeg/ffmpeg]", "[JELLYFIN_WEB_DIR, /jellyfin/jellyfin-web]", "[JELLYFIN_CACHE_DIR, /cache]"]
+[2026-06-23 08:18:27.570 +00:00] [INF] [10] Main: Arguments: ["/jellyfin/jellyfin.dll"]
+[2026-06-23 08:18:27.570 +00:00] [INF] [10] Main: Operating system: "Debian GNU/Linux 13 (trixie)"
+[2026-06-23 08:18:27.571 +00:00] [INF] [10] Main: Architecture: X64
+[2026-06-23 08:18:27.571 +00:00] [INF] [10] Main: 64-Bit Process: True
+[2026-06-23 08:18:27.571 +00:00] [INF] [10] Main: User Interactive: True
+[2026-06-23 08:18:27.572 +00:00] [INF] [10] Main: Processor count: 16
+[2026-06-23 08:18:27.572 +00:00] [INF] [10] Main: Program data path: "/config"
+[2026-06-23 08:18:27.572 +00:00] [INF] [10] Main: Log directory path: "/config/log"
+[2026-06-23 08:18:27.572 +00:00] [INF] [10] Main: Config directory path: "/config/config"
+[2026-06-23 08:18:27.572 +00:00] [INF] [10] Main: Cache path: "/cache"
+[2026-06-23 08:18:27.572 +00:00] [INF] [10] Main: Temp directory path: "/tmp/jellyfin"
+[2026-06-23 08:18:27.572 +00:00] [INF] [10] Main: Web resources path: "/jellyfin/jellyfin-web"
+[2026-06-23 08:18:27.573 +00:00] [INF] [10] Main: Application directory: "/jellyfin/"
+[2026-06-23 08:18:27.591 +00:00] [INF] [10] Jellyfin.Server.Startup: Storage path `"/config/data"` (Fixed) successfully checked with "633.6GiB" free which is over the minimum of "2GiB".
+[2026-06-23 08:18:27.592 +00:00] [INF] [10] Jellyfin.Server.Startup: Storage path `"/cache"` (Fixed) successfully checked with "633.6GiB" free which is over the minimum of "2GiB".
+[2026-06-23 08:18:27.592 +00:00] [INF] [10] Jellyfin.Server.Startup: Storage path `"/config"` (Fixed) successfully checked with "633.6GiB" free which is over the minimum of "2GiB".
+[2026-06-23 08:18:27.596 +00:00] [INF] [10] Emby.Server.Implementations.AppBase.BaseConfigurationManager: Setting cache path: "/cache"
+[2026-06-23 08:18:27.663 +00:00] [INF] [10] Jellyfin.Database.Providers.Sqlite.SqliteDatabaseProvider: SQLite connection string: "Data Source=/config/data/jellyfin.db;Cache=Default;Default Timeout=30;Pooling=True"
+[2026-06-23 08:18:27.670 +00:00] [INF] [10] Jellyfin.Database.Providers.Sqlite.SqliteDatabaseProvider: SQLITE connection pragma command set to: 
+"PRAGMA locking_mode=NORMAL;
+PRAGMA journal_size_limit=134217728;
+PRAGMA synchronous=1;
+PRAGMA temp_store=2;
+"
+[2026-06-23 08:18:27.672 +00:00] [INF] [10] Jellyfin.Database.Implementations.Locking.NoLockBehavior: The database locking mode has been set to: NoLock.
+[2026-06-23 08:18:27.701 +00:00] [INF] [10] Jellyfin.Server.Migrations.JellyfinMigrationService: Initialise Migration service.
+[2026-06-23 08:18:28.816 +00:00] [INF] [10] Jellyfin.Server.Migrations.JellyfinMigrationService: There are 0 migrations for stage PreInitialisation.
+[2026-06-23 08:18:28.830 +00:00] [INF] [10] Emby.Server.Implementations.AppBase.BaseConfigurationManager: Setting cache path: "/cache"
+[2026-06-23 08:18:28.898 +00:00] [INF] [10] Emby.Server.Implementations.ApplicationHost: Loading assemblies
+[2026-06-23 08:18:28.908 +00:00] [INF] [10] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "ChapterCreator, Version=0.5.4.0, Culture=neutral, PublicKeyToken=null" from "/config/plugins/Chapter Creator_0.5.4.0/ChapterCreator.dll"
+[2026-06-23 08:18:28.909 +00:00] [INF] [10] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "Jellyfin.Plugin.CinemaMode, Version=0.6.0.0, Culture=neutral, PublicKeyToken=null" from "/config/plugins/Cinema Mode_0.6.0.0/Jellyfin.Plugin.CinemaMode.dll"
+[2026-06-23 08:18:28.910 +00:00] [INF] [10] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "Jellyfin.Plugin.CollectionSections, Version=2.3.10.0, Culture=neutral, PublicKeyToken=null" from "/config/plugins/Collection Sections_2.3.10.0/Jellyfin.Plugin.CollectionSections.dll"
+[2026-06-23 08:18:28.911 +00:00] [INF] [10] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "MetaBrainz.Common.Json, Version=6.0.0.0, Culture=neutral, PublicKeyToken=be12cbb629c03021" from "/config/plugins/Cover Art Archive_9.0.0.0/MetaBrainz.Common.Json.dll"
+[2026-06-23 08:18:28.912 +00:00] [INF] [10] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "Jellyfin.Plugin.CoverArtArchive, Version=9.0.0.0, Culture=neutral, PublicKeyToken=null" from "/config/plugins/Cover Art Archive_9.0.0.0/Jellyfin.Plugin.CoverArtArchive.dll"
+[2026-06-23 08:18:28.912 +00:00] [INF] [10] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "MetaBrainz.MusicBrainz.CoverArt, Version=6.0.0.0, Culture=neutral, PublicKeyToken=be12cbb629c03021" from "/config/plugins/Cover Art Archive_9.0.0.0/MetaBrainz.MusicBrainz.CoverArt.dll"
+[2026-06-23 08:18:28.913 +00:00] [INF] [10] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "Jellyfin.Plugin.CustomTabs, Version=0.2.10.0, Culture=neutral, PublicKeyToken=null" from "/config/plugins/Custom Tabs_0.2.10.0/Jellyfin.Plugin.CustomTabs.dll"
+[2026-06-23 08:18:28.914 +00:00] [INF] [10] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "Jellyfin.Plugin.FileTransformation, Version=2.5.11.0, Culture=neutral, PublicKeyToken=null" from "/config/plugins/File Transformation_2.5.11.0/Jellyfin.Plugin.FileTransformation.dll"
+[2026-06-23 08:18:28.915 +00:00] [INF] [10] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "Jellyfin.Plugin.GetAvatar, Version=1.6.4.0, Culture=neutral, PublicKeyToken=null" from "/config/plugins/GetAvatar_1.6.4.0/Jellyfin.Plugin.GetAvatar.dll"
+[2026-06-23 08:18:28.920 +00:00] [INF] [10] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "Jellyfin.Plugin.HomeScreenSections, Version=2.5.11.0, Culture=neutral, PublicKeyToken=null" from "/config/plugins/Home Screen Sections_2.5.11.0/Jellyfin.Plugin.HomeScreenSections.dll"
+[2026-06-23 08:18:28.921 +00:00] [INF] [10] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "Namo.Plugin.InPlayerEpisodePreview, Version=1.6.1.2, Culture=neutral, PublicKeyToken=null" from "/config/plugins/InPlayerEpisodePreview_1.6.1.2/Namo.Plugin.InPlayerEpisodePreview.dll"
+[2026-06-23 08:18:28.927 +00:00] [INF] [10] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "IntroSkipper, Version=1.10.11.21, Culture=neutral, PublicKeyToken=null" from "/config/plugins/Intro Skipper_1.10.11.21/IntroSkipper.dll"
+[2026-06-23 08:18:28.934 +00:00] [INF] [10] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "Jellyfin.Plugin.JellyfinEnhanced, Version=11.12.0.0, Culture=neutral, PublicKeyToken=null" from "/config/plugins/Jellyfin Enhanced_11.12.0.0/Jellyfin.Plugin.JellyfinEnhanced.dll"
+[2026-06-23 08:18:28.935 +00:00] [INF] [10] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "Jellyfin.Plugin.JellyTweaks, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null" from "/config/plugins/Jellyfin Tweaks_3.1.0.0/Jellyfin.Plugin.JellyTweaks.dll"
+[2026-06-23 08:18:28.936 +00:00] [INF] [10] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "Jellyfin.Plugin.MediaBar, Version=2.4.12.0, Culture=neutral, PublicKeyToken=null" from "/config/plugins/Media Bar_2.4.12.0/Jellyfin.Plugin.MediaBar.dll"
+[2026-06-23 08:18:28.937 +00:00] [INF] [10] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "Jellyfin.Plugin.PluginPages, Version=2.4.11.0, Culture=neutral, PublicKeyToken=null" from "/config/plugins/Plugin Pages_2.4.11.0/Jellyfin.Plugin.PluginPages.dll"
+[2026-06-23 08:18:28.940 +00:00] [INF] [10] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "SkipMe.Db.Plugin, Version=0.1.16.0, Culture=neutral, PublicKeyToken=null" from "/config/plugins/SkipMe.db_0.1.16.0/SkipMe.Db.Plugin.dll"
+[2026-06-23 08:18:28.975 +00:00] [INF] [10] Jellyfin.Networking.Manager.NetworkManager: Defined LAN subnets: ["127.0.0.1/8", "10.0.0.0/8", "172.16.0.0/12", "192.168.0.0/16"]
+[2026-06-23 08:18:28.975 +00:00] [INF] [10] Jellyfin.Networking.Manager.NetworkManager: Defined LAN exclusions: []
+[2026-06-23 08:18:28.975 +00:00] [INF] [10] Jellyfin.Networking.Manager.NetworkManager: Used LAN subnets: ["127.0.0.1/8", "10.0.0.0/8", "172.16.0.0/12", "192.168.0.0/16"]
+[2026-06-23 08:18:28.977 +00:00] [INF] [10] Jellyfin.Networking.Manager.NetworkManager: Filtered interface addresses: ["127.0.0.1", "172.21.0.2"]
+[2026-06-23 08:18:28.977 +00:00] [INF] [10] Jellyfin.Networking.Manager.NetworkManager: Bind Addresses ["0.0.0.0"]
+[2026-06-23 08:18:28.977 +00:00] [INF] [10] Jellyfin.Networking.Manager.NetworkManager: Remote IP filter is "Allowlist"
+[2026-06-23 08:18:28.977 +00:00] [INF] [10] Jellyfin.Networking.Manager.NetworkManager: Filtered subnets: []
+[2026-06-23 08:18:28.999 +00:00] [INF] [10] Jellyfin.Plugin.FileTransformation.PluginServiceRegistrator: [FileTransformation] RegisterServices called. Initializing module...
+[2026-06-23 08:18:29.007 +00:00] [INF] [10] Jellyfin.Plugin.FileTransformation.ModuleInitializer: Loading embedded dll: Jellyfin.Plugin.FileTransformation.0Harmony.dll
+[2026-06-23 08:18:29.011 +00:00] [INF] [10] Jellyfin.Plugin.FileTransformation.ModuleInitializer: Writing dll to: /tmp/jellyfin/tmpoFdihq.tmp.dll to extract AssemblyName details, will be removed after loading
+[2026-06-23 08:18:29.022 +00:00] [INF] [10] Jellyfin.Plugin.FileTransformation.ModuleInitializer: Deleting: /tmp/jellyfin/tmpoFdihq.tmp.dll
+[2026-06-23 08:18:29.025 +00:00] [INF] [10] Jellyfin.Plugin.FileTransformation.ModuleInitializer: Loaded assembly: 0Harmony, Version=2.4.0.0, Culture=neutral, PublicKeyToken=null
+[2026-06-23 08:18:29.341 +00:00] [INF] [10] Jellyfin.Plugin.FileTransformation.PluginServiceRegistrator: [FileTransformation] ModuleInitializer complete. Setting up delegates...
+[2026-06-23 08:18:29.341 +00:00] [INF] [10] Jellyfin.Plugin.FileTransformation.PluginServiceRegistrator: [FileTransformation] Delegates set. Registering DI services...
+[2026-06-23 08:18:29.342 +00:00] [INF] [10] Jellyfin.Plugin.FileTransformation.PluginServiceRegistrator: [FileTransformation] DI services registered successfully.
+[2026-06-23 08:18:29.444 +00:00] [INF] [10] Jellyfin.Database.Providers.Sqlite.SqliteDatabaseProvider: SQLite connection string: "Data Source=/config/data/jellyfin.db;Cache=Default;Default Timeout=30;Pooling=True"
+[2026-06-23 08:18:29.444 +00:00] [INF] [10] Jellyfin.Database.Providers.Sqlite.SqliteDatabaseProvider: SQLITE connection pragma command set to: 
+"PRAGMA locking_mode=NORMAL;
+PRAGMA journal_size_limit=134217728;
+PRAGMA synchronous=1;
+PRAGMA temp_store=2;
+"
+[2026-06-23 08:18:29.445 +00:00] [INF] [10] Jellyfin.Database.Implementations.Locking.NoLockBehavior: The database locking mode has been set to: NoLock.
+[2026-06-23 08:18:29.453 +00:00] [INF] [10] Main: Prepare system for possible migrations
+[2026-06-23 08:18:29.482 +00:00] [INF] [10] Jellyfin.Server.Migrations.JellyfinMigrationService: There are 0 migrations for stage CoreInitialisation.
+[2026-06-23 08:18:29.641 +00:00] [INF] [10] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "Chapter Creator" "0.5.4.0"
+[2026-06-23 08:18:29.643 +00:00] [INF] [10] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "Cinema Mode" "0.6.0.0"
+[2026-06-23 08:18:29.644 +00:00] [INF] [10] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "Collection Sections" "2.3.10.0"
+[2026-06-23 08:18:29.645 +00:00] [INF] [10] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "Cover Art Archive" "9.0.0.0"
+[2026-06-23 08:18:29.646 +00:00] [INF] [10] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "Custom Tabs" "0.2.10.0"
+[2026-06-23 08:18:29.658 +00:00] [INF] [10] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "File Transformation" "2.5.11.0"
+[2026-06-23 08:18:29.659 +00:00] [INF] [10] Jellyfin.Plugin.GetAvatar.Plugin: GetAvatar Plugin initialized
+[2026-06-23 08:18:29.660 +00:00] [INF] [10] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "GetAvatar" "1.6.4.0"
+[2026-06-23 08:18:30.038 +00:00] [INF] [10] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "Home Screen Sections" "2.5.11.0"
+[2026-06-23 08:18:30.040 +00:00] [INF] [10] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "InPlayerEpisodePreview" "1.6.1.2"
+[2026-06-23 08:18:30.469 +00:00] [INF] [10] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "Intro Skipper" "1.10.11.21"
+[2026-06-23 08:18:30.492 +00:00] [INF] [10] Jellyfin.Plugin.JellyfinEnhanced: "Jellyfin Enhanced v11.12.0.0 initialized. Plugin logs will be written to: /config/log/JellyfinEnhanced_2026-06-23.log"
+[2026-06-23 08:18:30.667 +00:00] [INF] [10] Jellyfin.Plugin.JellyfinEnhanced: "Normalized shortcut list: dropped 19 duplicate(s), 0 malformed entry/entries, added 0 missing default(s)"
+[2026-06-23 08:18:30.669 +00:00] [INF] [10] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "Jellyfin Enhanced" "11.12.0.0"
+[2026-06-23 08:18:30.671 +00:00] [INF] [10] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "Jellyfin Tweaks" "3.1.0.0"
+[2026-06-23 08:18:30.672 +00:00] [INF] [10] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "Media Bar" "2.4.12.0"
+[2026-06-23 08:18:30.676 +00:00] [INF] [10] Jellyfin.Plugin.PluginPages.PluginPagesPlugin: Loading plugin pages from /config/plugins/configurations/Jellyfin.Plugin.PluginPages
+[2026-06-23 08:18:30.676 +00:00] [INF] [10] Jellyfin.Plugin.PluginPages.PluginPagesPlugin: Found config.json in /config/plugins/configurations/Jellyfin.Plugin.PluginPages
+[2026-06-23 08:18:30.720 +00:00] [INF] [10] Jellyfin.Plugin.PluginPages.PluginPagesPlugin: Registering page: Jellyfin.Plugin.HomeScreenSections Modular Home /ModularHomeViews/settings
+[2026-06-23 08:18:30.721 +00:00] [INF] [10] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "Plugin Pages" "2.4.11.0"
+[2026-06-23 08:18:30.722 +00:00] [INF] [10] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "SkipMe.db" "0.1.16.0"
+[2026-06-23 08:18:30.723 +00:00] [INF] [10] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "TMDb" "10.11.11.0"
+[2026-06-23 08:18:30.723 +00:00] [INF] [10] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "Studio Images" "10.11.11.0"
+[2026-06-23 08:18:30.724 +00:00] [INF] [10] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "OMDb" "10.11.11.0"
+[2026-06-23 08:18:30.737 +00:00] [INF] [10] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "MusicBrainz" "10.11.11.0"
+[2026-06-23 08:18:30.737 +00:00] [INF] [10] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "AudioDB" "10.11.11.0"
+[2026-06-23 08:18:30.794 +00:00] [INF] [10] Jellyfin.Server.Migrations.JellyfinMigrationService: There are 0 migrations for stage AppInitialisation.
+[2026-06-23 08:18:30.809 +00:00] [INF] [9] Jellyfin.Plugin.GetAvatar.Services.AvatarService: AvatarService constructor called. Plugin.Instance is "initialized"
+[2026-06-23 08:18:30.810 +00:00] [INF] [9] Jellyfin.Plugin.GetAvatar.Services.AvatarService: Avatar directory path: "/config/plugins/configurations/GetAvatar/avatars"
+[2026-06-23 08:18:30.810 +00:00] [INF] [9] Jellyfin.Plugin.GetAvatar.Services.AvatarService: Avatar directory already exists: "/config/plugins/configurations/GetAvatar/avatars"
+[2026-06-23 08:18:30.832 +00:00] [INF] [9] Main: Kestrel is listening on "0.0.0.0"
+[2026-06-23 08:18:30.841 +00:00] [INF] [9] Jellyfin.Plugin.GetAvatar.AvatarValidationService: GetAvatar validation service starting...
+[2026-06-23 08:18:35.889 +00:00] [INF] [9] Jellyfin.Plugin.GetAvatar.Services.AvatarService: No user avatars to validate
+[2026-06-23 08:18:35.889 +00:00] [INF] [9] Jellyfin.Plugin.GetAvatar.AvatarValidationService: Avatar validation completed. All avatars are valid.
+[2026-06-23 08:18:36.035 +00:00] [INF] [9] Jellyfin.Plugin.GetAvatar.Services.AvatarService: Cleaned up 0 orphaned profile images
+[2026-06-23 08:18:36.315 +00:00] [INF] [9] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for 'main.jellyfin.bundle.js' with ID 'c83d86bb-a1e0-4c35-a113-e2101cf4ee6b'
+[2026-06-23 08:18:37.161 +00:00] [WRN] [9] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware: The WebRootPath was not found: "/wwwroot". Static files may be unavailable.
+[2026-06-23 08:18:37.195 +00:00] [INF] [9] Emby.Server.Implementations.ApplicationHost: Running startup tasks
+[2026-06-23 08:18:37.197 +00:00] [INF] [10] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2026-06-23 08:18:37.224 +00:00] [INF] [9] Emby.Server.Implementations.ScheduledTasks.TaskManager: Daily trigger for "HSS Daily Translation Cache" set to fire at 2026-06-24 03:00:00.000 +00:00, which is 18:41:22.7753688 from now.
+[2026-06-23 08:18:37.226 +00:00] [INF] [9] Emby.Server.Implementations.ScheduledTasks.TaskManager: Daily trigger for "Home Sections Image Cache Cleanup" set to fire at 2026-06-24 03:00:00.000 +00:00, which is 18:41:22.7739265 from now.
+[2026-06-23 08:18:37.228 +00:00] [INF] [9] Emby.Server.Implementations.ScheduledTasks.TaskManager: Daily trigger for "Detect and Analyze Media Segments" set to fire at 2026-06-24 00:00:00.000 +00:00, which is 15:41:22.7718015 from now.
+[2026-06-23 08:18:37.229 +00:00] [INF] [9] Emby.Server.Implementations.ScheduledTasks.TaskManager: Daily trigger for "Build Tag Cache" set to fire at 2026-06-24 03:00:00.000 +00:00, which is 18:41:22.7705270 from now.
+[2026-06-23 08:18:37.230 +00:00] [INF] [9] Emby.Server.Implementations.ScheduledTasks.TaskManager: Daily trigger for "Sync Watchlist from Jellyfin to Seerr" set to fire at 2026-06-24 03:30:00.000 +00:00, which is 19:11:22.7697599 from now.
+[2026-06-23 08:18:37.232 +00:00] [INF] [9] Emby.Server.Implementations.ScheduledTasks.TaskManager: Daily trigger for "Sync Watchlist from Seerr to Jellyfin" set to fire at 2026-06-24 03:00:00.000 +00:00, which is 18:41:22.7675575 from now.
+[2026-06-23 08:18:37.233 +00:00] [INF] [9] Emby.Server.Implementations.ScheduledTasks.TaskManager: Daily trigger for "Jellyfin Tweaks Startup" set to fire at 2026-06-23 12:00:00.000 +00:00, which is 03:41:22.7661904 from now.
+[2026-06-23 08:18:37.241 +00:00] [INF] [9] Emby.Server.Implementations.ScheduledTasks.TaskManager: Daily trigger for "Generate Trickplay Images" set to fire at 2026-06-24 03:00:00.000 +00:00, which is 18:41:22.7583383 from now.
+[2026-06-23 08:18:37.243 +00:00] [INF] [9] Emby.Server.Implementations.ScheduledTasks.TaskManager: Daily trigger for "Extract Chapter Images" set to fire at 2026-06-24 02:00:00.000 +00:00, which is 17:41:22.7562063 from now.
+[2026-06-23 08:18:37.270 +00:00] [INF] [9] MediaBrowser.MediaEncoding.Encoder.MediaEncoder: Found ffmpeg version "7.1.4"
+[2026-06-23 08:18:37.306 +00:00] [INF] [9] MediaBrowser.MediaEncoding.Encoder.MediaEncoder: Available "decoders": ["libdav1d", "av1", "av1_cuvid", "av1_qsv", "h264", "h264_qsv", "h264_cuvid", "hevc", "hevc_qsv", "hevc_cuvid", "mpeg2video", "mpeg2_qsv", "mpeg2_cuvid", "mpeg4", "mpeg4_cuvid", "msmpeg4", "vc1_qsv", "vc1_cuvid", "vp8", "libvpx", "vp8_cuvid", "vp8_qsv", "vp9", "libvpx-vp9", "vp9_cuvid", "vp9_qsv", "aac", "ac3", "ac4", "dca", "flac", "mp3", "truehd"]
+[2026-06-23 08:18:37.324 +00:00] [INF] [9] MediaBrowser.MediaEncoding.Encoder.MediaEncoder: Available "encoders": ["libsvtav1", "av1_nvenc", "av1_qsv", "av1_amf", "av1_vaapi", "libx264", "h264_amf", "h264_nvenc", "h264_qsv", "h264_v4l2m2m", "h264_vaapi", "libx265", "hevc_amf", "hevc_nvenc", "hevc_qsv", "hevc_vaapi", "mjpeg_qsv", "mjpeg_vaapi", "aac", "libfdk_aac", "ac3", "alac", "dca", "flac", "libmp3lame", "libopus", "truehd", "libvorbis", "srt"]
+[2026-06-23 08:18:37.343 +00:00] [INF] [9] MediaBrowser.MediaEncoding.Encoder.MediaEncoder: Available filters: ["bwdif_cuda", "bwdif_opencl", "deinterlace_qsv", "deinterlace_vaapi", "flip_vulkan", "hwupload_cuda", "hwupload_vaapi", "libplacebo", "overlay_opencl", "overlay_qsv", "overlay_vaapi", "overlay_vulkan", "overlay_cuda", "procamp_vaapi", "scale_cuda", "scale_opencl", "scale_qsv", "scale_vaapi", "scale_vulkan", "tonemapx", "tonemap_cuda", "tonemap_opencl", "tonemap_vaapi", "transpose_cuda", "transpose_opencl", "transpose_vaapi", "transpose_vulkan", "vpp_qsv", "yadif_cuda", "yadif_opencl", "zscale", "alphasrc"]
+[2026-06-23 08:18:37.595 +00:00] [INF] [9] MediaBrowser.MediaEncoding.Encoder.MediaEncoder: Available hwaccel types: ["cuda", "vaapi", "qsv", "drm", "opencl", "vulkan"]
+[2026-06-23 08:18:39.254 +00:00] [INF] [9] MediaBrowser.MediaEncoding.Encoder.MediaEncoder: FFmpeg: "/usr/lib/jellyfin-ffmpeg/ffmpeg"
+[2026-06-23 08:18:39.255 +00:00] [INF] [9] Emby.Server.Implementations.ApplicationHost: ServerId: "de9d59cb023941918e05b8254995d015"
+[2026-06-23 08:18:39.255 +00:00] [INF] [9] Emby.Server.Implementations.ApplicationHost: Core startup complete
+[2026-06-23 08:18:39.255 +00:00] [INF] [9] Main: Startup complete 0:00:12.194947
+[2026-06-23 08:18:40.236 +00:00] [INF] [13] Jellyfin.Plugin.JellyfinEnhanced: "[Clear Translation Cache] Translation cache clear signal set at 2026-06-23T08:18:40.2330000+00:00. All clients will clear their translation cache on next page load."
+[2026-06-23 08:18:40.237 +00:00] [INF] [22] Jellyfin.Plugin.JellyfinEnhanced: "Jellyfin Enhanced Startup Task run successfully."
+[2026-06-23 08:18:40.238 +00:00] [INF] [10] Jellyfin.Plugin.CollectionSections.Services.StartupService: CollectionSections Startup. Starting cache process for playlists and collections for quicker data retrievable on request.
+[2026-06-23 08:18:40.239 +00:00] [INF] [21] Jellyfin.Plugin.CustomTabs.CustomTabsPlugin: CustomTabs Startup. Registering file transformations.
+[2026-06-23 08:18:40.239 +00:00] [INF] [13] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Refresh Translation Cache" Completed after 0 minute(s) and 0 seconds
+[2026-06-23 08:18:40.240 +00:00] [INF] [9] Namo.Plugin.InPlayerEpisodePreview.InPlayerEpisodePreviewPlugin: Register InPlayerEpisodePreview for FileTransformation plugin.
+[2026-06-23 08:18:40.240 +00:00] [INF] [9] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for 'index.html' with ID '73833d5f-0bcb-45dc-ab8b-7ce668f4345d'
+[2026-06-23 08:18:40.241 +00:00] [INF] [9] Emby.Server.Implementations.ScheduledTasks.TaskManager: "InPlayerEpisodePreview Startup" Completed after 0 minute(s) and 0 seconds
+[2026-06-23 08:18:40.241 +00:00] [INF] [21] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for 'index.html' with ID 'dcaafb64-88de-4efa-b77b-ae0616291cbb'
+[2026-06-23 08:18:40.242 +00:00] [INF] [21] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for 'home-html\..*\.chunk\.js' with ID '403e6374-7433-4137-b24f-2be01a14a90f'
+[2026-06-23 08:18:40.242 +00:00] [INF] [21] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Custom Tabs Startup" Completed after 0 minute(s) and 0 seconds
+[2026-06-23 08:18:40.244 +00:00] [INF] [25] Jellyfin.Plugin.MediaBar.MediaBarPlugin: MediaBar Startup. Registering file transformations.
+[2026-06-23 08:18:40.272 +00:00] [INF] [22] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for 'index.html' with ID 'f69e946a-4b3c-4e9a-8f0a-8d7c1b2c4d9b'
+[2026-06-23 08:18:40.272 +00:00] [INF] [25] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for 'index.html' with ID '0dfac9d7-d898-4944-900b-1c1837707279'
+[2026-06-23 08:18:40.272 +00:00] [INF] [22] Jellyfin.Plugin.JellyfinEnhanced: "Successfully registered Jellyfin Enhanced Script Injection with File Transformation Plugin."
+[2026-06-23 08:18:40.272 +00:00] [INF] [25] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for 'avatars/list.txt' with ID '8d374d6b-3c5b-464a-a2a2-96e92fa81345'
+[2026-06-23 08:18:40.273 +00:00] [INF] [25] Emby.Server.Implementations.ScheduledTasks.TaskManager: "MediaBar Startup" Completed after 0 minute(s) and 0 seconds
+[2026-06-23 08:18:40.299 +00:00] [INF] [28] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for 'index.html' with ID 'dfee3828-01df-49df-85b1-5c2b75e5ea1a'
+[2026-06-23 08:18:40.299 +00:00] [INF] [28] Jellyfin.Plugin.JellyTweaks.Services.StartupService: Successfully registered Jellyfin Tweaks script injection with the File Transformation plugin.
+[2026-06-23 08:18:40.302 +00:00] [INF] [28] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Jellyfin Tweaks Startup" Completed after 0 minute(s) and 0 seconds
+[2026-06-23 08:18:40.326 +00:00] [INF] [22] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for '.*icon-transparent.*\.png$' with ID 'c207f6d2-67a7-4a63-9c50-7f7e2c6f2b0a'
+[2026-06-23 08:18:40.326 +00:00] [INF] [22] Jellyfin.Plugin.JellyfinEnhanced: "Registered asset replacement for pattern '.*icon-transparent.*\.png$' with ID c207f6d2-67a7-4a63-9c50-7f7e2c6f2b0a."
+[2026-06-23 08:18:40.327 +00:00] [INF] [22] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for '.*banner-light.*\.png$' with ID '6f4b2e4b-6273-4a2d-b1ea-42c0d8f90c01'
+[2026-06-23 08:18:40.327 +00:00] [INF] [22] Jellyfin.Plugin.JellyfinEnhanced: "Registered asset replacement for pattern '.*banner-light.*\.png$' with ID 6f4b2e4b-6273-4a2d-b1ea-42c0d8f90c01."
+[2026-06-23 08:18:40.328 +00:00] [INF] [22] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for '.*banner-dark.*\.png$' with ID 'a1aa3c3d-5e9f-4b45-bda0-43be64dae124'
+[2026-06-23 08:18:40.328 +00:00] [INF] [22] Jellyfin.Plugin.JellyfinEnhanced: "Registered asset replacement for pattern '.*banner-dark.*\.png$' with ID a1aa3c3d-5e9f-4b45-bda0-43be64dae124."
+[2026-06-23 08:18:40.328 +00:00] [INF] [22] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for '.*favicon.*\.ico$' with ID 'd5b8f4c2-9a1e-4f7b-8c3d-7e2a5b9c1d4f'
+[2026-06-23 08:18:40.328 +00:00] [INF] [22] Jellyfin.Plugin.JellyfinEnhanced: "Registered asset replacement for pattern '.*favicon.*\.ico$' with ID d5b8f4c2-9a1e-4f7b-8c3d-7e2a5b9c1d4f."
+[2026-06-23 08:18:40.328 +00:00] [INF] [22] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for '.*touchicon\.f5bbb798cb2c65908633\.png$' with ID 'a8f3b2b3-7c9d-4c0f-9f2a-1c2d3e4f5a67'
+[2026-06-23 08:18:40.328 +00:00] [INF] [22] Jellyfin.Plugin.JellyfinEnhanced: "Registered asset replacement for pattern '.*touchicon\.f5bbb798cb2c65908633\.png$' with ID a8f3b2b3-7c9d-4c0f-9f2a-1c2d3e4f5a67."
+[2026-06-23 08:18:40.328 +00:00] [INF] [22] Jellyfin.Plugin.JellyfinEnhanced: "Registered Jellyfin Enhanced Custom Branding with File Transformation Plugin."
+[2026-06-23 08:18:40.328 +00:00] [INF] [27] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Clean Transcode Directory" Completed after 0 minute(s) and 0 seconds
+[2026-06-23 08:18:40.353 +00:00] [INF] [22] Jellyfin.Plugin.JellyfinEnhanced: "[Auto-Season-Request] Auto-request monitoring is disabled in configuration - not subscribing to playback events"
+[2026-06-23 08:18:40.354 +00:00] [INF] [22] Jellyfin.Plugin.JellyfinEnhanced: "[Auto-Movie-Request] Auto-Movie-Request monitoring is disabled in configuration - not subscribing to playback events"
+[2026-06-23 08:18:40.354 +00:00] [INF] [10] Jellyfin.Plugin.CollectionSections.Services.StartupService: Caching data for user senjo
+[2026-06-23 08:18:40.354 +00:00] [INF] [26] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for 'index.html' with ID '9340b171-0ae4-4d13-9970-9c4c4feba227'
+[2026-06-23 08:18:40.355 +00:00] [INF] [22] Jellyfin.Plugin.JellyfinEnhanced: "[Watchlist] Watchlist monitoring is disabled in configuration - not subscribing to library events"
+[2026-06-23 08:18:40.355 +00:00] [INF] [26] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for 'userpluginsettings.html' with ID 'a837996a-2f73-4ad2-9467-e0410222d36f'
+[2026-06-23 08:18:40.355 +00:00] [INF] [26] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for 'user-plugin.undefined.chunk.js' with ID '345a80b2-2ac2-42f5-834c-809947778a64'
+[2026-06-23 08:18:40.355 +00:00] [INF] [26] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for 'user-plugin-index-html.undefined.chunk.js' with ID '47a40f72-1af9-47b9-a2eb-e073317be4b0'
+[2026-06-23 08:18:40.355 +00:00] [INF] [26] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for 'main.jellyfin.bundle.js' with ID '898bd8c0-70fa-4f63-a4e8-bf16de51dfe4'
+[2026-06-23 08:18:40.355 +00:00] [INF] [26] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for 'main.jellyfin.bundle.js' with ID '6e4bced9-d332-4b95-93f3-b82f088f56ab'
+[2026-06-23 08:18:40.355 +00:00] [INF] [26] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for 'runtime.bundle.js' with ID 'a3530fb2-6d2f-4894-8ca7-691c4e98d1ed'
+[2026-06-23 08:18:40.355 +00:00] [INF] [22] Jellyfin.Plugin.JellyfinEnhanced: "[SeerrScan] Subscribed to library ItemAdded events"
+[2026-06-23 08:18:40.355 +00:00] [INF] [26] Emby.Server.Implementations.ScheduledTasks.TaskManager: "PluginPages Startup" Completed after 0 minute(s) and 0 seconds
+[2026-06-23 08:18:40.379 +00:00] [INF] [23] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Clean up collections and playlists" Completed after 0 minute(s) and 0 seconds
+[2026-06-23 08:18:40.439 +00:00] [INF] [22] Jellyfin.Plugin.JellyfinEnhanced: "[TagCache] Loaded 307 entries from disk (v1)"
+[2026-06-23 08:18:40.440 +00:00] [INF] [22] Jellyfin.Plugin.JellyfinEnhanced: "[TagCacheMonitor] Subscribed to ItemAdded, ItemUpdated, and ItemRemoved events"
+[2026-06-23 08:18:40.440 +00:00] [INF] [22] Jellyfin.Plugin.JellyfinEnhanced: "Jellyfin Enhanced Startup Task completed successfully."
+[2026-06-23 08:18:40.447 +00:00] [INF] [22] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Jellyfin Enhanced Startup" Completed after 0 minute(s) and 0 seconds
+[2026-06-23 08:18:40.482 +00:00] [INF] [7] Jellyfin.Plugin.HomeScreenSections.HomeScreenSectionsPlugin: Found loadSections in `56213.a6cde3c8ba80d7030952.chunk.js` registering transformation for it with ID '6e3625fc-b83e-4ba2-b462-fadfc9dcda27'
+[2026-06-23 08:18:40.515 +00:00] [INF] [10] Jellyfin.Plugin.CollectionSections.Services.StartupService: Caching data for user senjo finished
+[2026-06-23 08:18:40.515 +00:00] [INF] [10] Jellyfin.Plugin.CollectionSections.Services.StartupService: Caching finished
+[2026-06-23 08:18:40.542 +00:00] [INF] [10] Emby.Server.Implementations.ScheduledTasks.TaskManager: "CollectionSections Startup" Completed after 0 minute(s) and 0 seconds
+[2026-06-23 08:18:40.677 +00:00] [INF] [7] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for 'index.html' with ID 'e531b5a0-5493-42b0-b632-619e2d06db5c'
+[2026-06-23 08:18:40.678 +00:00] [INF] [7] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for '56213\.[^.]+\.chunk\.js' with ID '6e3625fc-b83e-4ba2-b462-fadfc9dcda27'
+[2026-06-23 08:18:40.678 +00:00] [INF] [7] Emby.Server.Implementations.ScheduledTasks.TaskManager: "HomeScreenSections Startup" Completed after 0 minute(s) and 0 seconds
+[2026-06-23 08:18:48.017 +00:00] [INF] [9] Emby.Server.Implementations.ScheduledTasks.TaskManager: "HSS Daily Translation Cache" Completed after 0 minute(s) and 7 seconds
+[2026-06-23 08:18:51.804 +00:00] [INF] [26] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Update Plugins" Completed after 0 minute(s) and 11 seconds
+[2026-06-23 08:18:57.169 +00:00] [INF] [26] Emby.Server.Implementations.HttpServer.WebSocketManager: WS "172.21.0.1" request
+[2026-06-23 08:18:58.008 +00:00] [INF] [9] Emby.Server.Implementations.HttpServer.WebSocketManager: WS "172.21.0.1" closed
+[2026-06-23 08:18:59.791 +00:00] [INF] [16] Emby.Server.Implementations.HttpServer.WebSocketManager: WS "172.21.0.1" request
+[2026-06-23 08:20:04.926 +00:00] [INF] [3] Emby.Server.Implementations.Session.SessionManager: Sending shutdown notifications
+[2026-06-23 08:20:04.934 +00:00] [INF] [22] Emby.Server.Implementations.HttpServer.WebSocketManager: WS "172.21.0.1" closed
+[2026-06-23 08:20:04.949 +00:00] [INF] [35] Jellyfin.Plugin.GetAvatar.AvatarValidationService: GetAvatar validation service stopping...
+[2026-06-23 08:20:04.949 +00:00] [INF] [35] Main: Running query planner optimizations in the database... This might take a while
+[2026-06-23 08:20:04.974 +00:00] [INF] [22] Jellyfin.Plugin.JellyfinEnhanced: "[Watchlist] Unsubscribing from library events"
+[2026-06-23 08:20:04.975 +00:00] [INF] [22] Jellyfin.Plugin.JellyfinEnhanced: "[Auto-Movie-Request] Unsubscribing from playback events"
+[2026-06-23 08:20:04.975 +00:00] [INF] [22] Jellyfin.Plugin.JellyfinEnhanced: "[Auto-Season-Request] Unsubscribing from playback events"
+[2026-06-23 08:20:04.981 +00:00] [INF] [22] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2026-06-23 08:20:04.987 +00:00] [INF] [35] Emby.Server.Implementations.ApplicationHost: Disposing "CoreAppHost"
+[2026-06-23 08:20:04.987 +00:00] [INF] [35] Emby.Server.Implementations.ApplicationHost: Disposing "MusicBrainzArtistProvider"
+[2026-06-23 08:20:04.988 +00:00] [INF] [35] Emby.Server.Implementations.ApplicationHost: Disposing "MusicBrainzAlbumProvider"
+[2026-06-23 08:20:04.988 +00:00] [INF] [35] Emby.Server.Implementations.ApplicationHost: Disposing "CoverArtArchiveImageProvider"
+[2026-06-23 08:20:04.989 +00:00] [INF] [35] Emby.Server.Implementations.ApplicationHost: Disposing "PluginManager"

@@ -1,0 +1,1 @@
+{"StartTimeUtc":"2026-06-22T18:58:31.0055992Z","EndTimeUtc":"2026-06-22T18:58:31.0553021Z","Status":"Completed","Name":"Clean Cache Directory","Key":"DeleteCacheFiles","Id":"241d4fcb19a1d557ee62428e411da609"}

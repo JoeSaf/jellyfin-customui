@@ -1,0 +1,15 @@
+{
+  "category": "General",
+  "changelog": "\u2728 New Features\r\n\r\n- Added support for 10.11.11",
+  "description": "Adds support for server provided home screen sections",
+  "guid": "b8298e01-2697-407a-b44d-aa8dc795e850",
+  "name": "Home Screen Sections",
+  "owner": "IAmParadox27",
+  "targetAbi": "10.11.11.0",
+  "timestamp": "2026-04-15T22:28:24.0000000Z",
+  "version": "2.5.11.0",
+  "status": "Active",
+  "autoUpdate": true,
+  "imagePath": "/config/plugins/Home Screen Sections_2.5.11.0/logo.png",
+  "assemblies": []
+}

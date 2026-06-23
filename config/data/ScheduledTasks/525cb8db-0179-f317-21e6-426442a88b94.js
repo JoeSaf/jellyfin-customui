@@ -1,0 +1,1 @@
+{"StartTimeUtc":"2026-06-23T08:18:40.2309886Z","EndTimeUtc":"2026-06-23T08:18:40.2385448Z","Status":"Completed","Name":"Refresh Translation Cache","Key":"JellyfinEnhancedClearTranslationCache","Id":"525cb8db0179f31721e6426442a88b94"}

@@ -1,0 +1,16 @@
+{
+  "category": "User Management",
+  "changelog": "- New release v1.6.4.0",
+  "description": "A Jellyfin plugin that allows users to choose an avatar from a collection of images.",
+  "guid": "88accc81-d913-44b3-b1d3-2abfa457dd2d",
+  "name": "GetAvatar",
+  "overview": "Allows users to choose avatars from a curated collection.",
+  "owner": "cedev-1",
+  "targetAbi": "10.11.5",
+  "timestamp": "2026-06-19T08:49:33.0000000Z",
+  "version": "1.6.4.0",
+  "status": "Active",
+  "autoUpdate": true,
+  "imagePath": "/config/plugins/GetAvatar_1.6.4.0/banner.png",
+  "assemblies": []
+}

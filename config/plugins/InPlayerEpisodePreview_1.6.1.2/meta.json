@@ -1,0 +1,16 @@
+{
+  "category": "General",
+  "changelog": "- Fixed a bug where movies with multiple versions were treated as collections",
+  "description": "Adds episode preview functionality to Jellyfin.",
+  "guid": "73833d5f-0bcb-45dc-ab8b-7ce668f4345d",
+  "name": "InPlayerEpisodePreview",
+  "overview": "Adds an overview of episode data inside the video player.",
+  "owner": "Namo",
+  "targetAbi": "10.11.0",
+  "timestamp": "2025-12-11T21:37:25.0000000Z",
+  "version": "1.6.1.2",
+  "status": "Active",
+  "autoUpdate": true,
+  "imagePath": "/config/plugins/InPlayerEpisodePreview_1.6.1.2/logo.png",
+  "assemblies": []
+}

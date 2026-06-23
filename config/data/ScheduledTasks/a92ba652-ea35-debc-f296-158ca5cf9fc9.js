@@ -1,0 +1,1 @@
+{"StartTimeUtc":"2026-06-23T08:18:40.2287678Z","EndTimeUtc":"2026-06-23T08:18:40.6780955Z","Status":"Completed","Name":"HomeScreenSections Startup","Key":"Jellyfin.Plugin.HomeScreenSections.Startup","Id":"a92ba652ea35debcf296158ca5cf9fc9"}

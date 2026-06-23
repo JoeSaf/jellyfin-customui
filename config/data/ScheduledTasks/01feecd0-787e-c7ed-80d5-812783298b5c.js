@@ -1,0 +1,1 @@
+{"StartTimeUtc":"2026-06-23T08:18:40.2288813Z","EndTimeUtc":"2026-06-23T08:18:48.0171129Z","Status":"Completed","Name":"HSS Daily Translation Cache","Key":"Jellyfin.Plugin.HomeScreenSections.DailyTranslationCache","Id":"01feecd0787ec7ed80d5812783298b5c"}

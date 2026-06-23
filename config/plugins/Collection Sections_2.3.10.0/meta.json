@@ -1,0 +1,15 @@
+{
+  "category": "General",
+  "changelog": "\u2728 New Features\r\n\r\n- Added support for 10.11.11",
+  "description": "Adds home screen section for collections/playlists",
+  "guid": "043b2c48-b3e0-4610-b398-8217b146d1a4",
+  "name": "Collection Sections",
+  "owner": "IAmParadox27",
+  "targetAbi": "10.11.11.0",
+  "timestamp": "2026-06-11T09:59:16.0000000Z",
+  "version": "2.3.10.0",
+  "status": "Active",
+  "autoUpdate": true,
+  "imagePath": "/config/plugins/Collection Sections_2.3.10.0/logo.png",
+  "assemblies": []
+}

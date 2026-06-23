@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PluginConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Unknown>Unknown</Unknown>
+  <Intro>Opening</Intro>
+  <Outro>Ending</Outro>
+  <Preview>Preview</Preview>
+  <Recap>Recap</Recap>
+  <Commercial>Commercial</Commercial>
+  <Main>Main</Main>
+  <Prologue>Prologue</Prologue>
+  <Epilogue>Epilogue</Epilogue>
+  <OverwriteFiles>true</OverwriteFiles>
+  <SkipEmbeddedChapters>true</SkipEmbeddedChapters>
+  <MaxParallelism>2</MaxParallelism>
+  <MaxGap>3</MaxGap>
+  <SelectedLibraries />
+  <SkippedTvShows />
+  <SkippedMovies />
+  <AutoRefresh>true</AutoRefresh>
+  <OutputMode>Both</OutputMode>
+  <ImportXmlChapters>true</ImportXmlChapters>
+</PluginConfiguration>

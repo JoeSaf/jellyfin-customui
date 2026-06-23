@@ -1,0 +1,4 @@
+media/
+cache/
+config/temp/
+*.tar.gz

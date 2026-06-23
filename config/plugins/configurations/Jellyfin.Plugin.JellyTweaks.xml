@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PluginConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <DefaultLibraryPageSize>100</DefaultLibraryPageSize>
+  <MaxDaysNextUp>365</MaxDaysNextUp>
+  <EnableBackdropsByDefault>false</EnableBackdropsByDefault>
+  <EnableDetailsBannerByDefault>false</EnableDetailsBannerByDefault>
+  <ForceEnableThemeMusic>false</ForceEnableThemeMusic>
+  <ForceEnableThemeVideos>false</ForceEnableThemeVideos>
+  <ForceDisableNextVideoInfo>false</ForceDisableNextVideoInfo>
+  <ForceEnableRewatchingInNextUp>false</ForceEnableRewatchingInNextUp>
+  <ForceEnableEpisodeImagesInNextUp>false</ForceEnableEpisodeImagesInNextUp>
+  <DisplayMode />
+  <MaxVideoWidth>0</MaxVideoWidth>
+  <LimitSupportedVideoResolution>false</LimitSupportedVideoResolution>
+</PluginConfiguration>

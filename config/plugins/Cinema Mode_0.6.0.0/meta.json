@@ -1,0 +1,16 @@
+{
+  "category": "General",
+  "changelog": "- Target Jellyfin 10.11 ABI and fix broken API.\n- Update \u0022More Like This\u0022 trailer selection.\n",
+  "description": "Enable Cinema Mode with local trailers and pre-rolls.",
+  "guid": "5fcefe1b-df1f-4596-ac57-f2f939c294c5",
+  "name": "Cinema Mode",
+  "overview": "Enable Cinema Mode with local trailers and pre-rolls.",
+  "owner": "CherryFloors",
+  "targetAbi": "10.11.0.0",
+  "timestamp": "2025-10-25T00:04:04.332083",
+  "version": "0.6.0.0",
+  "status": "Active",
+  "autoUpdate": true,
+  "imagePath": "/config/plugins/Cinema Mode_0.6.0.0/jellyfin-plugin-cinemamode.jpg",
+  "assemblies": []
+}

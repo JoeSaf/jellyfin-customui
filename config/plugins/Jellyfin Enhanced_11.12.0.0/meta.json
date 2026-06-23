@@ -1,0 +1,16 @@
+{
+  "category": "General",
+  "changelog": "- docs: add images and expand features/settings\n - chore(ci)(deps): bump actions/setup-dotnet from 5.2.0 to 5.3.0 in the github-actions group ([#643](https://github.com/n00bcodr/Jellyfin-Enhanced/issues/643))\n - Show transcode buffer, codec badges \u0026 refresh\n - fix: Improve bookmark modal\n - fix: Add missed size hints and labels to branding inputs\n - feat: Sync Jellyfin Watchlist to Seerr\n - feat: Approve/decline request buttons on downloads page with localized status chips\n - feat: add Maintenance Mode ([#638](https://github.com/n00bcodr/Jellyfin-Enhanced/issues/638))\n - fix: improve Custom Tabs mount resilience and compat diagnostics\n - docs: update Seerr docs for request status, approve/decline, and watchlist sync\n - chore(ci)(deps): bump the github-actions group with 3 updates ([#651](https://github.com/n00bcodr/Jellyfin-Enhanced/issues/651))",
+  "description": "A combination of the Jellyfin Enhanced and Jellyfin Elsewhere userscripts, providing a comprehensive set of tweaks and features for Jellyfin.",
+  "guid": "f69e946a-4b3c-4e9a-8f0a-8d7c1b2c4d9b",
+  "name": "Jellyfin Enhanced",
+  "overview": "Jellyfin Enhanced and Jellyfin Elsewhere for a better Jellyfin experience.",
+  "owner": "n00bcodr",
+  "targetAbi": "10.11.0.0",
+  "timestamp": "2026-06-10T19:54:41.0000000Z",
+  "version": "11.12.0.0",
+  "status": "Active",
+  "autoUpdate": true,
+  "imagePath": "/config/plugins/Jellyfin Enhanced_11.12.0.0/icon.png",
+  "assemblies": []
+}

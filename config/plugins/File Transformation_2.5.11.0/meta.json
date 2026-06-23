@@ -1,0 +1,15 @@
+{
+  "category": "General",
+  "changelog": "\u2728 New Features\r\n\r\n- Added support for 10.11.11",
+  "description": "Adds support for plugins to change jellyfin-web content without actually modifying the files directly but intercepts the requests for the served data.",
+  "guid": "5e87cc92-571a-4d8d-8d98-d2d4147f9f90",
+  "name": "File Transformation",
+  "owner": "IAmParadox27",
+  "targetAbi": "10.11.11.0",
+  "timestamp": "2026-04-15T22:27:40.0000000Z",
+  "version": "2.5.11.0",
+  "status": "Active",
+  "autoUpdate": true,
+  "imagePath": "/config/plugins/File Transformation_2.5.11.0/logo.png",
+  "assemblies": []
+}

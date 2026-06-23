@@ -1,0 +1,1 @@
+{"StartTimeUtc":"2026-06-23T08:18:40.2307815Z","EndTimeUtc":"2026-06-23T08:18:40.4471515Z","Status":"Completed","Name":"Jellyfin Enhanced Startup","Key":"JellyfinEnhancedStartup","Id":"246a7417a79b8e7b54849a6fe59734e7"}

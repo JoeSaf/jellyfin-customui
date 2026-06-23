@@ -1,0 +1,1 @@
+{"StartTimeUtc":"2026-06-23T08:18:40.2356317Z","EndTimeUtc":"2026-06-23T08:18:40.2730576Z","Status":"Completed","Name":"MediaBar Startup","Key":"Jellyfin.Plugin.MediaBar.Startup","Id":"6e5a964f3d72eca5c74fe8add51fd3ce"}

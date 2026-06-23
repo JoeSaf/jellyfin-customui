@@ -1,0 +1,16 @@
+{
+  "category": "General",
+  "changelog": "- Revise installation instructions for Jellyfin plugins\n - Add display and video settings to plugin configuration\n - v3.1.0.0",
+  "description": "Adds useful tweaks to Jellyfin. Based on the original JellyTweaks by gam24.",
+  "guid": "dfee3828-01df-49df-85b1-5c2b75e5ea1a",
+  "name": "Jellyfin Tweaks",
+  "overview": "Tweaks for Jellyfin",
+  "owner": "n00bcodr",
+  "targetAbi": "10.11.0.0",
+  "timestamp": "2026-01-18T19:36:36.0000000Z",
+  "version": "3.1.0.0",
+  "status": "Active",
+  "autoUpdate": true,
+  "imagePath": "/config/plugins/Jellyfin Tweaks_3.1.0.0/thumb.png",
+  "assemblies": []
+}

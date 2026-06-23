@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PluginConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Enabled>false</Enabled>
+  <LazyLoadEnabled>false</LazyLoadEnabled>
+  <NumSectionsPerPage>10</NumSectionsPerPage>
+  <AllowUserOverride>true</AllowUserOverride>
+  <LibreTranslateUrl />
+  <LibreTranslateApiKey />
+  <JellyseerrUrl />
+  <JellyseerrExternalUrl />
+  <JellyseerrApiKey />
+  <JellyseerrPreferredLanguages>en</JellyseerrPreferredLanguages>
+  <DefaultMoviesLibraryId />
+  <DefaultTVShowsLibraryId />
+  <DefaultMusicLibraryId />
+  <DefaultBooksLibraryId />
+  <DefaultMusicVideosLibraryId />
+  <Sonarr>
+    <ApiKey />
+    <Url />
+    <UpcomingTimeframeValue>1</UpcomingTimeframeValue>
+    <UpcomingTimeframeUnit>Weeks</UpcomingTimeframeUnit>
+    <ConsiderCinemaRelease>false</ConsiderCinemaRelease>
+    <ConsiderPhysicalRelease>false</ConsiderPhysicalRelease>
+    <ConsiderDigitalRelease>true</ConsiderDigitalRelease>
+  </Sonarr>
+  <Radarr>
+    <ApiKey />
+    <Url />
+    <UpcomingTimeframeValue>3</UpcomingTimeframeValue>
+    <UpcomingTimeframeUnit>Months</UpcomingTimeframeUnit>
+    <ConsiderCinemaRelease>false</ConsiderCinemaRelease>
+    <ConsiderPhysicalRelease>false</ConsiderPhysicalRelease>
+    <ConsiderDigitalRelease>true</ConsiderDigitalRelease>
+  </Radarr>
+  <Lidarr>
+    <ApiKey />
+    <Url />
+    <UpcomingTimeframeValue>6</UpcomingTimeframeValue>
+    <UpcomingTimeframeUnit>Months</UpcomingTimeframeUnit>
+    <ConsiderCinemaRelease>false</ConsiderCinemaRelease>
+    <ConsiderPhysicalRelease>false</ConsiderPhysicalRelease>
+    <ConsiderDigitalRelease>true</ConsiderDigitalRelease>
+  </Lidarr>
+  <Readarr>
+    <ApiKey />
+    <Url />
+    <UpcomingTimeframeValue>1</UpcomingTimeframeValue>
+    <UpcomingTimeframeUnit>Years</UpcomingTimeframeUnit>
+    <ConsiderCinemaRelease>false</ConsiderCinemaRelease>
+    <ConsiderPhysicalRelease>false</ConsiderPhysicalRelease>
+    <ConsiderDigitalRelease>true</ConsiderDigitalRelease>
+  </Readarr>
+  <DateFormat>YYYY/MM/DD</DateFormat>
+  <DateDelimiter>/</DateDelimiter>
+  <DeveloperMode>false</DeveloperMode>
+  <CacheBustCounter>0</CacheBustCounter>
+  <CacheTimeoutSeconds>86400</CacheTimeoutSeconds>
+  <OverrideStreamyfinHome>false</OverrideStreamyfinHome>
+  <MaxImageCacheEntries>10000</MaxImageCacheEntries>
+  <MaxImageWidth>600</MaxImageWidth>
+  <ImageJpegQuality>85</ImageJpegQuality>
+  <SectionSettings />
+</PluginConfiguration>

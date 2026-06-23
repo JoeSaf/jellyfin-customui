@@ -1,0 +1,798 @@
+[2026-06-22 17:30:23.505 +00:00] [INF] [4] Emby.Server.Implementations.AppBase.BaseConfigurationManager: Setting cache path: "/cache"
+[2026-06-22 17:30:23.710 +00:00] [INF] [6] Jellyfin.Server.ServerSetupApp.SetupServer: Kestrel is listening on "0.0.0.0"
+[2026-06-22 17:30:23.740 +00:00] [INF] [6] Main: Jellyfin version: "10.11.11"
+[2026-06-22 17:30:23.743 +00:00] [INF] [6] Main: Environment Variables: ["[JELLYFIN_CACHE_DIR, /cache]", "[JELLYFIN_WEB_DIR, /jellyfin/jellyfin-web]", "[JELLYFIN_CONFIG_DIR, /config/config]", "[JELLYFIN_LOG_DIR, /config/log]", "[JELLYFIN_DATA_DIR, /config]", "[JELLYFIN_FFMPEG, /usr/lib/jellyfin-ffmpeg/ffmpeg]"]
+[2026-06-22 17:30:23.746 +00:00] [INF] [6] Main: Arguments: ["/jellyfin/jellyfin.dll"]
+[2026-06-22 17:30:23.747 +00:00] [INF] [6] Main: Operating system: "Debian GNU/Linux 13 (trixie)"
+[2026-06-22 17:30:23.747 +00:00] [INF] [6] Main: Architecture: X64
+[2026-06-22 17:30:23.747 +00:00] [INF] [6] Main: 64-Bit Process: True
+[2026-06-22 17:30:23.747 +00:00] [INF] [6] Main: User Interactive: True
+[2026-06-22 17:30:23.747 +00:00] [INF] [6] Main: Processor count: 16
+[2026-06-22 17:30:23.748 +00:00] [INF] [6] Main: Program data path: "/config"
+[2026-06-22 17:30:23.748 +00:00] [INF] [6] Main: Log directory path: "/config/log"
+[2026-06-22 17:30:23.748 +00:00] [INF] [6] Main: Config directory path: "/config/config"
+[2026-06-22 17:30:23.748 +00:00] [INF] [6] Main: Cache path: "/cache"
+[2026-06-22 17:30:23.748 +00:00] [INF] [6] Main: Temp directory path: "/tmp/jellyfin"
+[2026-06-22 17:30:23.748 +00:00] [INF] [6] Main: Web resources path: "/jellyfin/jellyfin-web"
+[2026-06-22 17:30:23.748 +00:00] [INF] [6] Main: Application directory: "/jellyfin/"
+[2026-06-22 17:30:23.764 +00:00] [INF] [6] Jellyfin.Server.Startup: Storage path `"/config/data"` (Fixed) successfully checked with "635.4GiB" free which is over the minimum of "2GiB".
+[2026-06-22 17:30:23.765 +00:00] [INF] [6] Jellyfin.Server.Startup: Storage path `"/cache"` (Fixed) successfully checked with "635.4GiB" free which is over the minimum of "2GiB".
+[2026-06-22 17:30:23.765 +00:00] [INF] [6] Jellyfin.Server.Startup: Storage path `"/config"` (Fixed) successfully checked with "635.4GiB" free which is over the minimum of "2GiB".
+[2026-06-22 17:30:23.812 +00:00] [INF] [6] Emby.Server.Implementations.AppBase.BaseConfigurationManager: Setting cache path: "/cache"
+[2026-06-22 17:30:23.879 +00:00] [INF] [6] Jellyfin.Database.Providers.Sqlite.SqliteDatabaseProvider: SQLite connection string: "Data Source=/config/data/jellyfin.db;Cache=Default;Default Timeout=30;Pooling=True"
+[2026-06-22 17:30:23.886 +00:00] [INF] [6] Jellyfin.Database.Providers.Sqlite.SqliteDatabaseProvider: SQLITE connection pragma command set to: 
+"PRAGMA locking_mode=NORMAL;
+PRAGMA journal_size_limit=134217728;
+PRAGMA synchronous=1;
+PRAGMA temp_store=2;
+"
+[2026-06-22 17:30:23.888 +00:00] [INF] [6] Jellyfin.Database.Implementations.Locking.NoLockBehavior: The database locking mode has been set to: NoLock.
+[2026-06-22 17:30:23.924 +00:00] [INF] [6] Jellyfin.Server.Migrations.JellyfinMigrationService: Initialise Migration service.
+[2026-06-22 17:30:23.926 +00:00] [INF] [6] Jellyfin.Server.Migrations.JellyfinMigrationService: System initialisation detected. Seed data.
+[2026-06-22 17:30:25.263 +00:00] [INF] [6] Jellyfin.Server.Migrations.JellyfinMigrationService: Seed migration null-"UpdateNormalizedUsername".
+[2026-06-22 17:30:25.267 +00:00] [INF] [6] Jellyfin.Server.Migrations.JellyfinMigrationService: Seed migration null-"CleanMusicArtist".
+[2026-06-22 17:30:25.268 +00:00] [INF] [6] Jellyfin.Server.Migrations.JellyfinMigrationService: Seed migration ef103419-8451-40d8-9f34-d1a8e93a1679-"CreateUserLoggingConfigFile".
+[2026-06-22 17:30:25.271 +00:00] [INF] [6] Jellyfin.Server.Migrations.JellyfinMigrationService: Seed migration 4124c2cd-e939-4ffb-9be9-9b311c413638-"DisableTranscodingThrottling".
+[2026-06-22 17:30:25.271 +00:00] [INF] [6] Jellyfin.Server.Migrations.JellyfinMigrationService: Seed migration cf6fabc2-9fbe-4933-84a5-ffe52ef22a58-"FixAudioData".
+[2026-06-22 17:30:25.271 +00:00] [INF] [6] Jellyfin.Server.Migrations.JellyfinMigrationService: Seed migration null-"FixDates".
+[2026-06-22 17:30:25.271 +00:00] [INF] [6] Jellyfin.Server.Migrations.JellyfinMigrationService: Seed migration null-"FixLibrarySubtitleDownloadLanguages".
+[2026-06-22 17:30:25.272 +00:00] [INF] [6] Jellyfin.Server.Migrations.JellyfinMigrationService: Seed migration 615dfa9e-2497-4dbb-a472-61938b752c5b-"FixPlaylistOwner".
+[2026-06-22 17:30:25.272 +00:00] [INF] [6] Jellyfin.Server.Migrations.JellyfinMigrationService: Seed migration 3793eb59-bc8c-456c-8b9f-bd5a62a42978-"MigrateActivityLogDb".
+[2026-06-22 17:30:25.272 +00:00] [INF] [6] Jellyfin.Server.Migrations.JellyfinMigrationService: Seed migration 5bd72f41-e6f3-4f60-90aa-09869abe0e22-"MigrateAuthenticationDb".
+[2026-06-22 17:30:25.272 +00:00] [INF] [6] Jellyfin.Server.Migrations.JellyfinMigrationService: Seed migration 06387815-c3cc-421f-a888-fb5f9992bea8-"MigrateDisplayPreferencesDb".
+[2026-06-22 17:30:25.273 +00:00] [INF] [6] Jellyfin.Server.Migrations.JellyfinMigrationService: Seed migration null-"MigrateKeyframeData".
+[2026-06-22 17:30:25.273 +00:00] [INF] [6] Jellyfin.Server.Migrations.JellyfinMigrationService: Seed migration null-"MigrateLibraryDb".
+[2026-06-22 17:30:25.273 +00:00] [INF] [6] Jellyfin.Server.Migrations.JellyfinMigrationService: Seed migration null-"MigrateLibraryDbCompatibilityCheck".
+[2026-06-22 17:30:25.273 +00:00] [INF] [6] Jellyfin.Server.Migrations.JellyfinMigrationService: Seed migration null-"MigrateLibraryUserData".
+[2026-06-22 17:30:25.273 +00:00] [INF] [6] Jellyfin.Server.Migrations.JellyfinMigrationService: Seed migration null-"MigrateRatingLevels".
+[2026-06-22 17:30:25.274 +00:00] [INF] [6] Jellyfin.Server.Migrations.JellyfinMigrationService: Seed migration 5c4b82a2-f053-4009-bd05-b6fcad82f14c-"MigrateUserDb".
+[2026-06-22 17:30:25.274 +00:00] [INF] [6] Jellyfin.Server.Migrations.JellyfinMigrationService: Seed migration null-"MoveExtractedFiles".
+[2026-06-22 17:30:25.274 +00:00] [INF] [6] Jellyfin.Server.Migrations.JellyfinMigrationService: Seed migration null-"RefreshInternalDateModified".
+[2026-06-22 17:30:25.274 +00:00] [INF] [6] Jellyfin.Server.Migrations.JellyfinMigrationService: Seed migration a81f75e0-8f43-416f-a5e8-516ccab4d8cc-"RemoveDownloadImagesInAdvance".
+[2026-06-22 17:30:25.274 +00:00] [INF] [6] Jellyfin.Server.Migrations.JellyfinMigrationService: Seed migration acbe17b7-8435-4a83-8b64-6fcf162cb9bd-"RemoveDuplicateExtras".
+[2026-06-22 17:30:25.275 +00:00] [INF] [6] Jellyfin.Server.Migrations.JellyfinMigrationService: Seed migration 96c156a2-7a13-4b3b-a8b8-fb80c94d20c0-"RemoveDuplicatePlaylistChildren".
+[2026-06-22 17:30:25.275 +00:00] [INF] [6] Jellyfin.Server.Migrations.JellyfinMigrationService: Seed migration null-"ReseedFolderFlag".
+[2026-06-22 17:30:25.275 +00:00] [INF] [6] Jellyfin.Server.Migrations.JellyfinMigrationService: Seed migration 9b354818-94d5-4b68-ac49-e35cb85f9d84-"CreateNetworkConfiguration".
+[2026-06-22 17:30:25.275 +00:00] [INF] [6] Jellyfin.Server.Migrations.JellyfinMigrationService: Seed migration a8e61960-7726-4450-8f3d-82c12daabbcb-"MigrateEncodingOptions".
+[2026-06-22 17:30:25.276 +00:00] [INF] [6] Jellyfin.Server.Migrations.JellyfinMigrationService: Seed migration a6dcacf4-c057-4ef9-80d3-61cef9ddb4f0-"MigrateMusicBrainzTimeout".
+[2026-06-22 17:30:25.276 +00:00] [INF] [6] Jellyfin.Server.Migrations.JellyfinMigrationService: Seed migration 4fb5c950-1991-11ee-9b4b-0800200c9a66-"MigrateNetworkConfiguration".
+[2026-06-22 17:30:25.276 +00:00] [INF] [6] Jellyfin.Server.Migrations.JellyfinMigrationService: Seed migration e73b777d-cd5c-4e71-957a-b86b3660b7cf-"RenameEnableGroupingIntoCollections".
+[2026-06-22 17:30:25.284 +00:00] [INF] [6] Jellyfin.Server.Migrations.JellyfinMigrationService: Migration system initialisation completed.
+[2026-06-22 17:30:25.292 +00:00] [INF] [6] Jellyfin.Server.Migrations.JellyfinMigrationService: There are 0 migrations for stage PreInitialisation.
+[2026-06-22 17:30:25.299 +00:00] [INF] [6] Emby.Server.Implementations.AppBase.BaseConfigurationManager: Setting cache path: "/cache"
+[2026-06-22 17:30:25.307 +00:00] [INF] [6] Emby.Server.Implementations.ApplicationHost: Loading assemblies
+[2026-06-22 17:30:25.346 +00:00] [INF] [6] Jellyfin.Networking.Manager.NetworkManager: Defined LAN subnets: ["127.0.0.1/8", "10.0.0.0/8", "172.16.0.0/12", "192.168.0.0/16"]
+[2026-06-22 17:30:25.346 +00:00] [INF] [6] Jellyfin.Networking.Manager.NetworkManager: Defined LAN exclusions: []
+[2026-06-22 17:30:25.346 +00:00] [INF] [6] Jellyfin.Networking.Manager.NetworkManager: Used LAN subnets: ["127.0.0.1/8", "10.0.0.0/8", "172.16.0.0/12", "192.168.0.0/16"]
+[2026-06-22 17:30:25.347 +00:00] [INF] [6] Jellyfin.Networking.Manager.NetworkManager: Filtered interface addresses: ["127.0.0.1", "172.21.0.2"]
+[2026-06-22 17:30:25.348 +00:00] [INF] [6] Jellyfin.Networking.Manager.NetworkManager: Bind Addresses ["0.0.0.0"]
+[2026-06-22 17:30:25.348 +00:00] [INF] [6] Jellyfin.Networking.Manager.NetworkManager: Remote IP filter is "Allowlist"
+[2026-06-22 17:30:25.348 +00:00] [INF] [6] Jellyfin.Networking.Manager.NetworkManager: Filtered subnets: []
+[2026-06-22 17:30:25.426 +00:00] [INF] [6] Jellyfin.Database.Providers.Sqlite.SqliteDatabaseProvider: SQLite connection string: "Data Source=/config/data/jellyfin.db;Cache=Default;Default Timeout=30;Pooling=True"
+[2026-06-22 17:30:25.426 +00:00] [INF] [6] Jellyfin.Database.Providers.Sqlite.SqliteDatabaseProvider: SQLITE connection pragma command set to: 
+"PRAGMA locking_mode=NORMAL;
+PRAGMA journal_size_limit=134217728;
+PRAGMA synchronous=1;
+PRAGMA temp_store=2;
+"
+[2026-06-22 17:30:25.427 +00:00] [INF] [6] Jellyfin.Database.Implementations.Locking.NoLockBehavior: The database locking mode has been set to: NoLock.
+[2026-06-22 17:30:25.433 +00:00] [INF] [6] Main: Prepare system for possible migrations
+[2026-06-22 17:30:25.469 +00:00] [INF] [6] Main: A migration will attempt to modify the jellyfin.db, will attempt to backup the file now.
+[2026-06-22 17:30:25.470 +00:00] [INF] [6] Main: Jellyfin database has been backed up as "20260622053025"
+[2026-06-22 17:30:25.475 +00:00] [INF] [6] Jellyfin.Server.Migrations.JellyfinMigrationService: There are 0 migrations for stage CoreInitialisation.
+[2026-06-22 17:30:25.476 +00:00] [INF] [6] InternalDatabaseMigration: Perform migration "20200514181226_AddActivityLog"
+[2026-06-22 17:30:25.518 +00:00] [INF] [6] InternalDatabaseMigration: Migration "20200514181226_AddActivityLog" was successfully applied
+[2026-06-22 17:30:25.518 +00:00] [INF] [6] InternalDatabaseMigration: Perform migration "20200613202153_AddUsers"
+[2026-06-22 17:30:25.561 +00:00] [INF] [6] InternalDatabaseMigration: Migration "20200613202153_AddUsers" was successfully applied
+[2026-06-22 17:30:25.561 +00:00] [INF] [6] InternalDatabaseMigration: Perform migration "20200728005145_AddDisplayPreferences"
+[2026-06-22 17:30:25.587 +00:00] [INF] [6] InternalDatabaseMigration: Migration "20200728005145_AddDisplayPreferences" was successfully applied
+[2026-06-22 17:30:25.587 +00:00] [INF] [6] InternalDatabaseMigration: Perform migration "20200905220533_FixDisplayPreferencesIndex"
+[2026-06-22 17:30:25.598 +00:00] [INF] [6] InternalDatabaseMigration: Migration "20200905220533_FixDisplayPreferencesIndex" was successfully applied
+[2026-06-22 17:30:25.598 +00:00] [INF] [6] InternalDatabaseMigration: Perform migration "20201004171403_AddMaxActiveSessions"
+[2026-06-22 17:30:25.616 +00:00] [INF] [6] InternalDatabaseMigration: Migration "20201004171403_AddMaxActiveSessions" was successfully applied
+[2026-06-22 17:30:25.617 +00:00] [INF] [6] InternalDatabaseMigration: Perform migration "20201204223655_AddCustomDisplayPreferences"
+[2026-06-22 17:30:25.647 +00:00] [INF] [6] InternalDatabaseMigration: Migration "20201204223655_AddCustomDisplayPreferences" was successfully applied
+[2026-06-22 17:30:25.647 +00:00] [INF] [6] InternalDatabaseMigration: Perform migration "20210320181425_AddIndexesAndCollations"
+[2026-06-22 17:30:25.673 +00:00] [WRN] [6] Microsoft.EntityFrameworkCore.Migrations: An operation of type '"SqlOperation"' will be attempted while a rebuild of table '"ImageInfos"' is pending. The database may not be in an expected state. Review the SQL generated by this migration to help diagnose any failures. Consider moving these operations to a subsequent migration.
+[2026-06-22 17:30:25.673 +00:00] [WRN] [6] Microsoft.EntityFrameworkCore.Migrations: An operation of type '"SqlOperation"' will be attempted while a rebuild of table '"ImageInfos"' is pending. The database may not be in an expected state. Review the SQL generated by this migration to help diagnose any failures. Consider moving these operations to a subsequent migration.
+[2026-06-22 17:30:25.676 +00:00] [WRN] [6] Microsoft.EntityFrameworkCore.Migrations: An operation of type '"SqlOperation"' will be attempted while a rebuild of table '"Permissions"' is pending. The database may not be in an expected state. Review the SQL generated by this migration to help diagnose any failures. Consider moving these operations to a subsequent migration.
+[2026-06-22 17:30:25.676 +00:00] [WRN] [6] Microsoft.EntityFrameworkCore.Migrations: An operation of type '"SqlOperation"' will be attempted while a rebuild of table '"Permissions"' is pending. The database may not be in an expected state. Review the SQL generated by this migration to help diagnose any failures. Consider moving these operations to a subsequent migration.
+[2026-06-22 17:30:25.677 +00:00] [WRN] [6] Microsoft.EntityFrameworkCore.Migrations: An operation of type '"SqlOperation"' will be attempted while a rebuild of table '"Preferences"' is pending. The database may not be in an expected state. Review the SQL generated by this migration to help diagnose any failures. Consider moving these operations to a subsequent migration.
+[2026-06-22 17:30:25.677 +00:00] [WRN] [6] Microsoft.EntityFrameworkCore.Migrations: An operation of type '"SqlOperation"' will be attempted while a rebuild of table '"Preferences"' is pending. The database may not be in an expected state. Review the SQL generated by this migration to help diagnose any failures. Consider moving these operations to a subsequent migration.
+[2026-06-22 17:30:25.682 +00:00] [WRN] [6] Microsoft.EntityFrameworkCore.Migrations: An operation of type '"SqlOperation"' will be attempted while a rebuild of table '"Users"' is pending. The database may not be in an expected state. Review the SQL generated by this migration to help diagnose any failures. Consider moving these operations to a subsequent migration.
+[2026-06-22 17:30:25.682 +00:00] [WRN] [6] Microsoft.EntityFrameworkCore.Migrations: An operation of type '"SqlOperation"' will be attempted while a rebuild of table '"Users"' is pending. The database may not be in an expected state. Review the SQL generated by this migration to help diagnose any failures. Consider moving these operations to a subsequent migration.
+[2026-06-22 17:30:25.693 +00:00] [INF] [6] InternalDatabaseMigration: Migration "20210320181425_AddIndexesAndCollations" was successfully applied
+[2026-06-22 17:30:25.693 +00:00] [INF] [6] InternalDatabaseMigration: Perform migration "20210407110544_NullableCustomPrefValue"
+[2026-06-22 17:30:25.712 +00:00] [INF] [6] InternalDatabaseMigration: Migration "20210407110544_NullableCustomPrefValue" was successfully applied
+[2026-06-22 17:30:25.712 +00:00] [INF] [6] InternalDatabaseMigration: Perform migration "20210814002109_AddDevices"
+[2026-06-22 17:30:25.731 +00:00] [INF] [6] InternalDatabaseMigration: Migration "20210814002109_AddDevices" was successfully applied
+[2026-06-22 17:30:25.731 +00:00] [INF] [6] InternalDatabaseMigration: Perform migration "20221022080052_AddIndexActivityLogsDateCreated"
+[2026-06-22 17:30:25.743 +00:00] [INF] [6] InternalDatabaseMigration: Migration "20221022080052_AddIndexActivityLogsDateCreated" was successfully applied
+[2026-06-22 17:30:25.743 +00:00] [INF] [6] InternalDatabaseMigration: Perform migration "20230526173516_RemoveEasyPassword"
+[2026-06-22 17:30:25.765 +00:00] [INF] [6] InternalDatabaseMigration: Migration "20230526173516_RemoveEasyPassword" was successfully applied
+[2026-06-22 17:30:25.765 +00:00] [INF] [6] InternalDatabaseMigration: Perform migration "20230626233818_AddTrickplayInfos"
+[2026-06-22 17:30:25.779 +00:00] [INF] [6] InternalDatabaseMigration: Migration "20230626233818_AddTrickplayInfos" was successfully applied
+[2026-06-22 17:30:25.779 +00:00] [INF] [6] InternalDatabaseMigration: Perform migration "20230923170422_UserCastReceiver"
+[2026-06-22 17:30:25.795 +00:00] [INF] [6] InternalDatabaseMigration: Migration "20230923170422_UserCastReceiver" was successfully applied
+[2026-06-22 17:30:25.795 +00:00] [INF] [6] InternalDatabaseMigration: Perform migration "20240729140605_AddMediaSegments"
+[2026-06-22 17:30:25.808 +00:00] [INF] [6] InternalDatabaseMigration: Migration "20240729140605_AddMediaSegments" was successfully applied
+[2026-06-22 17:30:25.808 +00:00] [INF] [6] InternalDatabaseMigration: Perform migration "20240928082930_MarkSegmentProviderIdNonNullable"
+[2026-06-22 17:30:25.831 +00:00] [INF] [6] InternalDatabaseMigration: Migration "20240928082930_MarkSegmentProviderIdNonNullable" was successfully applied
+[2026-06-22 17:30:25.831 +00:00] [INF] [6] InternalDatabaseMigration: Perform migration "20241020103111_LibraryDbMigration"
+[2026-06-22 17:30:25.906 +00:00] [INF] [6] InternalDatabaseMigration: Migration "20241020103111_LibraryDbMigration" was successfully applied
+[2026-06-22 17:30:25.906 +00:00] [INF] [6] InternalDatabaseMigration: Perform migration "20241111131257_AddedCustomDataKey"
+[2026-06-22 17:30:25.936 +00:00] [INF] [6] InternalDatabaseMigration: Migration "20241111131257_AddedCustomDataKey" was successfully applied
+[2026-06-22 17:30:25.936 +00:00] [INF] [6] InternalDatabaseMigration: Perform migration "20241111135439_AddedCustomDataKeyKey"
+[2026-06-22 17:30:25.990 +00:00] [INF] [6] InternalDatabaseMigration: Migration "20241111135439_AddedCustomDataKeyKey" was successfully applied
+[2026-06-22 17:30:25.990 +00:00] [INF] [6] InternalDatabaseMigration: Perform migration "20241112152323_FixAncestorIdConfig"
+[2026-06-22 17:30:26.045 +00:00] [INF] [6] InternalDatabaseMigration: Migration "20241112152323_FixAncestorIdConfig" was successfully applied
+[2026-06-22 17:30:26.046 +00:00] [INF] [6] InternalDatabaseMigration: Perform migration "20241112232041_FixMediaStreams"
+[2026-06-22 17:30:26.107 +00:00] [INF] [6] InternalDatabaseMigration: Migration "20241112232041_FixMediaStreams" was successfully applied
+[2026-06-22 17:30:26.107 +00:00] [INF] [6] InternalDatabaseMigration: Perform migration "20241112234144_FixMediaStreams2"
+[2026-06-22 17:30:26.172 +00:00] [INF] [6] InternalDatabaseMigration: Migration "20241112234144_FixMediaStreams2" was successfully applied
+[2026-06-22 17:30:26.173 +00:00] [INF] [6] InternalDatabaseMigration: Perform migration "20241113133548_EnforceUniqueItemValue"
+[2026-06-22 17:30:26.205 +00:00] [INF] [6] InternalDatabaseMigration: Migration "20241113133548_EnforceUniqueItemValue" was successfully applied
+[2026-06-22 17:30:26.205 +00:00] [INF] [6] InternalDatabaseMigration: Perform migration "20250202021306_FixedCollation"
+[2026-06-22 17:30:26.263 +00:00] [INF] [6] InternalDatabaseMigration: Migration "20250202021306_FixedCollation" was successfully applied
+[2026-06-22 17:30:26.263 +00:00] [INF] [6] InternalDatabaseMigration: Perform migration "20250204092455_MakeStartEndDateNullable"
+[2026-06-22 17:30:26.326 +00:00] [INF] [6] InternalDatabaseMigration: Migration "20250204092455_MakeStartEndDateNullable" was successfully applied
+[2026-06-22 17:30:26.326 +00:00] [INF] [6] InternalDatabaseMigration: Perform migration "20250214031148_ChannelIdGuid"
+[2026-06-22 17:30:26.359 +00:00] [INF] [6] InternalDatabaseMigration: Migration "20250214031148_ChannelIdGuid" was successfully applied
+[2026-06-22 17:30:26.359 +00:00] [INF] [6] InternalDatabaseMigration: Perform migration "20250326065026_AddInheritedParentalRatingSubValue"
+[2026-06-22 17:30:26.393 +00:00] [INF] [6] InternalDatabaseMigration: Migration "20250326065026_AddInheritedParentalRatingSubValue" was successfully applied
+[2026-06-22 17:30:26.393 +00:00] [INF] [6] InternalDatabaseMigration: Perform migration "20250327101120_AddKeyframeData"
+[2026-06-22 17:30:26.424 +00:00] [INF] [6] InternalDatabaseMigration: Migration "20250327101120_AddKeyframeData" was successfully applied
+[2026-06-22 17:30:26.424 +00:00] [INF] [6] InternalDatabaseMigration: Perform migration "20250327171413_AddHdr10PlusFlag"
+[2026-06-22 17:30:26.462 +00:00] [INF] [6] InternalDatabaseMigration: Migration "20250327171413_AddHdr10PlusFlag" was successfully applied
+[2026-06-22 17:30:26.462 +00:00] [INF] [6] InternalDatabaseMigration: Perform migration "20250331182844_FixAttachmentMigration"
+[2026-06-22 17:30:26.514 +00:00] [INF] [6] InternalDatabaseMigration: Migration "20250331182844_FixAttachmentMigration" was successfully applied
+[2026-06-22 17:30:26.514 +00:00] [INF] [6] InternalDatabaseMigration: Perform migration "20250401142247_FixAncestors"
+[2026-06-22 17:30:26.543 +00:00] [INF] [6] InternalDatabaseMigration: Migration "20250401142247_FixAncestors" was successfully applied
+[2026-06-22 17:30:26.543 +00:00] [INF] [6] InternalDatabaseMigration: Perform migration "20250405075612_FixItemValuesIndices"
+[2026-06-22 17:30:26.572 +00:00] [INF] [6] InternalDatabaseMigration: Migration "20250405075612_FixItemValuesIndices" was successfully applied
+[2026-06-22 17:30:26.572 +00:00] [INF] [6] InternalDatabaseMigration: Perform migration "20250609115616_DetachUserDataInsteadOfDelete"
+[2026-06-22 17:30:26.640 +00:00] [INF] [6] InternalDatabaseMigration: Migration "20250609115616_DetachUserDataInsteadOfDelete" was successfully applied
+[2026-06-22 17:30:26.640 +00:00] [INF] [6] InternalDatabaseMigration: Perform migration "20250622170802_BaseItemImageInfoDateModifiedNullable"
+[2026-06-22 17:30:26.697 +00:00] [INF] [6] InternalDatabaseMigration: Migration "20250622170802_BaseItemImageInfoDateModifiedNullable" was successfully applied
+[2026-06-22 17:30:26.697 +00:00] [INF] [6] InternalDatabaseMigration: Perform migration "20250714044826_ResetJournalMode"
+[2026-06-22 17:30:26.731 +00:00] [INF] [6] InternalDatabaseMigration: Migration "20250714044826_ResetJournalMode" was successfully applied
+[2026-06-22 17:30:26.731 +00:00] [INF] [6] InternalDatabaseMigration: Perform migration "20250913211637_AddProperParentChildRelationBaseItemWithCascade"
+[2026-06-22 17:30:26.793 +00:00] [INF] [6] InternalDatabaseMigration: Migration "20250913211637_AddProperParentChildRelationBaseItemWithCascade" was successfully applied
+[2026-06-22 17:30:26.793 +00:00] [INF] [6] InternalDatabaseMigration: Perform migration "20250925203415_ExtendPeopleMapKey"
+[2026-06-22 17:30:26.851 +00:00] [INF] [6] InternalDatabaseMigration: Migration "20250925203415_ExtendPeopleMapKey" was successfully applied
+[2026-06-22 17:30:26.851 +00:00] [INF] [6] InternalDatabaseMigration: Perform migration "20260522092303_AddNormalizedUsername"
+[2026-06-22 17:30:26.884 +00:00] [INF] [6] InternalDatabaseMigration: Migration "20260522092303_AddNormalizedUsername" was successfully applied
+[2026-06-22 17:30:26.884 +00:00] [INF] [6] InternalDatabaseMigration: Perform migration "20260524120336_AddUniqueNormalizedUsernameIndex"
+[2026-06-22 17:30:26.917 +00:00] [INF] [6] InternalDatabaseMigration: Migration "20260524120336_AddUniqueNormalizedUsernameIndex" was successfully applied
+[2026-06-22 17:30:27.081 +00:00] [INF] [6] Emby.Server.Implementations.AppBase.BaseConfigurationManager: Saving system configuration
+[2026-06-22 17:30:27.082 +00:00] [INF] [6] Emby.Server.Implementations.AppBase.BaseConfigurationManager: Setting cache path: "/cache"
+[2026-06-22 17:30:27.087 +00:00] [INF] [6] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "TMDb" "10.11.11.0"
+[2026-06-22 17:30:27.087 +00:00] [INF] [6] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "Studio Images" "10.11.11.0"
+[2026-06-22 17:30:27.088 +00:00] [INF] [6] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "OMDb" "10.11.11.0"
+[2026-06-22 17:30:27.099 +00:00] [INF] [6] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "MusicBrainz" "10.11.11.0"
+[2026-06-22 17:30:27.100 +00:00] [INF] [6] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "AudioDB" "10.11.11.0"
+[2026-06-22 17:30:27.151 +00:00] [INF] [6] Jellyfin.Server.Migrations.JellyfinMigrationService: There are 5 migrations for stage AppInitialisation.
+[2026-06-22 17:30:27.151 +00:00] [INF] [6] InternalCodeMigration: Perform migration "20250420090000_AddDefaultPluginRepository"
+[2026-06-22 17:30:27.153 +00:00] [INF] [6] Emby.Server.Implementations.AppBase.BaseConfigurationManager: Saving system configuration
+[2026-06-22 17:30:27.154 +00:00] [INF] [6] Emby.Server.Implementations.AppBase.BaseConfigurationManager: Setting cache path: "/cache"
+[2026-06-22 17:30:27.155 +00:00] [INF] [6] InternalCodeMigration: Migration "20250420090000_AddDefaultPluginRepository" was successfully applied
+[2026-06-22 17:30:27.155 +00:00] [INF] [6] InternalCodeMigration: Perform migration "20250420110000_ReaddDefaultPluginRepository"
+[2026-06-22 17:30:27.156 +00:00] [INF] [6] InternalCodeMigration: Migration "20250420110000_ReaddDefaultPluginRepository" was successfully applied
+[2026-06-22 17:30:27.156 +00:00] [INF] [6] InternalCodeMigration: Perform migration "20250420160000_AddDefaultCastReceivers"
+[2026-06-22 17:30:27.157 +00:00] [INF] [6] Emby.Server.Implementations.AppBase.BaseConfigurationManager: Saving system configuration
+[2026-06-22 17:30:27.158 +00:00] [INF] [6] Emby.Server.Implementations.AppBase.BaseConfigurationManager: Setting cache path: "/cache"
+[2026-06-22 17:30:27.158 +00:00] [INF] [6] InternalCodeMigration: Migration "20250420160000_AddDefaultCastReceivers" was successfully applied
+[2026-06-22 17:30:27.159 +00:00] [INF] [6] InternalCodeMigration: Perform migration "20250420170000_UpdateDefaultPluginRepository"
+[2026-06-22 17:30:27.159 +00:00] [INF] [6] Emby.Server.Implementations.AppBase.BaseConfigurationManager: Saving system configuration
+[2026-06-22 17:30:27.160 +00:00] [INF] [6] Emby.Server.Implementations.AppBase.BaseConfigurationManager: Setting cache path: "/cache"
+[2026-06-22 17:30:27.160 +00:00] [INF] [6] InternalCodeMigration: Migration "20250420170000_UpdateDefaultPluginRepository" was successfully applied
+[2026-06-22 17:30:27.161 +00:00] [INF] [6] InternalCodeMigration: Perform migration "20250420230000_MoveTrickplayFiles"
+[2026-06-22 17:30:27.706 +00:00] [INF] [6] Jellyfin.Server.Migrations.Routines.MoveTrickplayFiles: Checked: 5000 - Moved: 0 - Time: 00:00:00.5432981
+[2026-06-22 17:30:27.707 +00:00] [INF] [6] Jellyfin.Server.Migrations.Routines.MoveTrickplayFiles: Moved 0 items in 00:00:00.5447584
+[2026-06-22 17:30:27.707 +00:00] [INF] [6] InternalCodeMigration: Migration "20250420230000_MoveTrickplayFiles" was successfully applied
+[2026-06-22 17:30:27.708 +00:00] [INF] [6] Main: Attempt to cleanup JellyfinDb backup.
+[2026-06-22 17:30:27.746 +00:00] [INF] [11] Main: Kestrel is listening on "0.0.0.0"
+[2026-06-22 17:30:27.773 +00:00] [WRN] [6] Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager: No XML encryptor configured. Key {c60f16b7-eaa2-46f3-be65-f97fbbf0d601} may be persisted to storage in unencrypted form.
+[2026-06-22 17:30:28.423 +00:00] [WRN] [11] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware: The WebRootPath was not found: "/wwwroot". Static files may be unavailable.
+[2026-06-22 17:30:29.028 +00:00] [INF] [11] Emby.Server.Implementations.ApplicationHost: Running startup tasks
+[2026-06-22 17:30:29.042 +00:00] [INF] [11] Emby.Server.Implementations.ScheduledTasks.TaskManager: Daily trigger for "Generate Trickplay Images" set to fire at 2026-06-23 03:00:00.000 +00:00, which is 09:29:30.9580952 from now.
+[2026-06-22 17:30:29.045 +00:00] [INF] [11] Emby.Server.Implementations.ScheduledTasks.TaskManager: Daily trigger for "Extract Chapter Images" set to fire at 2026-06-23 02:00:00.000 +00:00, which is 08:29:30.9544736 from now.
+[2026-06-22 17:30:29.079 +00:00] [INF] [11] MediaBrowser.MediaEncoding.Encoder.MediaEncoder: Found ffmpeg version "7.1.4"
+[2026-06-22 17:30:29.126 +00:00] [INF] [11] MediaBrowser.MediaEncoding.Encoder.MediaEncoder: Available "decoders": ["libdav1d", "av1", "av1_cuvid", "av1_qsv", "h264", "h264_qsv", "h264_cuvid", "hevc", "hevc_qsv", "hevc_cuvid", "mpeg2video", "mpeg2_qsv", "mpeg2_cuvid", "mpeg4", "mpeg4_cuvid", "msmpeg4", "vc1_qsv", "vc1_cuvid", "vp8", "libvpx", "vp8_cuvid", "vp8_qsv", "vp9", "libvpx-vp9", "vp9_cuvid", "vp9_qsv", "aac", "ac3", "ac4", "dca", "flac", "mp3", "truehd"]
+[2026-06-22 17:30:29.146 +00:00] [INF] [11] MediaBrowser.MediaEncoding.Encoder.MediaEncoder: Available "encoders": ["libsvtav1", "av1_nvenc", "av1_qsv", "av1_amf", "av1_vaapi", "libx264", "h264_amf", "h264_nvenc", "h264_qsv", "h264_v4l2m2m", "h264_vaapi", "libx265", "hevc_amf", "hevc_nvenc", "hevc_qsv", "hevc_vaapi", "mjpeg_qsv", "mjpeg_vaapi", "aac", "libfdk_aac", "ac3", "alac", "dca", "flac", "libmp3lame", "libopus", "truehd", "libvorbis", "srt"]
+[2026-06-22 17:30:29.167 +00:00] [INF] [11] MediaBrowser.MediaEncoding.Encoder.MediaEncoder: Available filters: ["bwdif_cuda", "bwdif_opencl", "deinterlace_qsv", "deinterlace_vaapi", "flip_vulkan", "hwupload_cuda", "hwupload_vaapi", "libplacebo", "overlay_opencl", "overlay_qsv", "overlay_vaapi", "overlay_vulkan", "overlay_cuda", "procamp_vaapi", "scale_cuda", "scale_opencl", "scale_qsv", "scale_vaapi", "scale_vulkan", "tonemapx", "tonemap_cuda", "tonemap_opencl", "tonemap_vaapi", "transpose_cuda", "transpose_opencl", "transpose_vaapi", "transpose_vulkan", "vpp_qsv", "yadif_cuda", "yadif_opencl", "zscale", "alphasrc"]
+[2026-06-22 17:30:29.435 +00:00] [INF] [11] MediaBrowser.MediaEncoding.Encoder.MediaEncoder: Available hwaccel types: ["cuda", "vaapi", "qsv", "drm", "opencl", "vulkan"]
+[2026-06-22 17:30:31.110 +00:00] [INF] [11] MediaBrowser.MediaEncoding.Encoder.MediaEncoder: FFmpeg: "/usr/lib/jellyfin-ffmpeg/ffmpeg"
+[2026-06-22 17:30:31.111 +00:00] [INF] [11] Emby.Server.Implementations.ApplicationHost: ServerId: "de9d59cb023941918e05b8254995d015"
+[2026-06-22 17:30:31.111 +00:00] [INF] [11] Emby.Server.Implementations.ApplicationHost: Core startup complete
+[2026-06-22 17:30:31.111 +00:00] [INF] [11] Main: Startup complete 0:00:07.8708609
+[2026-06-22 17:30:32.056 +00:00] [INF] [4] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Clean Transcode Directory" Completed after 0 minute(s) and 0 seconds
+[2026-06-22 17:30:32.059 +00:00] [INF] [16] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Clean up collections and playlists" Completed after 0 minute(s) and 0 seconds
+[2026-06-22 17:30:35.924 +00:00] [INF] [6] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Update Plugins" Completed after 0 minute(s) and 3 seconds
+[2026-06-22 17:31:03.112 +00:00] [INF] [28] Emby.Server.Implementations.AppBase.BaseConfigurationManager: Saving system configuration
+[2026-06-22 17:31:03.115 +00:00] [INF] [28] Emby.Server.Implementations.AppBase.BaseConfigurationManager: Setting cache path: "/cache"
+[2026-06-22 17:31:03.197 +00:00] [WRN] [21] Jellyfin.Server.Implementations.Users.UserManager: No users, creating one with username "root"
+[2026-06-22 17:31:03.487 +00:00] [WRN] [21] Microsoft.EntityFrameworkCore.Query: The query uses the 'First'/'FirstOrDefault' operator without 'OrderBy' and filter operators. This may lead to unpredictable results.
+[2026-06-22 17:31:46.587 +00:00] [WRN] [25] MediaBrowser.Controller.Entities.BaseItem: Library folder "/media" is inaccessible or empty, skipping
+[2026-06-22 17:31:46.589 +00:00] [WRN] [25] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/playlists" is inaccessible or empty, skipping
+[2026-06-22 17:31:56.303 +00:00] [INF] [28] Emby.Server.Implementations.AppBase.BaseConfigurationManager: Saving system configuration
+[2026-06-22 17:31:56.304 +00:00] [INF] [28] Emby.Server.Implementations.AppBase.BaseConfigurationManager: Setting cache path: "/cache"
+[2026-06-22 17:31:58.764 +00:00] [INF] [18] Jellyfin.Networking.Manager.NetworkManager: Defined LAN subnets: ["127.0.0.1/8", "10.0.0.0/8", "172.16.0.0/12", "192.168.0.0/16"]
+[2026-06-22 17:31:58.765 +00:00] [INF] [18] Jellyfin.Networking.Manager.NetworkManager: Defined LAN exclusions: []
+[2026-06-22 17:31:58.765 +00:00] [INF] [18] Jellyfin.Networking.Manager.NetworkManager: Used LAN subnets: ["127.0.0.1/8", "10.0.0.0/8", "172.16.0.0/12", "192.168.0.0/16"]
+[2026-06-22 17:31:58.765 +00:00] [INF] [18] Jellyfin.Networking.Manager.NetworkManager: Filtered interface addresses: ["127.0.0.1", "172.21.0.2"]
+[2026-06-22 17:31:58.765 +00:00] [INF] [18] Jellyfin.Networking.Manager.NetworkManager: Bind Addresses ["0.0.0.0"]
+[2026-06-22 17:31:58.765 +00:00] [INF] [18] Jellyfin.Networking.Manager.NetworkManager: Remote IP filter is "Allowlist"
+[2026-06-22 17:31:58.765 +00:00] [INF] [18] Jellyfin.Networking.Manager.NetworkManager: Filtered subnets: []
+[2026-06-22 17:31:59.740 +00:00] [INF] [32] Emby.Server.Implementations.AppBase.BaseConfigurationManager: Saving system configuration
+[2026-06-22 17:31:59.741 +00:00] [INF] [32] Emby.Server.Implementations.AppBase.BaseConfigurationManager: Setting cache path: "/cache"
+[2026-06-22 17:31:59.746 +00:00] [INF] [21] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2026-06-22 17:31:59.758 +00:00] [WRN] [21] MediaBrowser.Controller.Entities.BaseItem: Library folder "/media" is inaccessible or empty, skipping
+[2026-06-22 17:31:59.758 +00:00] [WRN] [21] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/playlists" is inaccessible or empty, skipping
+[2026-06-22 17:31:59.793 +00:00] [WRN] [28] MediaBrowser.Controller.Entities.BaseItem: Library folder "/media" is inaccessible or empty, skipping
+[2026-06-22 17:31:59.793 +00:00] [WRN] [28] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/playlists" is inaccessible or empty, skipping
+[2026-06-22 17:32:00.132 +00:00] [INF] [28] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2026-06-22 17:32:07.102 +00:00] [INF] [30] Jellyfin.Server.Implementations.Users.UserManager: Authentication request for "senjo" has succeeded.
+[2026-06-22 17:32:07.103 +00:00] [INF] [30] Emby.Server.Implementations.Session.SessionManager: Current/Max sessions for user "senjo": 0/0
+[2026-06-22 17:32:07.107 +00:00] [INF] [30] Emby.Server.Implementations.Session.SessionManager: Creating new access token for user bd284e0a-30b3-483c-b24d-84ffeee0e89a
+[2026-06-22 17:32:07.480 +00:00] [INF] [30] Emby.Server.Implementations.HttpServer.WebSocketManager: WS "172.21.0.1" request
+[2026-06-22 17:32:42.252 +00:00] [INF] [32] Emby.Server.Implementations.HttpServer.WebSocketManager: WS "172.21.0.1" closed
+[2026-06-22 17:32:43.479 +00:00] [INF] [20] Emby.Server.Implementations.HttpServer.WebSocketManager: WS "172.21.0.1" request
+[2026-06-22 17:33:40.381 +00:00] [WRN] [16] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/playlists" is inaccessible or empty, skipping
+[2026-06-22 17:33:40.574 +00:00] [INF] [10] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2026-06-22 17:33:40.581 +00:00] [WRN] [10] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/playlists" is inaccessible or empty, skipping
+[2026-06-22 17:33:40.592 +00:00] [WRN] [16] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/playlists" is inaccessible or empty, skipping
+[2026-06-22 17:35:47.388 +00:00] [WRN] [42] Microsoft.EntityFrameworkCore.Query: Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+[2026-06-22 17:35:47.449 +00:00] [INF] [42] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 2 minute(s) and 6 seconds
+[2026-06-22 17:35:47.589 +00:00] [INF] [33] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2026-06-22 17:50:17.418 +00:00] [INF] [53] Emby.Server.Implementations.AppBase.BaseConfigurationManager: Saving system configuration
+[2026-06-22 17:50:17.418 +00:00] [INF] [53] Emby.Server.Implementations.AppBase.BaseConfigurationManager: Setting cache path: "/cache"
+[2026-06-22 17:50:30.379 +00:00] [INF] [61] Emby.Server.Implementations.AppBase.BaseConfigurationManager: Saving system configuration
+[2026-06-22 17:50:30.380 +00:00] [INF] [61] Emby.Server.Implementations.AppBase.BaseConfigurationManager: Setting cache path: "/cache"
+[2026-06-22 17:50:47.416 +00:00] [INF] [61] Emby.Server.Implementations.AppBase.BaseConfigurationManager: Saving system configuration
+[2026-06-22 17:50:47.417 +00:00] [INF] [61] Emby.Server.Implementations.AppBase.BaseConfigurationManager: Setting cache path: "/cache"
+[2026-06-22 17:51:03.417 +00:00] [INF] [61] Emby.Server.Implementations.AppBase.BaseConfigurationManager: Saving system configuration
+[2026-06-22 17:51:03.417 +00:00] [INF] [61] Emby.Server.Implementations.AppBase.BaseConfigurationManager: Setting cache path: "/cache"
+[2026-06-22 17:51:29.670 +00:00] [INF] [53] Emby.Server.Implementations.AppBase.BaseConfigurationManager: Saving system configuration
+[2026-06-22 17:51:29.670 +00:00] [INF] [53] Emby.Server.Implementations.AppBase.BaseConfigurationManager: Setting cache path: "/cache"
+[2026-06-22 17:51:43.283 +00:00] [INF] [53] Emby.Server.Implementations.AppBase.BaseConfigurationManager: Saving system configuration
+[2026-06-22 17:51:43.283 +00:00] [INF] [53] Emby.Server.Implementations.AppBase.BaseConfigurationManager: Setting cache path: "/cache"
+[2026-06-22 17:51:58.711 +00:00] [INF] [53] Emby.Server.Implementations.AppBase.BaseConfigurationManager: Saving system configuration
+[2026-06-22 17:51:58.712 +00:00] [INF] [53] Emby.Server.Implementations.AppBase.BaseConfigurationManager: Setting cache path: "/cache"
+[2026-06-22 17:52:26.057 +00:00] [INF] [52] Emby.Server.Implementations.Session.SessionManager: Sending shutdown notifications
+[2026-06-22 17:52:26.062 +00:00] [INF] [47] Emby.Server.Implementations.HttpServer.WebSocketManager: WS "172.21.0.1" closed
+[2026-06-22 17:52:26.075 +00:00] [INF] [53] Main: Running query planner optimizations in the database... This might take a while
+[2026-06-22 17:52:26.117 +00:00] [INF] [50] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2026-06-22 17:52:26.126 +00:00] [INF] [53] Emby.Server.Implementations.ApplicationHost: Disposing "CoreAppHost"
+[2026-06-22 17:52:26.126 +00:00] [INF] [53] Emby.Server.Implementations.ApplicationHost: Disposing "MusicBrainzArtistProvider"
+[2026-06-22 17:52:26.128 +00:00] [INF] [53] Emby.Server.Implementations.ApplicationHost: Disposing "MusicBrainzAlbumProvider"
+[2026-06-22 17:52:26.128 +00:00] [INF] [53] Emby.Server.Implementations.ApplicationHost: Disposing "PluginManager"
+[2026-06-22 17:52:26.143 +00:00] [INF] [60] Jellyfin.Server.ServerSetupApp.SetupServer: Kestrel is listening on "0.0.0.0"
+[2026-06-22 17:52:26.154 +00:00] [INF] [60] Emby.Server.Implementations.AppBase.BaseConfigurationManager: Setting cache path: "/cache"
+[2026-06-22 17:52:26.157 +00:00] [INF] [60] Emby.Server.Implementations.ApplicationHost: Loading assemblies
+[2026-06-22 17:52:26.187 +00:00] [INF] [60] Jellyfin.Networking.Manager.NetworkManager: Defined LAN subnets: ["127.0.0.1/8", "10.0.0.0/8", "172.16.0.0/12", "192.168.0.0/16"]
+[2026-06-22 17:52:26.188 +00:00] [INF] [60] Jellyfin.Networking.Manager.NetworkManager: Defined LAN exclusions: []
+[2026-06-22 17:52:26.188 +00:00] [INF] [60] Jellyfin.Networking.Manager.NetworkManager: Used LAN subnets: ["127.0.0.1/8", "10.0.0.0/8", "172.16.0.0/12", "192.168.0.0/16"]
+[2026-06-22 17:52:26.188 +00:00] [INF] [60] Jellyfin.Networking.Manager.NetworkManager: Filtered interface addresses: ["127.0.0.1", "172.21.0.2"]
+[2026-06-22 17:52:26.188 +00:00] [INF] [60] Jellyfin.Networking.Manager.NetworkManager: Bind Addresses ["0.0.0.0"]
+[2026-06-22 17:52:26.188 +00:00] [INF] [60] Jellyfin.Networking.Manager.NetworkManager: Remote IP filter is "Allowlist"
+[2026-06-22 17:52:26.188 +00:00] [INF] [60] Jellyfin.Networking.Manager.NetworkManager: Filtered subnets: []
+[2026-06-22 17:52:26.219 +00:00] [INF] [60] Jellyfin.Database.Providers.Sqlite.SqliteDatabaseProvider: SQLite connection string: "Data Source=/config/data/jellyfin.db;Cache=Default;Default Timeout=30;Pooling=True"
+[2026-06-22 17:52:26.219 +00:00] [INF] [60] Jellyfin.Database.Providers.Sqlite.SqliteDatabaseProvider: SQLITE connection pragma command set to: 
+"PRAGMA locking_mode=NORMAL;
+PRAGMA journal_size_limit=134217728;
+PRAGMA synchronous=1;
+PRAGMA temp_store=2;
+"
+[2026-06-22 17:52:26.219 +00:00] [INF] [60] Jellyfin.Database.Implementations.Locking.NoLockBehavior: The database locking mode has been set to: NoLock.
+[2026-06-22 17:52:26.222 +00:00] [INF] [60] Main: Prepare system for possible migrations
+[2026-06-22 17:52:26.240 +00:00] [INF] [60] Jellyfin.Server.Migrations.JellyfinMigrationService: There are 0 migrations for stage CoreInitialisation.
+[2026-06-22 17:52:26.280 +00:00] [INF] [60] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "TMDb" "10.11.11.0"
+[2026-06-22 17:52:26.280 +00:00] [INF] [60] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "Studio Images" "10.11.11.0"
+[2026-06-22 17:52:26.281 +00:00] [INF] [60] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "OMDb" "10.11.11.0"
+[2026-06-22 17:52:26.284 +00:00] [INF] [60] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "MusicBrainz" "10.11.11.0"
+[2026-06-22 17:52:26.284 +00:00] [INF] [60] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "AudioDB" "10.11.11.0"
+[2026-06-22 17:52:26.339 +00:00] [INF] [60] Jellyfin.Server.Migrations.JellyfinMigrationService: There are 0 migrations for stage AppInitialisation.
+[2026-06-22 17:52:26.347 +00:00] [INF] [60] Main: Kestrel is listening on "0.0.0.0"
+[2026-06-22 17:52:26.588 +00:00] [WRN] [60] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware: The WebRootPath was not found: "/wwwroot". Static files may be unavailable.
+[2026-06-22 17:52:26.607 +00:00] [INF] [60] Emby.Server.Implementations.ApplicationHost: Running startup tasks
+[2026-06-22 17:52:26.608 +00:00] [INF] [50] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2026-06-22 17:52:26.615 +00:00] [INF] [60] Emby.Server.Implementations.ScheduledTasks.TaskManager: Daily trigger for "Generate Trickplay Images" set to fire at 2026-06-23 03:00:00.000 +00:00, which is 09:07:33.3847881 from now.
+[2026-06-22 17:52:26.615 +00:00] [INF] [60] Emby.Server.Implementations.ScheduledTasks.TaskManager: Daily trigger for "Extract Chapter Images" set to fire at 2026-06-23 02:00:00.000 +00:00, which is 08:07:33.3841613 from now.
+[2026-06-22 17:52:26.634 +00:00] [INF] [60] MediaBrowser.MediaEncoding.Encoder.MediaEncoder: Found ffmpeg version "7.1.4"
+[2026-06-22 17:52:26.655 +00:00] [INF] [60] MediaBrowser.MediaEncoding.Encoder.MediaEncoder: Available "decoders": ["libdav1d", "av1", "av1_cuvid", "av1_qsv", "h264", "h264_qsv", "h264_cuvid", "hevc", "hevc_qsv", "hevc_cuvid", "mpeg2video", "mpeg2_qsv", "mpeg2_cuvid", "mpeg4", "mpeg4_cuvid", "msmpeg4", "vc1_qsv", "vc1_cuvid", "vp8", "libvpx", "vp8_cuvid", "vp8_qsv", "vp9", "libvpx-vp9", "vp9_cuvid", "vp9_qsv", "aac", "ac3", "ac4", "dca", "flac", "mp3", "truehd"]
+[2026-06-22 17:52:26.675 +00:00] [INF] [60] MediaBrowser.MediaEncoding.Encoder.MediaEncoder: Available "encoders": ["libsvtav1", "av1_nvenc", "av1_qsv", "av1_amf", "av1_vaapi", "libx264", "h264_amf", "h264_nvenc", "h264_qsv", "h264_v4l2m2m", "h264_vaapi", "libx265", "hevc_amf", "hevc_nvenc", "hevc_qsv", "hevc_vaapi", "mjpeg_qsv", "mjpeg_vaapi", "aac", "libfdk_aac", "ac3", "alac", "dca", "flac", "libmp3lame", "libopus", "truehd", "libvorbis", "srt"]
+[2026-06-22 17:52:26.696 +00:00] [INF] [60] MediaBrowser.MediaEncoding.Encoder.MediaEncoder: Available filters: ["bwdif_cuda", "bwdif_opencl", "deinterlace_qsv", "deinterlace_vaapi", "flip_vulkan", "hwupload_cuda", "hwupload_vaapi", "libplacebo", "overlay_opencl", "overlay_qsv", "overlay_vaapi", "overlay_vulkan", "overlay_cuda", "procamp_vaapi", "scale_cuda", "scale_opencl", "scale_qsv", "scale_vaapi", "scale_vulkan", "tonemapx", "tonemap_cuda", "tonemap_opencl", "tonemap_vaapi", "transpose_cuda", "transpose_opencl", "transpose_vaapi", "transpose_vulkan", "vpp_qsv", "yadif_cuda", "yadif_opencl", "zscale", "alphasrc"]
+[2026-06-22 17:52:26.946 +00:00] [INF] [60] MediaBrowser.MediaEncoding.Encoder.MediaEncoder: Available hwaccel types: ["cuda", "vaapi", "qsv", "drm", "opencl", "vulkan"]
+[2026-06-22 17:52:28.542 +00:00] [INF] [60] MediaBrowser.MediaEncoding.Encoder.MediaEncoder: FFmpeg: "/usr/lib/jellyfin-ffmpeg/ffmpeg"
+[2026-06-22 17:52:28.542 +00:00] [INF] [60] Emby.Server.Implementations.ApplicationHost: ServerId: "de9d59cb023941918e05b8254995d015"
+[2026-06-22 17:52:28.542 +00:00] [INF] [60] Emby.Server.Implementations.ApplicationHost: Core startup complete
+[2026-06-22 17:52:28.542 +00:00] [INF] [60] Main: Startup complete 0:00:02.413886
+[2026-06-22 17:52:29.618 +00:00] [INF] [47] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Clean Transcode Directory" Completed after 0 minute(s) and 0 seconds
+[2026-06-22 17:52:29.662 +00:00] [INF] [50] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Clean up collections and playlists" Completed after 0 minute(s) and 0 seconds
+[2026-06-22 17:52:34.900 +00:00] [INF] [49] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Update Plugins" Completed after 0 minute(s) and 5 seconds
+[2026-06-22 17:53:43.445 +00:00] [INF] [53] Emby.Server.Implementations.HttpServer.WebSocketManager: WS "172.21.0.1" request
+[2026-06-22 17:53:46.070 +00:00] [INF] [49] Emby.Server.Implementations.HttpServer.WebSocketManager: WS "172.21.0.1" closed
+[2026-06-22 17:53:47.187 +00:00] [INF] [53] Emby.Server.Implementations.HttpServer.WebSocketManager: WS "172.21.0.1" request
+[2026-06-22 17:54:19.490 +00:00] [INF] [60] Emby.Server.Implementations.Plugins.PluginManager: No local manifest exists for plugin "Chapter Creator". Skipping manifest reconciliation.
+[2026-06-22 17:54:19.497 +00:00] [INF] [60] Emby.Server.Implementations.Updates.InstallationManager: Plugin "installed": "Chapter Creator" "0.5.4.0"
+[2026-06-22 17:54:19.506 +00:00] [INF] [60] Emby.Server.Implementations.ApplicationHost: App needs to be restarted.
+[2026-06-22 17:54:22.604 +00:00] [INF] [49] Emby.Server.Implementations.Updates.InstallationManager: Plugin "installed": "Cinema Mode" "0.6.0.0"
+[2026-06-22 17:54:22.617 +00:00] [INF] [49] Emby.Server.Implementations.ApplicationHost: App needs to be restarted.
+[2026-06-22 17:54:42.072 +00:00] [INF] [60] Emby.Server.Implementations.Plugins.PluginManager: No local manifest exists for plugin "Collection Sections". Skipping manifest reconciliation.
+[2026-06-22 17:54:42.072 +00:00] [INF] [60] Emby.Server.Implementations.Updates.InstallationManager: Plugin "installed": "Collection Sections" "2.3.10.0"
+[2026-06-22 17:54:42.080 +00:00] [INF] [60] Emby.Server.Implementations.ApplicationHost: App needs to be restarted.
+[2026-06-22 17:54:52.939 +00:00] [INF] [60] Emby.Server.Implementations.Updates.InstallationManager: Plugin "installed": "Cover Art Archive" "9.0.0.0"
+[2026-06-22 17:54:52.946 +00:00] [INF] [60] Emby.Server.Implementations.ApplicationHost: App needs to be restarted.
+[2026-06-22 17:55:01.302 +00:00] [INF] [49] Emby.Server.Implementations.Plugins.PluginManager: No local manifest exists for plugin "Custom Tabs". Skipping manifest reconciliation.
+[2026-06-22 17:55:01.303 +00:00] [INF] [49] Emby.Server.Implementations.Updates.InstallationManager: Plugin "installed": "Custom Tabs" "0.2.10.0"
+[2026-06-22 17:55:01.309 +00:00] [INF] [49] Emby.Server.Implementations.ApplicationHost: App needs to be restarted.
+[2026-06-22 17:55:07.264 +00:00] [INF] [33] Emby.Server.Implementations.Plugins.PluginManager: No local manifest exists for plugin "Custom Tabs". Skipping manifest reconciliation.
+[2026-06-22 17:55:07.264 +00:00] [INF] [33] Emby.Server.Implementations.Updates.InstallationManager: Plugin "updated": "Custom Tabs" "0.2.10.0"
+[2026-06-22 17:55:07.267 +00:00] [INF] [33] Emby.Server.Implementations.ApplicationHost: App needs to be restarted.
+[2026-06-22 17:55:19.899 +00:00] [INF] [33] Emby.Server.Implementations.Plugins.PluginManager: No local manifest exists for plugin "File Transformation". Skipping manifest reconciliation.
+[2026-06-22 17:55:19.899 +00:00] [INF] [33] Emby.Server.Implementations.Updates.InstallationManager: Plugin "installed": "File Transformation" "2.5.11.0"
+[2026-06-22 17:55:19.905 +00:00] [INF] [33] Emby.Server.Implementations.ApplicationHost: App needs to be restarted.
+[2026-06-22 17:55:33.965 +00:00] [INF] [60] Emby.Server.Implementations.Plugins.PluginManager: No local manifest exists for plugin "GetAvatar". Skipping manifest reconciliation.
+[2026-06-22 17:55:33.966 +00:00] [INF] [60] Emby.Server.Implementations.Updates.InstallationManager: Plugin "installed": "GetAvatar" "1.6.4.0"
+[2026-06-22 17:55:33.971 +00:00] [INF] [60] Emby.Server.Implementations.ApplicationHost: App needs to be restarted.
+[2026-06-22 17:55:44.049 +00:00] [INF] [37] Emby.Server.Implementations.Plugins.PluginManager: No local manifest exists for plugin "Home Screen Sections". Skipping manifest reconciliation.
+[2026-06-22 17:55:44.049 +00:00] [INF] [37] Emby.Server.Implementations.Updates.InstallationManager: Plugin "installed": "Home Screen Sections" "2.5.11.0"
+[2026-06-22 17:55:44.058 +00:00] [INF] [37] Emby.Server.Implementations.ApplicationHost: App needs to be restarted.
+[2026-06-22 17:55:50.389 +00:00] [INF] [37] Emby.Server.Implementations.Plugins.PluginManager: No local manifest exists for plugin "InPlayerEpisodePreview". Skipping manifest reconciliation.
+[2026-06-22 17:55:50.390 +00:00] [INF] [37] Emby.Server.Implementations.Updates.InstallationManager: Plugin "installed": "InPlayerEpisodePreview" "1.6.1.2"
+[2026-06-22 17:55:50.397 +00:00] [INF] [37] Emby.Server.Implementations.ApplicationHost: App needs to be restarted.
+[2026-06-22 17:55:56.673 +00:00] [INF] [37] Emby.Server.Implementations.Plugins.PluginManager: No local manifest exists for plugin "Intro Skipper". Skipping manifest reconciliation.
+[2026-06-22 17:55:56.674 +00:00] [INF] [37] Emby.Server.Implementations.Updates.InstallationManager: Plugin "installed": "Intro Skipper" "1.10.11.21"
+[2026-06-22 17:55:56.685 +00:00] [INF] [37] Emby.Server.Implementations.ApplicationHost: App needs to be restarted.
+[2026-06-22 17:56:10.131 +00:00] [INF] [33] Emby.Server.Implementations.Plugins.PluginManager: No local manifest exists for plugin "Jellyfin Enhanced". Skipping manifest reconciliation.
+[2026-06-22 17:56:10.132 +00:00] [INF] [33] Emby.Server.Implementations.Updates.InstallationManager: Plugin "installed": "Jellyfin Enhanced" "11.12.0.0"
+[2026-06-22 17:56:10.141 +00:00] [INF] [33] Emby.Server.Implementations.ApplicationHost: App needs to be restarted.
+[2026-06-22 17:56:15.599 +00:00] [INF] [43] Emby.Server.Implementations.Plugins.PluginManager: No local manifest exists for plugin "Jellyfin Tweaks". Skipping manifest reconciliation.
+[2026-06-22 17:56:15.599 +00:00] [INF] [43] Emby.Server.Implementations.Updates.InstallationManager: Plugin "installed": "Jellyfin Tweaks" "3.1.0.0"
+[2026-06-22 17:56:15.608 +00:00] [INF] [43] Emby.Server.Implementations.ApplicationHost: App needs to be restarted.
+[2026-06-22 17:56:26.652 +00:00] [INF] [33] Emby.Server.Implementations.Plugins.PluginManager: No local manifest exists for plugin "Media Bar". Skipping manifest reconciliation.
+[2026-06-22 17:56:26.652 +00:00] [INF] [33] Emby.Server.Implementations.Updates.InstallationManager: Plugin "installed": "Media Bar" "2.4.12.0"
+[2026-06-22 17:56:26.660 +00:00] [INF] [33] Emby.Server.Implementations.ApplicationHost: App needs to be restarted.
+[2026-06-22 17:56:38.305 +00:00] [INF] [60] Emby.Server.Implementations.Plugins.PluginManager: No local manifest exists for plugin "Plugin Pages". Skipping manifest reconciliation.
+[2026-06-22 17:56:38.305 +00:00] [INF] [60] Emby.Server.Implementations.Updates.InstallationManager: Plugin "installed": "Plugin Pages" "2.4.11.0"
+[2026-06-22 17:56:38.311 +00:00] [INF] [60] Emby.Server.Implementations.ApplicationHost: App needs to be restarted.
+[2026-06-22 17:56:47.076 +00:00] [INF] [43] Emby.Server.Implementations.Plugins.PluginManager: No local manifest exists for plugin "SkipMe.db". Skipping manifest reconciliation.
+[2026-06-22 17:56:47.076 +00:00] [INF] [43] Emby.Server.Implementations.Updates.InstallationManager: Plugin "installed": "SkipMe.db" "0.1.16.0"
+[2026-06-22 17:56:47.083 +00:00] [INF] [43] Emby.Server.Implementations.ApplicationHost: App needs to be restarted.
+[2026-06-22 17:58:24.378 +00:00] [INF] [60] Emby.Server.Implementations.Session.SessionManager: Sending shutdown notifications
+[2026-06-22 17:58:24.379 +00:00] [INF] [27] Emby.Server.Implementations.HttpServer.WebSocketManager: WS "172.21.0.1" closed
+[2026-06-22 17:58:24.381 +00:00] [INF] [27] Main: Running query planner optimizations in the database... This might take a while
+[2026-06-22 17:58:24.393 +00:00] [INF] [4] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2026-06-22 17:58:24.394 +00:00] [INF] [27] Emby.Server.Implementations.ApplicationHost: Disposing "CoreAppHost"
+[2026-06-22 17:58:24.394 +00:00] [INF] [27] Emby.Server.Implementations.ApplicationHost: Disposing "MusicBrainzArtistProvider"
+[2026-06-22 17:58:24.394 +00:00] [INF] [27] Emby.Server.Implementations.ApplicationHost: Disposing "MusicBrainzAlbumProvider"
+[2026-06-22 17:58:24.394 +00:00] [INF] [27] Emby.Server.Implementations.ApplicationHost: Disposing "PluginManager"
+[2026-06-22 17:58:24.398 +00:00] [INF] [4] Jellyfin.Server.ServerSetupApp.SetupServer: Kestrel is listening on "0.0.0.0"
+[2026-06-22 17:58:24.401 +00:00] [INF] [4] Emby.Server.Implementations.AppBase.BaseConfigurationManager: Setting cache path: "/cache"
+[2026-06-22 17:58:24.403 +00:00] [INF] [4] Emby.Server.Implementations.ApplicationHost: Loading assemblies
+[2026-06-22 17:58:24.408 +00:00] [INF] [4] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "ChapterCreator, Version=0.5.4.0, Culture=neutral, PublicKeyToken=null" from "/config/plugins/Chapter Creator_0.5.4.0/ChapterCreator.dll"
+[2026-06-22 17:58:24.410 +00:00] [INF] [4] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "Jellyfin.Plugin.CinemaMode, Version=0.6.0.0, Culture=neutral, PublicKeyToken=null" from "/config/plugins/Cinema Mode_0.6.0.0/Jellyfin.Plugin.CinemaMode.dll"
+[2026-06-22 17:58:24.411 +00:00] [INF] [4] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "Jellyfin.Plugin.CollectionSections, Version=2.3.10.0, Culture=neutral, PublicKeyToken=null" from "/config/plugins/Collection Sections_2.3.10.0/Jellyfin.Plugin.CollectionSections.dll"
+[2026-06-22 17:58:24.413 +00:00] [INF] [4] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "MetaBrainz.Common.Json, Version=6.0.0.0, Culture=neutral, PublicKeyToken=be12cbb629c03021" from "/config/plugins/Cover Art Archive_9.0.0.0/MetaBrainz.Common.Json.dll"
+[2026-06-22 17:58:24.413 +00:00] [INF] [4] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "Jellyfin.Plugin.CoverArtArchive, Version=9.0.0.0, Culture=neutral, PublicKeyToken=null" from "/config/plugins/Cover Art Archive_9.0.0.0/Jellyfin.Plugin.CoverArtArchive.dll"
+[2026-06-22 17:58:24.414 +00:00] [INF] [4] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "MetaBrainz.MusicBrainz.CoverArt, Version=6.0.0.0, Culture=neutral, PublicKeyToken=be12cbb629c03021" from "/config/plugins/Cover Art Archive_9.0.0.0/MetaBrainz.MusicBrainz.CoverArt.dll"
+[2026-06-22 17:58:24.415 +00:00] [INF] [4] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "Jellyfin.Plugin.CustomTabs, Version=0.2.10.0, Culture=neutral, PublicKeyToken=null" from "/config/plugins/Custom Tabs_0.2.10.0/Jellyfin.Plugin.CustomTabs.dll"
+[2026-06-22 17:58:24.416 +00:00] [INF] [4] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "Jellyfin.Plugin.FileTransformation, Version=2.5.11.0, Culture=neutral, PublicKeyToken=null" from "/config/plugins/File Transformation_2.5.11.0/Jellyfin.Plugin.FileTransformation.dll"
+[2026-06-22 17:58:24.418 +00:00] [INF] [4] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "Jellyfin.Plugin.GetAvatar, Version=1.6.4.0, Culture=neutral, PublicKeyToken=null" from "/config/plugins/GetAvatar_1.6.4.0/Jellyfin.Plugin.GetAvatar.dll"
+[2026-06-22 17:58:24.422 +00:00] [INF] [4] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "Jellyfin.Plugin.HomeScreenSections, Version=2.5.11.0, Culture=neutral, PublicKeyToken=null" from "/config/plugins/Home Screen Sections_2.5.11.0/Jellyfin.Plugin.HomeScreenSections.dll"
+[2026-06-22 17:58:24.423 +00:00] [INF] [4] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "Namo.Plugin.InPlayerEpisodePreview, Version=1.6.1.2, Culture=neutral, PublicKeyToken=null" from "/config/plugins/InPlayerEpisodePreview_1.6.1.2/Namo.Plugin.InPlayerEpisodePreview.dll"
+[2026-06-22 17:58:24.431 +00:00] [INF] [4] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "IntroSkipper, Version=1.10.11.21, Culture=neutral, PublicKeyToken=null" from "/config/plugins/Intro Skipper_1.10.11.21/IntroSkipper.dll"
+[2026-06-22 17:58:24.439 +00:00] [INF] [4] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "Jellyfin.Plugin.JellyfinEnhanced, Version=11.12.0.0, Culture=neutral, PublicKeyToken=null" from "/config/plugins/Jellyfin Enhanced_11.12.0.0/Jellyfin.Plugin.JellyfinEnhanced.dll"
+[2026-06-22 17:58:24.439 +00:00] [INF] [4] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "Jellyfin.Plugin.JellyTweaks, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null" from "/config/plugins/Jellyfin Tweaks_3.1.0.0/Jellyfin.Plugin.JellyTweaks.dll"
+[2026-06-22 17:58:24.440 +00:00] [INF] [4] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "Jellyfin.Plugin.MediaBar, Version=2.4.12.0, Culture=neutral, PublicKeyToken=null" from "/config/plugins/Media Bar_2.4.12.0/Jellyfin.Plugin.MediaBar.dll"
+[2026-06-22 17:58:24.441 +00:00] [INF] [4] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "Jellyfin.Plugin.PluginPages, Version=2.4.11.0, Culture=neutral, PublicKeyToken=null" from "/config/plugins/Plugin Pages_2.4.11.0/Jellyfin.Plugin.PluginPages.dll"
+[2026-06-22 17:58:24.445 +00:00] [INF] [4] Emby.Server.Implementations.Plugins.PluginManager: Loaded assembly "SkipMe.Db.Plugin, Version=0.1.16.0, Culture=neutral, PublicKeyToken=null" from "/config/plugins/SkipMe.db_0.1.16.0/SkipMe.Db.Plugin.dll"
+[2026-06-22 17:58:24.447 +00:00] [INF] [4] Jellyfin.Networking.Manager.NetworkManager: Defined LAN subnets: ["127.0.0.1/8", "10.0.0.0/8", "172.16.0.0/12", "192.168.0.0/16"]
+[2026-06-22 17:58:24.447 +00:00] [INF] [4] Jellyfin.Networking.Manager.NetworkManager: Defined LAN exclusions: []
+[2026-06-22 17:58:24.447 +00:00] [INF] [4] Jellyfin.Networking.Manager.NetworkManager: Used LAN subnets: ["127.0.0.1/8", "10.0.0.0/8", "172.16.0.0/12", "192.168.0.0/16"]
+[2026-06-22 17:58:24.447 +00:00] [INF] [4] Jellyfin.Networking.Manager.NetworkManager: Filtered interface addresses: ["127.0.0.1", "172.21.0.2"]
+[2026-06-22 17:58:24.447 +00:00] [INF] [4] Jellyfin.Networking.Manager.NetworkManager: Bind Addresses ["0.0.0.0"]
+[2026-06-22 17:58:24.447 +00:00] [INF] [4] Jellyfin.Networking.Manager.NetworkManager: Remote IP filter is "Allowlist"
+[2026-06-22 17:58:24.447 +00:00] [INF] [4] Jellyfin.Networking.Manager.NetworkManager: Filtered subnets: []
+[2026-06-22 17:58:24.453 +00:00] [INF] [4] Jellyfin.Plugin.FileTransformation.PluginServiceRegistrator: [FileTransformation] RegisterServices called. Initializing module...
+[2026-06-22 17:58:24.461 +00:00] [INF] [4] Jellyfin.Plugin.FileTransformation.ModuleInitializer: Loading embedded dll: Jellyfin.Plugin.FileTransformation.0Harmony.dll
+[2026-06-22 17:58:24.465 +00:00] [INF] [4] Jellyfin.Plugin.FileTransformation.ModuleInitializer: Writing dll to: /tmp/jellyfin/tmpVvaTiW.tmp.dll to extract AssemblyName details, will be removed after loading
+[2026-06-22 17:58:24.472 +00:00] [INF] [4] Jellyfin.Plugin.FileTransformation.ModuleInitializer: Deleting: /tmp/jellyfin/tmpVvaTiW.tmp.dll
+[2026-06-22 17:58:24.477 +00:00] [INF] [4] Jellyfin.Plugin.FileTransformation.ModuleInitializer: Loaded assembly: 0Harmony, Version=2.4.0.0, Culture=neutral, PublicKeyToken=null
+[2026-06-22 17:58:24.846 +00:00] [INF] [4] Jellyfin.Plugin.FileTransformation.PluginServiceRegistrator: [FileTransformation] ModuleInitializer complete. Setting up delegates...
+[2026-06-22 17:58:24.846 +00:00] [INF] [4] Jellyfin.Plugin.FileTransformation.PluginServiceRegistrator: [FileTransformation] Delegates set. Registering DI services...
+[2026-06-22 17:58:24.846 +00:00] [INF] [4] Jellyfin.Plugin.FileTransformation.PluginServiceRegistrator: [FileTransformation] DI services registered successfully.
+[2026-06-22 17:58:24.899 +00:00] [INF] [4] Jellyfin.Database.Providers.Sqlite.SqliteDatabaseProvider: SQLite connection string: "Data Source=/config/data/jellyfin.db;Cache=Default;Default Timeout=30;Pooling=True"
+[2026-06-22 17:58:24.899 +00:00] [INF] [4] Jellyfin.Database.Providers.Sqlite.SqliteDatabaseProvider: SQLITE connection pragma command set to: 
+"PRAGMA locking_mode=NORMAL;
+PRAGMA journal_size_limit=134217728;
+PRAGMA synchronous=1;
+PRAGMA temp_store=2;
+"
+[2026-06-22 17:58:24.899 +00:00] [INF] [4] Jellyfin.Database.Implementations.Locking.NoLockBehavior: The database locking mode has been set to: NoLock.
+[2026-06-22 17:58:24.902 +00:00] [INF] [4] Main: Prepare system for possible migrations
+[2026-06-22 17:58:24.910 +00:00] [INF] [4] Jellyfin.Server.Migrations.JellyfinMigrationService: There are 0 migrations for stage CoreInitialisation.
+[2026-06-22 17:58:24.934 +00:00] [INF] [4] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "Chapter Creator" "0.5.4.0"
+[2026-06-22 17:58:24.936 +00:00] [INF] [4] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "Cinema Mode" "0.6.0.0"
+[2026-06-22 17:58:24.937 +00:00] [INF] [4] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "Collection Sections" "2.3.10.0"
+[2026-06-22 17:58:24.938 +00:00] [INF] [4] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "Cover Art Archive" "9.0.0.0"
+[2026-06-22 17:58:24.939 +00:00] [INF] [4] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "Custom Tabs" "0.2.10.0"
+[2026-06-22 17:58:24.947 +00:00] [INF] [4] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "File Transformation" "2.5.11.0"
+[2026-06-22 17:58:24.948 +00:00] [INF] [4] Jellyfin.Plugin.GetAvatar.Plugin: GetAvatar Plugin initialized
+[2026-06-22 17:58:24.949 +00:00] [INF] [4] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "GetAvatar" "1.6.4.0"
+[2026-06-22 17:58:25.007 +00:00] [INF] [4] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "Home Screen Sections" "2.5.11.0"
+[2026-06-22 17:58:25.008 +00:00] [INF] [4] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "InPlayerEpisodePreview" "1.6.1.2"
+[2026-06-22 17:58:25.386 +00:00] [INF] [4] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "Intro Skipper" "1.10.11.21"
+[2026-06-22 17:58:25.392 +00:00] [INF] [4] Jellyfin.Plugin.JellyfinEnhanced: "Jellyfin Enhanced v11.12.0.0 initialized. Plugin logs will be written to: /config/log/JellyfinEnhanced_2026-06-22.log"
+[2026-06-22 17:58:25.468 +00:00] [INF] [4] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "Jellyfin Enhanced" "11.12.0.0"
+[2026-06-22 17:58:25.470 +00:00] [INF] [4] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "Jellyfin Tweaks" "3.1.0.0"
+[2026-06-22 17:58:25.471 +00:00] [INF] [4] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "Media Bar" "2.4.12.0"
+[2026-06-22 17:58:25.474 +00:00] [INF] [4] Jellyfin.Plugin.PluginPages.PluginPagesPlugin: Loading plugin pages from /config/plugins/configurations/Jellyfin.Plugin.PluginPages
+[2026-06-22 17:58:25.474 +00:00] [INF] [4] Jellyfin.Plugin.PluginPages.PluginPagesPlugin: Found config.json in /config/plugins/configurations/Jellyfin.Plugin.PluginPages
+[2026-06-22 17:58:25.482 +00:00] [INF] [4] Jellyfin.Plugin.PluginPages.PluginPagesPlugin: Registering page: Jellyfin.Plugin.HomeScreenSections Modular Home /ModularHomeViews/settings
+[2026-06-22 17:58:25.483 +00:00] [INF] [4] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "Plugin Pages" "2.4.11.0"
+[2026-06-22 17:58:25.484 +00:00] [INF] [4] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "SkipMe.db" "0.1.16.0"
+[2026-06-22 17:58:25.484 +00:00] [INF] [4] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "TMDb" "10.11.11.0"
+[2026-06-22 17:58:25.484 +00:00] [INF] [4] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "Studio Images" "10.11.11.0"
+[2026-06-22 17:58:25.484 +00:00] [INF] [4] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "OMDb" "10.11.11.0"
+[2026-06-22 17:58:25.485 +00:00] [INF] [4] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "MusicBrainz" "10.11.11.0"
+[2026-06-22 17:58:25.485 +00:00] [INF] [4] Emby.Server.Implementations.Plugins.PluginManager: Loaded plugin: "AudioDB" "10.11.11.0"
+[2026-06-22 17:58:25.497 +00:00] [INF] [4] Jellyfin.Server.Migrations.JellyfinMigrationService: There are 0 migrations for stage AppInitialisation.
+[2026-06-22 17:58:25.503 +00:00] [INF] [4] Jellyfin.Plugin.GetAvatar.Services.AvatarService: AvatarService constructor called. Plugin.Instance is "initialized"
+[2026-06-22 17:58:25.503 +00:00] [INF] [4] Jellyfin.Plugin.GetAvatar.Services.AvatarService: Avatar directory path: "/config/plugins/configurations/GetAvatar/avatars"
+[2026-06-22 17:58:25.503 +00:00] [INF] [4] Jellyfin.Plugin.GetAvatar.Services.AvatarService: Successfully created avatar directory: "/config/plugins/configurations/GetAvatar/avatars"
+[2026-06-22 17:58:25.517 +00:00] [INF] [4] Main: Kestrel is listening on "0.0.0.0"
+[2026-06-22 17:58:25.522 +00:00] [INF] [4] Jellyfin.Plugin.GetAvatar.AvatarValidationService: GetAvatar validation service starting...
+[2026-06-22 17:58:30.540 +00:00] [INF] [4] Jellyfin.Plugin.GetAvatar.Services.AvatarService: No user avatars to validate
+[2026-06-22 17:58:30.540 +00:00] [INF] [4] Jellyfin.Plugin.GetAvatar.AvatarValidationService: Avatar validation completed. All avatars are valid.
+[2026-06-22 17:58:30.547 +00:00] [INF] [4] Jellyfin.Plugin.GetAvatar.Services.AvatarService: Cleaned up 0 orphaned profile images
+[2026-06-22 17:58:30.635 +00:00] [INF] [4] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for 'main.jellyfin.bundle.js' with ID 'c83d86bb-a1e0-4c35-a113-e2101cf4ee6b'
+[2026-06-22 17:58:30.871 +00:00] [WRN] [4] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware: The WebRootPath was not found: "/wwwroot". Static files may be unavailable.
+[2026-06-22 17:58:30.875 +00:00] [INF] [4] Emby.Server.Implementations.ApplicationHost: Running startup tasks
+[2026-06-22 17:58:30.876 +00:00] [INF] [22] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2026-06-22 17:58:30.886 +00:00] [INF] [4] Emby.Server.Implementations.ScheduledTasks.TaskManager: Daily trigger for "HSS Daily Translation Cache" set to fire at 2026-06-23 03:00:00.000 +00:00, which is 09:01:29.1132022 from now.
+[2026-06-22 17:58:30.887 +00:00] [INF] [4] Emby.Server.Implementations.ScheduledTasks.TaskManager: Daily trigger for "Home Sections Image Cache Cleanup" set to fire at 2026-06-23 03:00:00.000 +00:00, which is 09:01:29.1126736 from now.
+[2026-06-22 17:58:30.889 +00:00] [INF] [4] Emby.Server.Implementations.ScheduledTasks.TaskManager: Daily trigger for "Detect and Analyze Media Segments" set to fire at 2026-06-23 00:00:00.000 +00:00, which is 06:01:29.1101161 from now.
+[2026-06-22 17:58:30.891 +00:00] [INF] [4] Emby.Server.Implementations.ScheduledTasks.TaskManager: Daily trigger for "Build Tag Cache" set to fire at 2026-06-23 03:00:00.000 +00:00, which is 09:01:29.1085274 from now.
+[2026-06-22 17:58:30.892 +00:00] [INF] [4] Emby.Server.Implementations.ScheduledTasks.TaskManager: Daily trigger for "Sync Watchlist from Jellyfin to Seerr" set to fire at 2026-06-23 03:30:00.000 +00:00, which is 09:31:29.1076524 from now.
+[2026-06-22 17:58:30.893 +00:00] [INF] [4] Emby.Server.Implementations.ScheduledTasks.TaskManager: Daily trigger for "Sync Watchlist from Seerr to Jellyfin" set to fire at 2026-06-23 03:00:00.000 +00:00, which is 09:01:29.1067128 from now.
+[2026-06-22 17:58:30.894 +00:00] [INF] [4] Emby.Server.Implementations.ScheduledTasks.TaskManager: Daily trigger for "Jellyfin Tweaks Startup" set to fire at 2026-06-23 12:00:00.000 +00:00, which is 18:01:29.1055146 from now.
+[2026-06-22 17:58:30.898 +00:00] [INF] [4] Emby.Server.Implementations.ScheduledTasks.TaskManager: Daily trigger for "Generate Trickplay Images" set to fire at 2026-06-23 03:00:00.000 +00:00, which is 09:01:29.1016835 from now.
+[2026-06-22 17:58:30.898 +00:00] [INF] [4] Emby.Server.Implementations.ScheduledTasks.TaskManager: Daily trigger for "Extract Chapter Images" set to fire at 2026-06-23 02:00:00.000 +00:00, which is 08:01:29.1015308 from now.
+[2026-06-22 17:58:30.919 +00:00] [INF] [4] MediaBrowser.MediaEncoding.Encoder.MediaEncoder: Found ffmpeg version "7.1.4"
+[2026-06-22 17:58:30.943 +00:00] [INF] [4] MediaBrowser.MediaEncoding.Encoder.MediaEncoder: Available "decoders": ["libdav1d", "av1", "av1_cuvid", "av1_qsv", "h264", "h264_qsv", "h264_cuvid", "hevc", "hevc_qsv", "hevc_cuvid", "mpeg2video", "mpeg2_qsv", "mpeg2_cuvid", "mpeg4", "mpeg4_cuvid", "msmpeg4", "vc1_qsv", "vc1_cuvid", "vp8", "libvpx", "vp8_cuvid", "vp8_qsv", "vp9", "libvpx-vp9", "vp9_cuvid", "vp9_qsv", "aac", "ac3", "ac4", "dca", "flac", "mp3", "truehd"]
+[2026-06-22 17:58:30.964 +00:00] [INF] [4] MediaBrowser.MediaEncoding.Encoder.MediaEncoder: Available "encoders": ["libsvtav1", "av1_nvenc", "av1_qsv", "av1_amf", "av1_vaapi", "libx264", "h264_amf", "h264_nvenc", "h264_qsv", "h264_v4l2m2m", "h264_vaapi", "libx265", "hevc_amf", "hevc_nvenc", "hevc_qsv", "hevc_vaapi", "mjpeg_qsv", "mjpeg_vaapi", "aac", "libfdk_aac", "ac3", "alac", "dca", "flac", "libmp3lame", "libopus", "truehd", "libvorbis", "srt"]
+[2026-06-22 17:58:30.989 +00:00] [INF] [4] MediaBrowser.MediaEncoding.Encoder.MediaEncoder: Available filters: ["bwdif_cuda", "bwdif_opencl", "deinterlace_qsv", "deinterlace_vaapi", "flip_vulkan", "hwupload_cuda", "hwupload_vaapi", "libplacebo", "overlay_opencl", "overlay_qsv", "overlay_vaapi", "overlay_vulkan", "overlay_cuda", "procamp_vaapi", "scale_cuda", "scale_opencl", "scale_qsv", "scale_vaapi", "scale_vulkan", "tonemapx", "tonemap_cuda", "tonemap_opencl", "tonemap_vaapi", "transpose_cuda", "transpose_opencl", "transpose_vaapi", "transpose_vulkan", "vpp_qsv", "yadif_cuda", "yadif_opencl", "zscale", "alphasrc"]
+[2026-06-22 17:58:31.243 +00:00] [INF] [4] MediaBrowser.MediaEncoding.Encoder.MediaEncoder: Available hwaccel types: ["cuda", "vaapi", "qsv", "drm", "opencl", "vulkan"]
+[2026-06-22 17:58:32.864 +00:00] [INF] [4] MediaBrowser.MediaEncoding.Encoder.MediaEncoder: FFmpeg: "/usr/lib/jellyfin-ffmpeg/ffmpeg"
+[2026-06-22 17:58:32.864 +00:00] [INF] [4] Emby.Server.Implementations.ApplicationHost: ServerId: "de9d59cb023941918e05b8254995d015"
+[2026-06-22 17:58:32.864 +00:00] [INF] [4] Emby.Server.Implementations.ApplicationHost: Core startup complete
+[2026-06-22 17:58:32.864 +00:00] [INF] [4] Main: Startup complete 0:00:08.4701492
+[2026-06-22 17:58:33.891 +00:00] [INF] [4] Jellyfin.Plugin.CollectionSections.Services.StartupService: CollectionSections Startup. Starting cache process for playlists and collections for quicker data retrievable on request.
+[2026-06-22 17:58:33.894 +00:00] [INF] [57] Jellyfin.Plugin.JellyfinEnhanced: "[Clear Translation Cache] Translation cache clear signal set at 2026-06-22T17:58:33.8930000+00:00. All clients will clear their translation cache on next page load."
+[2026-06-22 17:58:33.894 +00:00] [INF] [57] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Refresh Translation Cache" Completed after 0 minute(s) and 0 seconds
+[2026-06-22 17:58:33.895 +00:00] [INF] [24] Jellyfin.Plugin.JellyfinEnhanced: "Jellyfin Enhanced Startup Task run successfully."
+[2026-06-22 17:58:33.952 +00:00] [INF] [18] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Clean Transcode Directory" Completed after 0 minute(s) and 0 seconds
+[2026-06-22 17:58:34.013 +00:00] [INF] [22] Jellyfin.Plugin.CustomTabs.CustomTabsPlugin: CustomTabs Startup. Registering file transformations.
+[2026-06-22 17:58:34.014 +00:00] [INF] [60] Namo.Plugin.InPlayerEpisodePreview.InPlayerEpisodePreviewPlugin: Register InPlayerEpisodePreview for FileTransformation plugin.
+[2026-06-22 17:58:34.014 +00:00] [INF] [60] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for 'index.html' with ID '73833d5f-0bcb-45dc-ab8b-7ce668f4345d'
+[2026-06-22 17:58:34.015 +00:00] [INF] [12] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Clean up collections and playlists" Completed after 0 minute(s) and 0 seconds
+[2026-06-22 17:58:34.015 +00:00] [INF] [60] Emby.Server.Implementations.ScheduledTasks.TaskManager: "InPlayerEpisodePreview Startup" Completed after 0 minute(s) and 0 seconds
+[2026-06-22 17:58:34.126 +00:00] [INF] [22] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for 'index.html' with ID 'dcaafb64-88de-4efa-b77b-ae0616291cbb'
+[2026-06-22 17:58:34.127 +00:00] [INF] [22] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for 'home-html\..*\.chunk\.js' with ID '403e6374-7433-4137-b24f-2be01a14a90f'
+[2026-06-22 17:58:34.127 +00:00] [INF] [22] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Custom Tabs Startup" Completed after 0 minute(s) and 0 seconds
+[2026-06-22 17:58:34.185 +00:00] [INF] [4] Jellyfin.Plugin.CollectionSections.Services.StartupService: Caching data for user senjo
+[2026-06-22 17:58:34.186 +00:00] [INF] [24] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for 'index.html' with ID 'f69e946a-4b3c-4e9a-8f0a-8d7c1b2c4d9b'
+[2026-06-22 17:58:34.186 +00:00] [INF] [24] Jellyfin.Plugin.JellyfinEnhanced: "Successfully registered Jellyfin Enhanced Script Injection with File Transformation Plugin."
+[2026-06-22 17:58:34.190 +00:00] [INF] [18] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for 'index.html' with ID 'dfee3828-01df-49df-85b1-5c2b75e5ea1a'
+[2026-06-22 17:58:34.190 +00:00] [INF] [18] Jellyfin.Plugin.JellyTweaks.Services.StartupService: Successfully registered Jellyfin Tweaks script injection with the File Transformation plugin.
+[2026-06-22 17:58:34.190 +00:00] [INF] [46] Jellyfin.Plugin.MediaBar.MediaBarPlugin: MediaBar Startup. Registering file transformations.
+[2026-06-22 17:58:34.191 +00:00] [INF] [18] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Jellyfin Tweaks Startup" Completed after 0 minute(s) and 0 seconds
+[2026-06-22 17:58:34.246 +00:00] [INF] [46] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for 'index.html' with ID '0dfac9d7-d898-4944-900b-1c1837707279'
+[2026-06-22 17:58:34.247 +00:00] [INF] [46] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for 'avatars/list.txt' with ID '8d374d6b-3c5b-464a-a2a2-96e92fa81345'
+[2026-06-22 17:58:34.247 +00:00] [INF] [46] Emby.Server.Implementations.ScheduledTasks.TaskManager: "MediaBar Startup" Completed after 0 minute(s) and 0 seconds
+[2026-06-22 17:58:34.301 +00:00] [INF] [24] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for '.*icon-transparent.*\.png$' with ID 'c207f6d2-67a7-4a63-9c50-7f7e2c6f2b0a'
+[2026-06-22 17:58:34.301 +00:00] [INF] [24] Jellyfin.Plugin.JellyfinEnhanced: "Registered asset replacement for pattern '.*icon-transparent.*\.png$' with ID c207f6d2-67a7-4a63-9c50-7f7e2c6f2b0a."
+[2026-06-22 17:58:34.302 +00:00] [INF] [24] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for '.*banner-light.*\.png$' with ID '6f4b2e4b-6273-4a2d-b1ea-42c0d8f90c01'
+[2026-06-22 17:58:34.302 +00:00] [INF] [24] Jellyfin.Plugin.JellyfinEnhanced: "Registered asset replacement for pattern '.*banner-light.*\.png$' with ID 6f4b2e4b-6273-4a2d-b1ea-42c0d8f90c01."
+[2026-06-22 17:58:34.302 +00:00] [INF] [24] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for '.*banner-dark.*\.png$' with ID 'a1aa3c3d-5e9f-4b45-bda0-43be64dae124'
+[2026-06-22 17:58:34.302 +00:00] [INF] [24] Jellyfin.Plugin.JellyfinEnhanced: "Registered asset replacement for pattern '.*banner-dark.*\.png$' with ID a1aa3c3d-5e9f-4b45-bda0-43be64dae124."
+[2026-06-22 17:58:34.302 +00:00] [INF] [24] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for '.*favicon.*\.ico$' with ID 'd5b8f4c2-9a1e-4f7b-8c3d-7e2a5b9c1d4f'
+[2026-06-22 17:58:34.302 +00:00] [INF] [24] Jellyfin.Plugin.JellyfinEnhanced: "Registered asset replacement for pattern '.*favicon.*\.ico$' with ID d5b8f4c2-9a1e-4f7b-8c3d-7e2a5b9c1d4f."
+[2026-06-22 17:58:34.302 +00:00] [INF] [24] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for '.*touchicon\.f5bbb798cb2c65908633\.png$' with ID 'a8f3b2b3-7c9d-4c0f-9f2a-1c2d3e4f5a67'
+[2026-06-22 17:58:34.302 +00:00] [INF] [24] Jellyfin.Plugin.JellyfinEnhanced: "Registered asset replacement for pattern '.*touchicon\.f5bbb798cb2c65908633\.png$' with ID a8f3b2b3-7c9d-4c0f-9f2a-1c2d3e4f5a67."
+[2026-06-22 17:58:34.302 +00:00] [INF] [24] Jellyfin.Plugin.JellyfinEnhanced: "Registered Jellyfin Enhanced Custom Branding with File Transformation Plugin."
+[2026-06-22 17:58:34.303 +00:00] [INF] [24] Jellyfin.Plugin.JellyfinEnhanced: "[Auto-Season-Request] Auto-request monitoring is disabled in configuration - not subscribing to playback events"
+[2026-06-22 17:58:34.304 +00:00] [INF] [24] Jellyfin.Plugin.JellyfinEnhanced: "[Auto-Movie-Request] Auto-Movie-Request monitoring is disabled in configuration - not subscribing to playback events"
+[2026-06-22 17:58:34.305 +00:00] [INF] [24] Jellyfin.Plugin.JellyfinEnhanced: "[Watchlist] Watchlist monitoring is disabled in configuration - not subscribing to library events"
+[2026-06-22 17:58:34.305 +00:00] [INF] [24] Jellyfin.Plugin.JellyfinEnhanced: "[SeerrScan] Subscribed to library ItemAdded events"
+[2026-06-22 17:58:34.309 +00:00] [INF] [57] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for 'index.html' with ID '9340b171-0ae4-4d13-9970-9c4c4feba227'
+[2026-06-22 17:58:34.309 +00:00] [INF] [24] Jellyfin.Plugin.JellyfinEnhanced: "[TagCache] No cache file found, starting empty"
+[2026-06-22 17:58:34.309 +00:00] [INF] [57] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for 'userpluginsettings.html' with ID 'a837996a-2f73-4ad2-9467-e0410222d36f'
+[2026-06-22 17:58:34.309 +00:00] [INF] [57] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for 'user-plugin.undefined.chunk.js' with ID '345a80b2-2ac2-42f5-834c-809947778a64'
+[2026-06-22 17:58:34.309 +00:00] [INF] [57] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for 'user-plugin-index-html.undefined.chunk.js' with ID '47a40f72-1af9-47b9-a2eb-e073317be4b0'
+[2026-06-22 17:58:34.309 +00:00] [INF] [57] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for 'main.jellyfin.bundle.js' with ID '898bd8c0-70fa-4f63-a4e8-bf16de51dfe4'
+[2026-06-22 17:58:34.309 +00:00] [INF] [57] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for 'main.jellyfin.bundle.js' with ID '6e4bced9-d332-4b95-93f3-b82f088f56ab'
+[2026-06-22 17:58:34.309 +00:00] [INF] [57] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for 'runtime.bundle.js' with ID 'a3530fb2-6d2f-4894-8ca7-691c4e98d1ed'
+[2026-06-22 17:58:34.309 +00:00] [INF] [57] Emby.Server.Implementations.ScheduledTasks.TaskManager: "PluginPages Startup" Completed after 0 minute(s) and 0 seconds
+[2026-06-22 17:58:34.367 +00:00] [INF] [24] Jellyfin.Plugin.JellyfinEnhanced: "[TagCacheMonitor] Subscribed to ItemAdded, ItemUpdated, and ItemRemoved events"
+[2026-06-22 17:58:34.367 +00:00] [INF] [24] Jellyfin.Plugin.JellyfinEnhanced: "[TagCache] No cache on disk, building initial cache..."
+[2026-06-22 17:58:34.373 +00:00] [INF] [24] Jellyfin.Plugin.JellyfinEnhanced: "[TagCache] Starting full cache build..."
+[2026-06-22 17:58:34.395 +00:00] [INF] [41] Jellyfin.Plugin.HomeScreenSections.HomeScreenSectionsPlugin: Found loadSections in `56213.a6cde3c8ba80d7030952.chunk.js` registering transformation for it with ID '57c31bef-ff73-489f-b7fc-17342af0b84e'
+[2026-06-22 17:58:34.418 +00:00] [INF] [4] Jellyfin.Plugin.CollectionSections.Services.StartupService: Caching data for user senjo finished
+[2026-06-22 17:58:34.418 +00:00] [INF] [4] Jellyfin.Plugin.CollectionSections.Services.StartupService: Caching finished
+[2026-06-22 17:58:34.442 +00:00] [INF] [4] Emby.Server.Implementations.ScheduledTasks.TaskManager: "CollectionSections Startup" Completed after 0 minute(s) and 0 seconds
+[2026-06-22 17:58:34.537 +00:00] [INF] [24] Jellyfin.Plugin.JellyfinEnhanced: "[TagCache] Found 149 taggable items"
+[2026-06-22 17:58:34.574 +00:00] [INF] [41] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for 'index.html' with ID 'e531b5a0-5493-42b0-b632-619e2d06db5c'
+[2026-06-22 17:58:34.574 +00:00] [INF] [41] Jellyfin.Plugin.FileTransformation.FileTransformationPlugin: Received transformation registration for '56213\.[^.]+\.chunk\.js' with ID '57c31bef-ff73-489f-b7fc-17342af0b84e'
+[2026-06-22 17:58:34.574 +00:00] [INF] [41] Emby.Server.Implementations.ScheduledTasks.TaskManager: "HomeScreenSections Startup" Completed after 0 minute(s) and 0 seconds
+[2026-06-22 17:58:34.771 +00:00] [INF] [24] Jellyfin.Plugin.JellyfinEnhanced: "[TagCache] Full cache build complete: 149 entries in 0.4s"
+[2026-06-22 17:58:34.785 +00:00] [INF] [24] Jellyfin.Plugin.JellyfinEnhanced: "[TagCache] Saved 149 entries to disk"
+[2026-06-22 17:58:34.785 +00:00] [INF] [24] Jellyfin.Plugin.JellyfinEnhanced: "Jellyfin Enhanced Startup Task completed successfully."
+[2026-06-22 17:58:34.786 +00:00] [INF] [24] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Jellyfin Enhanced Startup" Completed after 0 minute(s) and 0 seconds
+[2026-06-22 17:58:41.322 +00:00] [INF] [24] Emby.Server.Implementations.ScheduledTasks.TaskManager: "HSS Daily Translation Cache" Completed after 0 minute(s) and 7 seconds
+[2026-06-22 17:58:41.999 +00:00] [INF] [24] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Update Plugins" Completed after 0 minute(s) and 7 seconds
+[2026-06-22 18:08:23.268 +00:00] [INF] [20] Emby.Server.Implementations.HttpServer.WebSocketManager: WS "172.21.0.1" request
+[2026-06-22 18:58:30.898 +00:00] [INF] [84] Jellyfin.Plugin.JellyfinEnhanced: "[Jellyseerr User Import] Auto-import is disabled in plugin configuration."
+[2026-06-22 18:58:30.898 +00:00] [INF] [84] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Import Jellyfin Users to Seerr" Completed after 0 minute(s) and 0 seconds
+[2026-06-22 18:58:31.007 +00:00] [INF] [83] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Download missing subtitles" Completed after 0 minute(s) and 0 seconds
+[2026-06-22 18:58:31.007 +00:00] [INF] [86] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Clean Log Directory" Completed after 0 minute(s) and 0 seconds
+[2026-06-22 18:58:31.054 +00:00] [INF] [80] Emby.Server.Implementations.ScheduledTasks.Tasks.OptimizeDatabaseTask: Optimizing and vacuuming jellyfin.db...
+[2026-06-22 18:58:31.055 +00:00] [INF] [84] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Clean Cache Directory" Completed after 0 minute(s) and 0 seconds
+[2026-06-22 18:58:31.145 +00:00] [INF] [80] Jellyfin.Database.Providers.Sqlite.SqliteDatabaseProvider: jellyfin.db optimized successfully!
+[2026-06-22 18:58:31.145 +00:00] [INF] [80] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Optimize database" Completed after 0 minute(s) and 0 seconds
+[2026-06-22 18:58:31.205 +00:00] [INF] [77] Emby.Server.Implementations.ScheduledTasks.TaskManager: "TasksRefreshChannels" Completed after 0 minute(s) and 0 seconds
+[2026-06-22 18:58:31.257 +00:00] [INF] [79] Emby.Server.Implementations.Library.LibraryManager: People validation complete
+[2026-06-22 18:58:31.262 +00:00] [WRN] [79] Microsoft.EntityFrameworkCore.Query: The query uses a row limiting operator ('Skip'/'Take') without an 'OrderBy' operator. This may lead to unpredictable results. If the 'Distinct' operator is used after 'OrderBy', then make sure to use the 'OrderBy' operator after 'Distinct' as the ordering would otherwise get erased.
+[2026-06-22 18:58:31.264 +00:00] [INF] [48] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Download missing lyrics" Completed after 0 minute(s) and 0 seconds
+[2026-06-22 18:58:31.319 +00:00] [INF] [79] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Refresh People" Completed after 0 minute(s) and 0 seconds
+[2026-06-22 18:58:31.392 +00:00] [INF] [82] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Audio Normalization" Completed after 0 minute(s) and 0 seconds
+[2026-06-22 18:58:31.741 +00:00] [INF] [81] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Media Segment Scan" Completed after 0 minute(s) and 0 seconds
+[2026-06-22 18:58:34.118 +00:00] [INF] [81] Jellyfin.LiveTv.Guide.GuideManager: Refreshing guide with 7 days of guide data
+[2026-06-22 18:58:34.125 +00:00] [INF] [81] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Refresh Guide" Completed after 0 minute(s) and 3 seconds
+[2026-06-22 19:58:35.008 +00:00] [INF] [137] Jellyfin.LiveTv.Guide.GuideManager: Refreshing guide with 7 days of guide data
+[2026-06-22 19:58:35.010 +00:00] [INF] [137] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Refresh Guide" Completed after 0 minute(s) and 3 seconds
+[2026-06-22 20:16:34.168 +00:00] [INF] [87] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2026-06-22 20:16:34.348 +00:00] [WRN] [12] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/playlists" is inaccessible or empty, skipping
+[2026-06-22 20:16:34.441 +00:00] [INF] [87] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2026-06-22 20:16:34.460 +00:00] [WRN] [60] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/playlists" is inaccessible or empty, skipping
+[2026-06-22 20:16:34.468 +00:00] [WRN] [12] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/playlists" is inaccessible or empty, skipping
+[2026-06-22 20:16:34.486 +00:00] [INF] [60] Emby.Server.Implementations.Library.LibraryManager: Removing item, Type: "Folder", Name: "The mentalist", Path: "/media/The mentalist", Id: 42e50df5-1db5-0bdd-076b-7dd20ddc2969
+[2026-06-22 20:16:44.646 +00:00] [INF] [87] MediaBrowser.Providers.TV.SeriesMetadataService: Creating Season "Season Unknown" entry for "The Mentalist"
+[2026-06-22 20:22:41.471 +00:00] [INF] [24] Emby.Server.Implementations.HttpServer.WebSocketManager: WS "172.21.0.1" closed
+[2026-06-22 20:22:43.891 +00:00] [INF] [18] Emby.Server.Implementations.HttpServer.WebSocketManager: WS "172.21.0.1" request
+[2026-06-22 20:22:44.384 +00:00] [INF] [25] Jellyfin.Plugin.JellyfinEnhanced: "Seeded default hidden-content.json for new user senjo (bd284e0a30b3483cb24d84ffeee0e89a) from plugin configuration."
+[2026-06-22 20:22:44.405 +00:00] [INF] [59] Jellyfin.Plugin.JellyfinEnhanced: "Saved default settings.json for new user senjo (bd284e0a30b3483cb24d84ffeee0e89a) from plugin configuration."
+[2026-06-22 20:30:38.233 +00:00] [INF] [4] Emby.Server.Implementations.Session.SessionManager: Sending shutdown notifications
+[2026-06-22 20:30:38.234 +00:00] [INF] [30] Emby.Server.Implementations.HttpServer.WebSocketManager: WS "172.21.0.1" closed
+[2026-06-22 20:30:38.241 +00:00] [INF] [30] Jellyfin.Plugin.GetAvatar.AvatarValidationService: GetAvatar validation service stopping...
+[2026-06-22 20:30:38.241 +00:00] [INF] [30] Main: Running query planner optimizations in the database... This might take a while
+[2026-06-22 20:30:38.269 +00:00] [INF] [22] Jellyfin.Plugin.JellyfinEnhanced: "[TagCache] Saved 307 entries to disk"
+[2026-06-22 20:30:38.269 +00:00] [INF] [22] Jellyfin.Plugin.JellyfinEnhanced: "[Watchlist] Unsubscribing from library events"
+[2026-06-22 20:30:38.270 +00:00] [INF] [22] Jellyfin.Plugin.JellyfinEnhanced: "[Auto-Movie-Request] Unsubscribing from playback events"
+[2026-06-22 20:30:38.270 +00:00] [INF] [22] Jellyfin.Plugin.JellyfinEnhanced: "[Auto-Season-Request] Unsubscribing from playback events"
+[2026-06-22 20:30:38.479 +00:00] [WRN] [59] Emby.Server.Implementations.Library.LibraryManager: Cannot fetch image from "https://image.tmdb.org/t/p/original/wwIE675aMKv9ifBZXo2FDCClQy8.jpg"
+System.ObjectDisposedException: Cannot access a disposed object.
+Object name: 'Microsoft.Extensions.Caching.Memory.MemoryCache'.
+   at Microsoft.Extensions.Caching.Memory.MemoryCache.<CheckDisposed>g__Throw|44_0()
+   at Microsoft.Extensions.Caching.Memory.CacheExtensions.Set[TItem](IMemoryCache cache, Object key, TItem value, TimeSpan absoluteExpirationRelativeToNow)
+   at MediaBrowser.Providers.Manager.ProviderManager.SaveImage(BaseItem item, String url, ImageType type, Nullable`1 imageIndex, CancellationToken cancellationToken)
+   at MediaBrowser.Providers.Manager.ProviderManager.SaveImage(BaseItem item, String url, ImageType type, Nullable`1 imageIndex, CancellationToken cancellationToken)
+   at Emby.Server.Implementations.Library.LibraryManager.ConvertImageToLocal(BaseItem item, ItemImageInfo image, Int32 imageIndex, Boolean removeOnFailure)
+   at Emby.Server.Implementations.Library.LibraryManager.UpdateImagesAsync(BaseItem item, Boolean forceUpdate)
+[2026-06-22 20:30:38.502 +00:00] [WRN] [59] Emby.Server.Implementations.Library.LibraryManager: Cannot fetch image from "https://image.tmdb.org/t/p/original/elWUnNAykhffzMzoiW2qdyl8TU.jpg"
+System.ObjectDisposedException: Cannot access a disposed object.
+Object name: 'Microsoft.Extensions.Caching.Memory.MemoryCache'.
+   at Microsoft.Extensions.Caching.Memory.MemoryCache.<CheckDisposed>g__Throw|44_0()
+   at Microsoft.Extensions.Caching.Memory.MemoryCache.TryGetValue(Object key, Object& result)
+   at MediaBrowser.Providers.Manager.ProviderManager.SaveImage(BaseItem item, String url, ImageType type, Nullable`1 imageIndex, CancellationToken cancellationToken)
+   at Emby.Server.Implementations.Library.LibraryManager.ConvertImageToLocal(BaseItem item, ItemImageInfo image, Int32 imageIndex, Boolean removeOnFailure)
+   at Emby.Server.Implementations.Library.LibraryManager.UpdateImagesAsync(BaseItem item, Boolean forceUpdate)
+[2026-06-22 20:30:38.508 +00:00] [WRN] [59] Emby.Server.Implementations.Library.LibraryManager: Cannot fetch image from "https://image.tmdb.org/t/p/original/dTgLchpZE68noJYkgKa43QijGnL.jpg"
+System.ObjectDisposedException: Cannot access a disposed object.
+Object name: 'Microsoft.Extensions.Caching.Memory.MemoryCache'.
+   at Microsoft.Extensions.Caching.Memory.MemoryCache.<CheckDisposed>g__Throw|44_0()
+   at Microsoft.Extensions.Caching.Memory.MemoryCache.TryGetValue(Object key, Object& result)
+   at MediaBrowser.Providers.Manager.ProviderManager.SaveImage(BaseItem item, String url, ImageType type, Nullable`1 imageIndex, CancellationToken cancellationToken)
+   at Emby.Server.Implementations.Library.LibraryManager.ConvertImageToLocal(BaseItem item, ItemImageInfo image, Int32 imageIndex, Boolean removeOnFailure)
+   at Emby.Server.Implementations.Library.LibraryManager.UpdateImagesAsync(BaseItem item, Boolean forceUpdate)
+[2026-06-22 20:30:38.515 +00:00] [WRN] [59] Emby.Server.Implementations.Library.LibraryManager: Cannot fetch image from "https://image.tmdb.org/t/p/original/fN9lMCUJOHHTESR5h7XGwefj0w8.jpg"
+System.ObjectDisposedException: Cannot access a disposed object.
+Object name: 'Microsoft.Extensions.Caching.Memory.MemoryCache'.
+   at Microsoft.Extensions.Caching.Memory.MemoryCache.<CheckDisposed>g__Throw|44_0()
+   at Microsoft.Extensions.Caching.Memory.MemoryCache.TryGetValue(Object key, Object& result)
+   at MediaBrowser.Providers.Manager.ProviderManager.SaveImage(BaseItem item, String url, ImageType type, Nullable`1 imageIndex, CancellationToken cancellationToken)
+   at Emby.Server.Implementations.Library.LibraryManager.ConvertImageToLocal(BaseItem item, ItemImageInfo image, Int32 imageIndex, Boolean removeOnFailure)
+   at Emby.Server.Implementations.Library.LibraryManager.UpdateImagesAsync(BaseItem item, Boolean forceUpdate)
+[2026-06-22 20:30:38.523 +00:00] [WRN] [59] Emby.Server.Implementations.Library.LibraryManager: Cannot fetch image from "https://image.tmdb.org/t/p/original/jNRa5dAd2gd02K57so6tig4tfX3.jpg"
+System.ObjectDisposedException: Cannot access a disposed object.
+Object name: 'Microsoft.Extensions.Caching.Memory.MemoryCache'.
+   at Microsoft.Extensions.Caching.Memory.MemoryCache.<CheckDisposed>g__Throw|44_0()
+   at Microsoft.Extensions.Caching.Memory.MemoryCache.TryGetValue(Object key, Object& result)
+   at MediaBrowser.Providers.Manager.ProviderManager.SaveImage(BaseItem item, String url, ImageType type, Nullable`1 imageIndex, CancellationToken cancellationToken)
+   at Emby.Server.Implementations.Library.LibraryManager.ConvertImageToLocal(BaseItem item, ItemImageInfo image, Int32 imageIndex, Boolean removeOnFailure)
+   at Emby.Server.Implementations.Library.LibraryManager.UpdateImagesAsync(BaseItem item, Boolean forceUpdate)
+[2026-06-22 20:30:38.586 +00:00] [ERR] [57] MediaBrowser.Providers.TV.EpisodeMetadataService: Error in "TheMovieDb"
+System.ObjectDisposedException: Cannot access a disposed object.
+Object name: 'Microsoft.Extensions.Caching.Memory.MemoryCache'.
+   at Microsoft.Extensions.Caching.Memory.MemoryCache.<CheckDisposed>g__Throw|44_0()
+   at Microsoft.Extensions.Caching.Memory.MemoryCache.TryGetValue(Object key, Object& result)
+   at MediaBrowser.Providers.Plugins.Tmdb.TmdbClientManager.GetEpisodeAsync(Int32 tvShowId, Int32 seasonNumber, Int32 episodeNumber, String displayOrder, String language, String imageLanguages, String countryCode, CancellationToken cancellationToken)
+   at MediaBrowser.Providers.Plugins.Tmdb.TV.TmdbEpisodeProvider.GetMetadata(EpisodeInfo info, CancellationToken cancellationToken)
+   at MediaBrowser.Providers.Manager.MetadataService`2.ExecuteRemoteProviders(MetadataResult`1 temp, String logName, Boolean replaceData, TIdType id, IEnumerable`1 providers, CancellationToken cancellationToken)
+[2026-06-22 20:30:38.588 +00:00] [ERR] [59] MediaBrowser.Providers.Manager.ProviderManager: "TmdbEpisodeImageProvider" failed in GetImageInfos for type "Episode" at "/media/The mentalist/The Mentalist 2008 Season 1 Complete 720p AMZN WEBRip x264 [i_c]/The Mentalist S01E22 Blood Brothers.mkv"
+System.ObjectDisposedException: Cannot access a disposed object.
+Object name: 'Microsoft.Extensions.Caching.Memory.MemoryCache'.
+   at Microsoft.Extensions.Caching.Memory.MemoryCache.<CheckDisposed>g__Throw|44_0()
+   at Microsoft.Extensions.Caching.Memory.MemoryCache.TryGetValue(Object key, Object& result)
+   at MediaBrowser.Providers.Plugins.Tmdb.TmdbClientManager.GetEpisodeAsync(Int32 tvShowId, Int32 seasonNumber, Int32 episodeNumber, String displayOrder, String language, String imageLanguages, String countryCode, CancellationToken cancellationToken)
+   at MediaBrowser.Providers.Plugins.Tmdb.TV.TmdbEpisodeImageProvider.GetImages(BaseItem item, CancellationToken cancellationToken)
+   at MediaBrowser.Providers.Manager.ProviderManager.GetImages(BaseItem item, IRemoteImageProvider provider, String preferredLanguage, Boolean includeAllLanguages, CancellationToken cancellationToken, Nullable`1 type)
+[2026-06-22 20:30:39.477 +00:00] [ERR] [22] MediaBrowser.Providers.TV.EpisodeMetadataService: Error in "TheMovieDb"
+System.ObjectDisposedException: Cannot access a disposed object.
+Object name: 'Microsoft.Extensions.Caching.Memory.MemoryCache'.
+   at Microsoft.Extensions.Caching.Memory.MemoryCache.<CheckDisposed>g__Throw|44_0()
+   at Microsoft.Extensions.Caching.Memory.MemoryCache.TryGetValue(Object key, Object& result)
+   at MediaBrowser.Providers.Plugins.Tmdb.TmdbClientManager.GetEpisodeAsync(Int32 tvShowId, Int32 seasonNumber, Int32 episodeNumber, String displayOrder, String language, String imageLanguages, String countryCode, CancellationToken cancellationToken)
+   at MediaBrowser.Providers.Plugins.Tmdb.TV.TmdbEpisodeProvider.GetMetadata(EpisodeInfo info, CancellationToken cancellationToken)
+   at MediaBrowser.Providers.Manager.MetadataService`2.ExecuteRemoteProviders(MetadataResult`1 temp, String logName, Boolean replaceData, TIdType id, IEnumerable`1 providers, CancellationToken cancellationToken)
+[2026-06-22 20:30:39.479 +00:00] [ERR] [22] MediaBrowser.Providers.Manager.ProviderManager: "TmdbEpisodeImageProvider" failed in GetImageInfos for type "Episode" at "/media/The mentalist/The Mentalist 2008 Season 1 Complete 720p AMZN WEBRip x264 [i_c]/The Mentalist S01E23 Red John's Footsteps.mkv"
+System.ObjectDisposedException: Cannot access a disposed object.
+Object name: 'Microsoft.Extensions.Caching.Memory.MemoryCache'.
+   at Microsoft.Extensions.Caching.Memory.MemoryCache.<CheckDisposed>g__Throw|44_0()
+   at Microsoft.Extensions.Caching.Memory.MemoryCache.TryGetValue(Object key, Object& result)
+   at MediaBrowser.Providers.Plugins.Tmdb.TmdbClientManager.GetEpisodeAsync(Int32 tvShowId, Int32 seasonNumber, Int32 episodeNumber, String displayOrder, String language, String imageLanguages, String countryCode, CancellationToken cancellationToken)
+   at MediaBrowser.Providers.Plugins.Tmdb.TV.TmdbEpisodeImageProvider.GetImages(BaseItem item, CancellationToken cancellationToken)
+   at MediaBrowser.Providers.Manager.ProviderManager.GetImages(BaseItem item, IRemoteImageProvider provider, String preferredLanguage, Boolean includeAllLanguages, CancellationToken cancellationToken, Nullable`1 type)
+[2026-06-22 20:30:39.479 +00:00] [ERR] [22] MediaBrowser.Providers.Manager.ProviderManager: "OmdbImageProvider" failed in GetImageInfos for type "Episode" at "/media/The mentalist/The Mentalist 2008 Season 1 Complete 720p AMZN WEBRip x264 [i_c]/The Mentalist S01E23 Red John's Footsteps.mkv"
+System.ObjectDisposedException: Cannot access a disposed object.
+Object name: 'IServiceProvider'.
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.ThrowHelper.ThrowObjectDisposedException()
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider.CreateScope()
+   at Microsoft.Extensions.Http.DefaultHttpClientFactory.CreateHandlerEntry(String name)
+   at System.Lazy`1.ViaFactory(LazyThreadSafetyMode mode)
+   at System.Lazy`1.ExecutionAndPublication(LazyHelper executionAndPublication, Boolean useDefaultConstructor)
+   at System.Lazy`1.CreateValue()
+   at Microsoft.Extensions.Http.DefaultHttpClientFactory.CreateClient(String name)
+   at MediaBrowser.Providers.Plugins.Omdb.OmdbProvider.EnsureItemInfo(String imdbId, CancellationToken cancellationToken)
+   at MediaBrowser.Providers.Plugins.Omdb.OmdbProvider.GetRootObject(String imdbId, CancellationToken cancellationToken)
+   at MediaBrowser.Providers.Plugins.Omdb.OmdbImageProvider.GetImages(BaseItem item, CancellationToken cancellationToken)
+   at MediaBrowser.Providers.Manager.ProviderManager.GetImages(BaseItem item, IRemoteImageProvider provider, String preferredLanguage, Boolean includeAllLanguages, CancellationToken cancellationToken, Nullable`1 type)
+[2026-06-22 20:30:39.761 +00:00] [INF] [59] MediaBrowser.Providers.TV.SeriesMetadataService: Removing virtual season null in series "The Mentalist"
+[2026-06-22 20:30:39.762 +00:00] [INF] [59] Emby.Server.Implementations.Library.LibraryManager: Removing item, Type: "Season", Name: "Season Unknown", Path: "", Id: 38432947-4cbe-02ea-a0cc-e7f77e472e1c
+[2026-06-22 20:30:39.834 +00:00] [INF] [59] MediaBrowser.Providers.TV.SeriesMetadataService: Creating Season "Season 6" entry for "The Mentalist"
+[2026-06-22 20:30:39.879 +00:00] [ERR] [59] MediaBrowser.Providers.TV.SeasonMetadataService: Error in "TheMovieDb"
+System.ObjectDisposedException: Cannot access a disposed object.
+Object name: 'Microsoft.Extensions.Caching.Memory.MemoryCache'.
+   at Microsoft.Extensions.Caching.Memory.MemoryCache.<CheckDisposed>g__Throw|44_0()
+   at Microsoft.Extensions.Caching.Memory.CacheExtensions.TryGetValue[TItem](IMemoryCache cache, Object key, TItem& value)
+   at MediaBrowser.Providers.Plugins.Tmdb.TmdbClientManager.GetSeasonAsync(Int32 tvShowId, Int32 seasonNumber, String language, String imageLanguages, String countryCode, CancellationToken cancellationToken)
+   at MediaBrowser.Providers.Plugins.Tmdb.TV.TmdbSeasonProvider.GetMetadata(SeasonInfo info, CancellationToken cancellationToken)
+   at MediaBrowser.Providers.Manager.MetadataService`2.ExecuteRemoteProviders(MetadataResult`1 temp, String logName, Boolean replaceData, TIdType id, IEnumerable`1 providers, CancellationToken cancellationToken)
+[2026-06-22 20:30:39.879 +00:00] [ERR] [59] MediaBrowser.Providers.Manager.ProviderManager: "TmdbSeasonImageProvider" failed in GetImageInfos for type "Season" at null
+System.ObjectDisposedException: Cannot access a disposed object.
+Object name: 'Microsoft.Extensions.Caching.Memory.MemoryCache'.
+   at Microsoft.Extensions.Caching.Memory.MemoryCache.<CheckDisposed>g__Throw|44_0()
+   at Microsoft.Extensions.Caching.Memory.CacheExtensions.TryGetValue[TItem](IMemoryCache cache, Object key, TItem& value)
+   at MediaBrowser.Providers.Plugins.Tmdb.TmdbClientManager.GetSeasonAsync(Int32 tvShowId, Int32 seasonNumber, String language, String imageLanguages, String countryCode, CancellationToken cancellationToken)
+   at MediaBrowser.Providers.Plugins.Tmdb.TV.TmdbSeasonImageProvider.GetImages(BaseItem item, CancellationToken cancellationToken)
+   at MediaBrowser.Providers.Manager.ProviderManager.GetImages(BaseItem item, IRemoteImageProvider provider, String preferredLanguage, Boolean includeAllLanguages, CancellationToken cancellationToken, Nullable`1 type)
+[2026-06-22 20:30:39.882 +00:00] [INF] [59] MediaBrowser.Providers.TV.SeriesMetadataService: Creating Season "Season 3" entry for "The Mentalist"
+[2026-06-22 20:30:39.915 +00:00] [ERR] [59] MediaBrowser.Providers.TV.SeasonMetadataService: Error in "TheMovieDb"
+System.ObjectDisposedException: Cannot access a disposed object.
+Object name: 'Microsoft.Extensions.Caching.Memory.MemoryCache'.
+   at Microsoft.Extensions.Caching.Memory.MemoryCache.<CheckDisposed>g__Throw|44_0()
+   at Microsoft.Extensions.Caching.Memory.CacheExtensions.TryGetValue[TItem](IMemoryCache cache, Object key, TItem& value)
+   at MediaBrowser.Providers.Plugins.Tmdb.TmdbClientManager.GetSeasonAsync(Int32 tvShowId, Int32 seasonNumber, String language, String imageLanguages, String countryCode, CancellationToken cancellationToken)
+   at MediaBrowser.Providers.Plugins.Tmdb.TV.TmdbSeasonProvider.GetMetadata(SeasonInfo info, CancellationToken cancellationToken)
+   at MediaBrowser.Providers.Manager.MetadataService`2.ExecuteRemoteProviders(MetadataResult`1 temp, String logName, Boolean replaceData, TIdType id, IEnumerable`1 providers, CancellationToken cancellationToken)
+[2026-06-22 20:30:39.915 +00:00] [ERR] [59] MediaBrowser.Providers.Manager.ProviderManager: "TmdbSeasonImageProvider" failed in GetImageInfos for type "Season" at null
+System.ObjectDisposedException: Cannot access a disposed object.
+Object name: 'Microsoft.Extensions.Caching.Memory.MemoryCache'.
+   at Microsoft.Extensions.Caching.Memory.MemoryCache.<CheckDisposed>g__Throw|44_0()
+   at Microsoft.Extensions.Caching.Memory.CacheExtensions.TryGetValue[TItem](IMemoryCache cache, Object key, TItem& value)
+   at MediaBrowser.Providers.Plugins.Tmdb.TmdbClientManager.GetSeasonAsync(Int32 tvShowId, Int32 seasonNumber, String language, String imageLanguages, String countryCode, CancellationToken cancellationToken)
+   at MediaBrowser.Providers.Plugins.Tmdb.TV.TmdbSeasonImageProvider.GetImages(BaseItem item, CancellationToken cancellationToken)
+   at MediaBrowser.Providers.Manager.ProviderManager.GetImages(BaseItem item, IRemoteImageProvider provider, String preferredLanguage, Boolean includeAllLanguages, CancellationToken cancellationToken, Nullable`1 type)
+[2026-06-22 20:30:39.918 +00:00] [INF] [59] MediaBrowser.Providers.TV.SeriesMetadataService: Creating Season "Season 4" entry for "The Mentalist"
+[2026-06-22 20:30:39.954 +00:00] [ERR] [59] MediaBrowser.Providers.TV.SeasonMetadataService: Error in "TheMovieDb"
+System.ObjectDisposedException: Cannot access a disposed object.
+Object name: 'Microsoft.Extensions.Caching.Memory.MemoryCache'.
+   at Microsoft.Extensions.Caching.Memory.MemoryCache.<CheckDisposed>g__Throw|44_0()
+   at Microsoft.Extensions.Caching.Memory.CacheExtensions.TryGetValue[TItem](IMemoryCache cache, Object key, TItem& value)
+   at MediaBrowser.Providers.Plugins.Tmdb.TmdbClientManager.GetSeasonAsync(Int32 tvShowId, Int32 seasonNumber, String language, String imageLanguages, String countryCode, CancellationToken cancellationToken)
+   at MediaBrowser.Providers.Plugins.Tmdb.TV.TmdbSeasonProvider.GetMetadata(SeasonInfo info, CancellationToken cancellationToken)
+   at MediaBrowser.Providers.Manager.MetadataService`2.ExecuteRemoteProviders(MetadataResult`1 temp, String logName, Boolean replaceData, TIdType id, IEnumerable`1 providers, CancellationToken cancellationToken)
+[2026-06-22 20:30:39.954 +00:00] [ERR] [59] MediaBrowser.Providers.Manager.ProviderManager: "TmdbSeasonImageProvider" failed in GetImageInfos for type "Season" at null
+System.ObjectDisposedException: Cannot access a disposed object.
+Object name: 'Microsoft.Extensions.Caching.Memory.MemoryCache'.
+   at Microsoft.Extensions.Caching.Memory.MemoryCache.<CheckDisposed>g__Throw|44_0()
+   at Microsoft.Extensions.Caching.Memory.CacheExtensions.TryGetValue[TItem](IMemoryCache cache, Object key, TItem& value)
+   at MediaBrowser.Providers.Plugins.Tmdb.TmdbClientManager.GetSeasonAsync(Int32 tvShowId, Int32 seasonNumber, String language, String imageLanguages, String countryCode, CancellationToken cancellationToken)
+   at MediaBrowser.Providers.Plugins.Tmdb.TV.TmdbSeasonImageProvider.GetImages(BaseItem item, CancellationToken cancellationToken)
+   at MediaBrowser.Providers.Manager.ProviderManager.GetImages(BaseItem item, IRemoteImageProvider provider, String preferredLanguage, Boolean includeAllLanguages, CancellationToken cancellationToken, Nullable`1 type)
+[2026-06-22 20:30:39.958 +00:00] [INF] [59] MediaBrowser.Providers.TV.SeriesMetadataService: Creating Season "Season 5" entry for "The Mentalist"
+[2026-06-22 20:30:39.993 +00:00] [ERR] [59] MediaBrowser.Providers.TV.SeasonMetadataService: Error in "TheMovieDb"
+System.ObjectDisposedException: Cannot access a disposed object.
+Object name: 'Microsoft.Extensions.Caching.Memory.MemoryCache'.
+   at Microsoft.Extensions.Caching.Memory.MemoryCache.<CheckDisposed>g__Throw|44_0()
+   at Microsoft.Extensions.Caching.Memory.CacheExtensions.TryGetValue[TItem](IMemoryCache cache, Object key, TItem& value)
+   at MediaBrowser.Providers.Plugins.Tmdb.TmdbClientManager.GetSeasonAsync(Int32 tvShowId, Int32 seasonNumber, String language, String imageLanguages, String countryCode, CancellationToken cancellationToken)
+   at MediaBrowser.Providers.Plugins.Tmdb.TV.TmdbSeasonProvider.GetMetadata(SeasonInfo info, CancellationToken cancellationToken)
+   at MediaBrowser.Providers.Manager.MetadataService`2.ExecuteRemoteProviders(MetadataResult`1 temp, String logName, Boolean replaceData, TIdType id, IEnumerable`1 providers, CancellationToken cancellationToken)
+[2026-06-22 20:30:39.993 +00:00] [ERR] [59] MediaBrowser.Providers.Manager.ProviderManager: "TmdbSeasonImageProvider" failed in GetImageInfos for type "Season" at null
+System.ObjectDisposedException: Cannot access a disposed object.
+Object name: 'Microsoft.Extensions.Caching.Memory.MemoryCache'.
+   at Microsoft.Extensions.Caching.Memory.MemoryCache.<CheckDisposed>g__Throw|44_0()
+   at Microsoft.Extensions.Caching.Memory.CacheExtensions.TryGetValue[TItem](IMemoryCache cache, Object key, TItem& value)
+   at MediaBrowser.Providers.Plugins.Tmdb.TmdbClientManager.GetSeasonAsync(Int32 tvShowId, Int32 seasonNumber, String language, String imageLanguages, String countryCode, CancellationToken cancellationToken)
+   at MediaBrowser.Providers.Plugins.Tmdb.TV.TmdbSeasonImageProvider.GetImages(BaseItem item, CancellationToken cancellationToken)
+   at MediaBrowser.Providers.Manager.ProviderManager.GetImages(BaseItem item, IRemoteImageProvider provider, String preferredLanguage, Boolean includeAllLanguages, CancellationToken cancellationToken, Nullable`1 type)
+[2026-06-22 20:30:39.998 +00:00] [INF] [59] MediaBrowser.Providers.TV.SeriesMetadataService: Creating Season "Season 2" entry for "The Mentalist"
+[2026-06-22 20:30:40.033 +00:00] [ERR] [59] MediaBrowser.Providers.TV.SeasonMetadataService: Error in "TheMovieDb"
+System.ObjectDisposedException: Cannot access a disposed object.
+Object name: 'Microsoft.Extensions.Caching.Memory.MemoryCache'.
+   at Microsoft.Extensions.Caching.Memory.MemoryCache.<CheckDisposed>g__Throw|44_0()
+   at Microsoft.Extensions.Caching.Memory.CacheExtensions.TryGetValue[TItem](IMemoryCache cache, Object key, TItem& value)
+   at MediaBrowser.Providers.Plugins.Tmdb.TmdbClientManager.GetSeasonAsync(Int32 tvShowId, Int32 seasonNumber, String language, String imageLanguages, String countryCode, CancellationToken cancellationToken)
+   at MediaBrowser.Providers.Plugins.Tmdb.TV.TmdbSeasonProvider.GetMetadata(SeasonInfo info, CancellationToken cancellationToken)
+   at MediaBrowser.Providers.Manager.MetadataService`2.ExecuteRemoteProviders(MetadataResult`1 temp, String logName, Boolean replaceData, TIdType id, IEnumerable`1 providers, CancellationToken cancellationToken)
+[2026-06-22 20:30:40.033 +00:00] [ERR] [59] MediaBrowser.Providers.Manager.ProviderManager: "TmdbSeasonImageProvider" failed in GetImageInfos for type "Season" at null
+System.ObjectDisposedException: Cannot access a disposed object.
+Object name: 'Microsoft.Extensions.Caching.Memory.MemoryCache'.
+   at Microsoft.Extensions.Caching.Memory.MemoryCache.<CheckDisposed>g__Throw|44_0()
+   at Microsoft.Extensions.Caching.Memory.CacheExtensions.TryGetValue[TItem](IMemoryCache cache, Object key, TItem& value)
+   at MediaBrowser.Providers.Plugins.Tmdb.TmdbClientManager.GetSeasonAsync(Int32 tvShowId, Int32 seasonNumber, String language, String imageLanguages, String countryCode, CancellationToken cancellationToken)
+   at MediaBrowser.Providers.Plugins.Tmdb.TV.TmdbSeasonImageProvider.GetImages(BaseItem item, CancellationToken cancellationToken)
+   at MediaBrowser.Providers.Manager.ProviderManager.GetImages(BaseItem item, IRemoteImageProvider provider, String preferredLanguage, Boolean includeAllLanguages, CancellationToken cancellationToken, Nullable`1 type)
+[2026-06-22 20:30:40.036 +00:00] [INF] [59] MediaBrowser.Providers.TV.SeriesMetadataService: Creating Season "Season 7" entry for "The Mentalist"
+[2026-06-22 20:30:40.072 +00:00] [ERR] [59] MediaBrowser.Providers.TV.SeasonMetadataService: Error in "TheMovieDb"
+System.ObjectDisposedException: Cannot access a disposed object.
+Object name: 'Microsoft.Extensions.Caching.Memory.MemoryCache'.
+   at Microsoft.Extensions.Caching.Memory.MemoryCache.<CheckDisposed>g__Throw|44_0()
+   at Microsoft.Extensions.Caching.Memory.CacheExtensions.TryGetValue[TItem](IMemoryCache cache, Object key, TItem& value)
+   at MediaBrowser.Providers.Plugins.Tmdb.TmdbClientManager.GetSeasonAsync(Int32 tvShowId, Int32 seasonNumber, String language, String imageLanguages, String countryCode, CancellationToken cancellationToken)
+   at MediaBrowser.Providers.Plugins.Tmdb.TV.TmdbSeasonProvider.GetMetadata(SeasonInfo info, CancellationToken cancellationToken)
+   at MediaBrowser.Providers.Manager.MetadataService`2.ExecuteRemoteProviders(MetadataResult`1 temp, String logName, Boolean replaceData, TIdType id, IEnumerable`1 providers, CancellationToken cancellationToken)
+[2026-06-22 20:30:40.072 +00:00] [ERR] [59] MediaBrowser.Providers.Manager.ProviderManager: "TmdbSeasonImageProvider" failed in GetImageInfos for type "Season" at null
+System.ObjectDisposedException: Cannot access a disposed object.
+Object name: 'Microsoft.Extensions.Caching.Memory.MemoryCache'.
+   at Microsoft.Extensions.Caching.Memory.MemoryCache.<CheckDisposed>g__Throw|44_0()
+   at Microsoft.Extensions.Caching.Memory.CacheExtensions.TryGetValue[TItem](IMemoryCache cache, Object key, TItem& value)
+   at MediaBrowser.Providers.Plugins.Tmdb.TmdbClientManager.GetSeasonAsync(Int32 tvShowId, Int32 seasonNumber, String language, String imageLanguages, String countryCode, CancellationToken cancellationToken)
+   at MediaBrowser.Providers.Plugins.Tmdb.TV.TmdbSeasonImageProvider.GetImages(BaseItem item, CancellationToken cancellationToken)
+   at MediaBrowser.Providers.Manager.ProviderManager.GetImages(BaseItem item, IRemoteImageProvider provider, String preferredLanguage, Boolean includeAllLanguages, CancellationToken cancellationToken, Nullable`1 type)
+[2026-06-22 20:30:40.076 +00:00] [INF] [59] MediaBrowser.Providers.TV.SeriesMetadataService: Creating Season "Season 1" entry for "The Mentalist"
+[2026-06-22 20:30:40.133 +00:00] [ERR] [59] MediaBrowser.Providers.TV.SeasonMetadataService: Error in "TheMovieDb"
+System.ObjectDisposedException: Cannot access a disposed object.
+Object name: 'Microsoft.Extensions.Caching.Memory.MemoryCache'.
+   at Microsoft.Extensions.Caching.Memory.MemoryCache.<CheckDisposed>g__Throw|44_0()
+   at Microsoft.Extensions.Caching.Memory.CacheExtensions.TryGetValue[TItem](IMemoryCache cache, Object key, TItem& value)
+   at MediaBrowser.Providers.Plugins.Tmdb.TmdbClientManager.GetSeasonAsync(Int32 tvShowId, Int32 seasonNumber, String language, String imageLanguages, String countryCode, CancellationToken cancellationToken)
+   at MediaBrowser.Providers.Plugins.Tmdb.TV.TmdbSeasonProvider.GetMetadata(SeasonInfo info, CancellationToken cancellationToken)
+   at MediaBrowser.Providers.Manager.MetadataService`2.ExecuteRemoteProviders(MetadataResult`1 temp, String logName, Boolean replaceData, TIdType id, IEnumerable`1 providers, CancellationToken cancellationToken)
+[2026-06-22 20:30:40.134 +00:00] [ERR] [59] MediaBrowser.Providers.Manager.ProviderManager: "TmdbSeasonImageProvider" failed in GetImageInfos for type "Season" at null
+System.ObjectDisposedException: Cannot access a disposed object.
+Object name: 'Microsoft.Extensions.Caching.Memory.MemoryCache'.
+   at Microsoft.Extensions.Caching.Memory.MemoryCache.<CheckDisposed>g__Throw|44_0()
+   at Microsoft.Extensions.Caching.Memory.CacheExtensions.TryGetValue[TItem](IMemoryCache cache, Object key, TItem& value)
+   at MediaBrowser.Providers.Plugins.Tmdb.TmdbClientManager.GetSeasonAsync(Int32 tvShowId, Int32 seasonNumber, String language, String imageLanguages, String countryCode, CancellationToken cancellationToken)
+   at MediaBrowser.Providers.Plugins.Tmdb.TV.TmdbSeasonImageProvider.GetImages(BaseItem item, CancellationToken cancellationToken)
+   at MediaBrowser.Providers.Manager.ProviderManager.GetImages(BaseItem item, IRemoteImageProvider provider, String preferredLanguage, Boolean includeAllLanguages, CancellationToken cancellationToken, Nullable`1 type)
+[2026-06-22 20:30:41.202 +00:00] [ERR] [60] MediaBrowser.Providers.Manager.ProviderManager: "StudiosImageProvider" failed in GetImageInfos for type "Studio" at "/config/metadata/Studio/CBS"
+System.ObjectDisposedException: Cannot access a disposed object.
+Object name: 'IServiceProvider'.
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.ThrowHelper.ThrowObjectDisposedException()
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider.CreateScope()
+   at Microsoft.Extensions.Http.DefaultHttpClientFactory.CreateHandlerEntry(String name)
+   at System.Lazy`1.ViaFactory(LazyThreadSafetyMode mode)
+--- End of stack trace from previous location ---
+   at System.Lazy`1.CreateValue()
+   at Microsoft.Extensions.Http.DefaultHttpClientFactory.CreateClient(String name)
+   at MediaBrowser.Providers.Plugins.StudioImages.StudiosImageProvider.EnsureList(String url, String file, IFileSystem fileSystem, CancellationToken cancellationToken)
+   at MediaBrowser.Providers.Plugins.StudioImages.StudiosImageProvider.EnsureThumbsList(String file, CancellationToken cancellationToken)
+   at MediaBrowser.Providers.Plugins.StudioImages.StudiosImageProvider.GetImages(BaseItem item, CancellationToken cancellationToken)
+   at MediaBrowser.Providers.Manager.ProviderManager.GetImages(BaseItem item, IRemoteImageProvider provider, String preferredLanguage, Boolean includeAllLanguages, CancellationToken cancellationToken, Nullable`1 type)
+[2026-06-22 20:30:41.214 +00:00] [INF] [60] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 14 minute(s) and 6 seconds
+[2026-06-22 20:30:41.304 +00:00] [INF] [22] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
